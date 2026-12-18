@@ -7,6 +7,7 @@
   "lastConfirmed": "2026-12-16T16:48:13Z",
   "publicUpdatedAt": "2024-11-22T08:58:16Z",
   "latestChangeNote": null,
+  "sentOutAt": "2026-12-09T17:01:11Z",
   "hash": "7d14000d79310c843b62a066de247a0b09af07c42671bd73494e33641fe05327",
   "blocks": [
     {"kind":"heading","level":1,"text":"Support for Mortgage Interest (SMI)"},

@@ -7,6 +7,7 @@
   "lastConfirmed": "2026-12-16T16:48:53Z",
   "publicUpdatedAt": "2016-05-23T14:40:32Z",
   "latestChangeNote": null,
+  "sentOutAt": "2026-12-03T17:07:59Z",
   "hash": "151db5e023e57bb100355a39c8dae71d6ff12976134e90af2f7ed95078ecdf11",
   "blocks": [
     {"kind":"heading","level":1,"text":"Fixed-term employment contracts"},

@@ -10,6 +10,7 @@
     "date": "2026-10-22T05:00:02Z",
     "note": "New content has been added to the \"How can I share the result of my basic DBS check with a third party\" section to reflect changes being made to how an applicant shares their online result."
   },
+  "sentOutAt": "2026-12-07T10:40:27Z",
   "hash": "3de11c7c017e0518ca5e1264e1d46053acef6358b131e1a51db629a07fa78565",
   "blocks": [
     {"kind":"heading","level":1,"text":"Basic DBS check: guidance for applicants"},

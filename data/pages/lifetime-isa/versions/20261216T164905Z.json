@@ -7,6 +7,7 @@
   "lastConfirmed": "2026-12-16T16:49:05Z",
   "publicUpdatedAt": "2024-11-08T16:28:27Z",
   "latestChangeNote": null,
+  "sentOutAt": "2026-12-16T10:42:47Z",
   "hash": "d96888f803c6eaa9a37e1956d5a3009489248616b846c03ee32e4504d9b4ecfa",
   "blocks": [
     {"kind":"heading","level":1,"text":"Lifetime ISA"},

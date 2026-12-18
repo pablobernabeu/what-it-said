@@ -1,0 +1,26 @@
+[
+  {
+    "id": "/parental-rights-responsibilities@2026-12-18T00:17:46Z",
+    "path": "/parental-rights-responsibilities",
+    "title": "Parental rights and responsibilities",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T17:11:10Z",
+    "before": "2026-12-18T00:17:46Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-10-28T00:01:00Z",
+    "publicDateAfter": "2015-10-28T00:01:00Z",
+    "labels": ["wording","obligation","condition","negation","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Who has parental responsibility"],"after":{"kind":"heading","text":"When a parent can lose parental responsibility","level":2},"diff":[{"op":"added","text":"When a parent can lose parental responsibility"}],"labels":["wording"]},
+      {"op":"added","context":["Who has parental responsibility","When a parent can lose parental responsibility"],"after":{"kind":"paragraph","text":"In some situations, the family court can remove or restrict parental responsibility by a court order."},"diff":[{"op":"added","text":"In some situations, the family court can remove or restrict parental responsibility by a court order."}],"labels":["obligation"]},
+      {"op":"added","context":["Who has parental responsibility","When a parent can lose parental responsibility"],"after":{"kind":"paragraph","text":"If you’re found guilty of the murder or relevant manslaughter of the other parent, you’ll automatically have your parental responsibilities restricted when you’re sentenced (known as ‘Jade’s Law’)."},"diff":[{"op":"added","text":"If you’re found guilty of the murder or relevant manslaughter of the other parent, you’ll automatically have your parental responsibilities restricted when you’re sentenced (known as ‘Jade’s Law’)."}],"labels":["obligation","condition"]},
+      {"op":"added","context":["Who has parental responsibility","When a parent can lose parental responsibility"],"after":{"kind":"paragraph","text":"If you’re the convicted parent and the family court has not previously reviewed, changed, or ended the order, you can apply to change (‘vary’) or discharge the order.","links":[{"text":"apply to change (‘vary’) or discharge the order","href":"/government/publications/apply-to-vary-or-discharge-a-prohibited-steps-order-as-a-convicted-parent-form-c146"}]},"diff":[{"op":"added","text":"If you’re the convicted parent and the family court has not previously reviewed, changed, or ended the order, you can apply to change (‘vary’) or discharge the order."}],"labels":["obligation","condition","negation","link"]},
+      {"op":"added","context":["Who has parental responsibility","When a parent can lose parental responsibility"],"after":{"kind":"paragraph","text":"If you’re someone else interested in the child’s welfare, for example a relative or carer, you can apply to have the court order changed (‘varied’). You may need permission from the court before you apply.","links":[{"text":"apply to have the court order changed (‘varied’)","href":"/government/publications/apply-to-vary-or-discharge-a-prohibited-steps-order-as-an-interested-person-other-than-the-convicted-parent-form-c147"}]},"diff":[{"op":"added","text":"If you’re someone else interested in the child’s welfare, for example a relative or carer, you can apply to have the court order changed (‘varied’). You may need permission from the court before you apply."}],"labels":["obligation","condition","link"]}
+    ],
+    "fromHash": "08175268a14015c4305b046b5c8abc75fd3ece391a53bb8074ce3525457414b0",
+    "toHash": "e74f44f6fca2d56a493ee96879273611d92ea579ccd96c435bc2c52bcf79c287"
+  }
+]

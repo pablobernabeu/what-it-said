@@ -10,6 +10,7 @@
     "date": "2026-07-12T23:01:11Z",
     "note": "Fee for a possession order changed from £404 to £415."
   },
+  "sentOutAt": "2026-10-20T11:11:12Z",
   "hash": "5ff80c8f5d5dac23a5af9419867af0050206b832d34df87b2bf17799a6c74f98",
   "blocks": [
     {"kind":"heading","level":1,"text":"Repossessing your privately rented property after 1 May 2026"},

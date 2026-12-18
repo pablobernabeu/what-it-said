@@ -10,6 +10,7 @@
     "date": "2026-03-26T12:00:04Z",
     "note": "The ‘Check if you need to use Making Tax Digital for Income Tax’ section has been updated because the tool now asks about the 2026 to 2027 tax year and exemptions."
   },
+  "sentOutAt": "2026-11-19T15:50:11Z",
   "hash": "8e8dfd8f9a7c4c876b93be303df89bf9419e84c863f95f53b20981f58fc9182a",
   "blocks": [
     {"kind":"heading","level":1,"text":"Find out if and when you need to use Making Tax Digital for Income Tax"},

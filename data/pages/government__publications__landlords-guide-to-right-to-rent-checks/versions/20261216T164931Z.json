@@ -10,6 +10,7 @@
     "date": "2026-10-01T08:30:10Z",
     "note": "Updated the landlord's guide to right to rent checks. A full list of the changes can be found in the guide."
   },
+  "sentOutAt": "2026-11-13T15:03:50Z",
   "hash": "158e272cc2af13bae0c4f279a4da29c38e02b1a39b872c57adb698361719e31e",
   "blocks": [
     {"kind":"heading","level":1,"text":"Landlord's guide to right to rent checks"},

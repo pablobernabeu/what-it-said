@@ -1,0 +1,24 @@
+[
+  {
+    "id": "/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50@2026-12-18T00:17:48Z",
+    "path": "/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50",
+    "title": "Family court fees (EX50)",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T17:11:11Z",
+    "before": "2026-12-18T00:17:48Z",
+    "publicDateMoved": "yes",
+    "publicDateBefore": "2026-10-26T00:01:05Z",
+    "publicDateAfter": "2026-12-18T00:01:08Z",
+    "labels": ["amount","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Jade’s Law"],"before":{"kind":"table-row","text":"Applications made by local authorities under Section 10B of the Children Act (inserted by section 18 of the Victims and Prisoners Act 2024) | No fee"},"after":{"kind":"table-row","text":"Application by the relevant local authority (as defined in section 10B(7) of the Children Act 1989) to review a prohibited steps order made under section 10A(3) of the Act | No fee"},"diff":[{"op":"removed","text":"Applications made by "},{"op":"added","text":"Application by the relevant "},{"op":"same","text":"local "},{"op":"removed","text":"authorities under Section "},{"op":"added","text":"authority (as defined in section "},{"op":"same","text":"10B"},{"op":"added","text":"(7)"},{"op":"same","text":" of the Children Act "},{"op":"removed","text":"(inserted by "},{"op":"added","text":"1989) to review a prohibited steps order made under "},{"op":"same","text":"section "},{"op":"removed","text":"18"},{"op":"added","text":"10A(3)"},{"op":"same","text":" of the "},{"op":"removed","text":"Victims and Prisoners Act 2024)"},{"op":"added","text":"Act"},{"op":"same","text":" | No fee"}],"labels":["amount"]},
+      {"op":"added","context":["Jade’s Law"],"after":{"kind":"table-row","text":"Application by a convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court | £270"},"diff":[{"op":"added","text":"Application by a convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court | £270"}],"labels":["amount","negation"]},
+      {"op":"added","context":["Jade’s Law"],"after":{"kind":"table-row","text":"Application by a person other than the convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court | £270"},"diff":[{"op":"added","text":"Application by a person other than the convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court | £270"}],"labels":["amount","negation"]}
+    ],
+    "fromHash": "8c270daebc26d1417ff08ab8d71bbb4624b2c6c4a5dfa0dd2fcdb62a4dccedbc",
+    "toHash": "b0b2000ba20c415d4084f32008286fd39dadb9d1b34a6caf25ac7a51667733d0"
+  }
+]

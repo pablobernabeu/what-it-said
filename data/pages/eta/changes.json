@@ -1,5 +1,28 @@
 [
   {
+    "id": "/eta@2026-12-18T00:16:10Z",
+    "path": "/eta",
+    "title": "Get an electronic travel authorisation (ETA) to visit the UK",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T17:09:38Z",
+    "before": "2026-12-18T00:16:10Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-05-28T10:00:06Z",
+    "publicDateAfter": "2025-05-28T10:00:06Z",
+    "labels": ["wording","condition","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"heading","level":3,"text":"If you’re transiting through a UK airport ‘landside’"},"after":{"kind":"heading","text":"If you’re transiting through a UK airport","level":3},"diff":[{"op":"same","text":"If you’re transiting through a UK airport"},{"op":"removed","text":" ‘landside’"}],"labels":["wording"]},
+      {"op":"changed","context":["Overview","If you’re transiting through a UK airport"],"before":{"kind":"paragraph","text":"You need an ETA if you’re passing through border control at a UK airport before continuing your onward journey."},"after":{"kind":"paragraph","text":"You need an ETA if you’re passing through passport control at a UK airport before continuing your onward journey."},"diff":[{"op":"same","text":"You need an ETA if you’re passing through "},{"op":"removed","text":"border"},{"op":"added","text":"passport"},{"op":"same","text":" control at a UK airport before continuing your onward journey."}],"labels":["wording"]},
+      {"op":"removed","context":["Overview","If you’re transiting through a UK airport ‘landside’"],"before":{"kind":"paragraph","text":"You can check with your airline if you are not sure."},"diff":[{"op":"removed","text":"You can check with your airline if you are not sure."}],"labels":["wording"]},
+      {"op":"changed","context":["What you can and cannot do with an ETA","What you can do with an ETA"],"lead":"You can:","before":{"kind":"list-item","text":"transit through a UK airport if you’ll pass through border control - check with your airline if you are not sure","links":[{"text":"transit through a UK airport","href":"/uk-border-control/layovers-and-transiting"}]},"after":{"kind":"list-item","text":"transit through a UK airport if you’ll pass through passport control","links":[{"text":"transit through a UK airport","href":"/uk-border-control/layovers-and-transiting"}]},"diff":[{"op":"same","text":"transit through a UK airport if you’ll pass through "},{"op":"removed","text":"border"},{"op":"added","text":"passport"},{"op":"same","text":" control"},{"op":"removed","text":" - check with your airline if you are not sure"}],"labels":["condition","negation"]}
+    ],
+    "fromHash": "f9f4bd940b857fc398e052337e6f68e4e309102769c77f9085bc00008315af21",
+    "toHash": "918645c1fbfc48ec176392a80e1d7f13954f49e2c414b24ee15f6bb3e36978a9"
+  },
+  {
     "id": "/eta@2026-08-12T17:21:10Z",
     "path": "/eta",
     "title": "Get an electronic travel authorisation (ETA) to visit the UK",

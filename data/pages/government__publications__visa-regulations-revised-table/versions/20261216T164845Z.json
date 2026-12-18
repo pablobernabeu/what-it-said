@@ -10,6 +10,7 @@
     "date": "2026-09-10T15:15:37Z",
     "note": "Updated to reflect latest fees."
   },
+  "sentOutAt": "2026-11-13T15:02:11Z",
   "hash": "5bc1d46d5a9c333701b002102d430e588b0823b48edde4afb370232cb6d98b28",
   "blocks": [
     {"kind":"heading","level":1,"text":"UK visa fees"},

@@ -10,6 +10,7 @@
     "date": "2019-05-08T09:04:30Z",
     "note": "Update added with what should be done when you do not need to complete a tax return."
   },
+  "sentOutAt": "2026-09-30T09:03:05Z",
   "hash": "dfdfca7ce4af8fce5722ae0d26a5e80d9b7aae1788ca053ffef07d72e3a39911",
   "blocks": [
     {"kind":"heading","level":1,"text":"Tax-free allowances on property and trading income"},

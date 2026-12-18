@@ -1,5 +1,30 @@
 [
   {
+    "id": "/evisa@2026-12-18T00:16:11Z",
+    "path": "/evisa",
+    "title": "eVisas: access and use your online immigration status",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T17:09:38Z",
+    "before": "2026-12-18T00:16:11Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-07-15T09:07:02Z",
+    "publicDateAfter": "2025-07-15T09:07:02Z",
+    "labels": ["wording","obligation","condition","link","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What an eVisa is"],"before":{"kind":"paragraph","text":"You’ll get an eVisa when you successfully apply for a visa or other type of permission to be in the UK.","links":[{"text":"apply for a visa","href":"/apply-to-come-to-the-uk"}]},"after":{"kind":"paragraph","text":"You’ll get an eVisa if your application for a visa or other type of permission to be in the UK is successful.","links":[{"text":"application for a visa","href":"/apply-to-come-to-the-uk"}]},"diff":[{"op":"same","text":"You’ll get an eVisa "},{"op":"removed","text":"when you successfully apply"},{"op":"added","text":"if your application"},{"op":"same","text":" for a visa or other type of permission to be in the UK"},{"op":"added","text":" is successful"},{"op":"same","text":"."}],"labels":["wording"]},
+      {"op":"removed","context":["Update your details in your UKVI account","When you cannot use this service"],"elsewhere":true,"before":{"kind":"paragraph","text":"You should report an error with your eVisa if:","links":[{"text":"report an error with your eVisa","href":"/evisa/report-error-evisa"}]},"diff":[{"op":"removed","text":"You should report an error with your eVisa if:"}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["Update your details in your UKVI account","When you cannot use this service"],"contextBefore":["Update your details in your UKVI account","When you cannot use this service"],"leadBefore":"You should report an error with your eVisa if:","before":{"kind":"list-item","text":"the details on your eVisa are wrong - for example it’s showing the wrong name or immigration status"},"after":{"kind":"paragraph","text":"You should report an error with your eVisa if the details on your eVisa are wrong - for example it’s showing the wrong name or immigration status.","links":[{"text":"report an error with your eVisa","href":"/evisa/report-error-evisa"}]},"diff":[{"op":"added","text":"You should report an error with your eVisa if "},{"op":"same","text":"the details on your eVisa are wrong - for example it’s showing the wrong name or immigration status"},{"op":"added","text":"."}],"labels":["obligation","condition","link"]},
+      {"op":"removed","context":["Update your details in your UKVI account","When you cannot use this service"],"lead":"You should report an error with your eVisa if:","before":{"kind":"list-item","text":"the Home Office set up your UKVI account and you’ve never been able to access it"},"diff":[{"op":"removed","text":"the Home Office set up your UKVI account and you’ve never been able to access it"}],"labels":["obligation","negation"]},
+      {"op":"removed","context":["Report an error with your eVisa"],"lead":"You should report an error if:","before":{"kind":"list-item","text":"the Home Office set up your UKVI account and you’ve never been able to sign in to it"},"diff":[{"op":"removed","text":"the Home Office set up your UKVI account and you’ve never been able to sign in to it"}],"labels":["obligation","negation"]},
+      {"op":"added","context":["Report an error with your eVisa"],"after":{"kind":"callout","text":"You should not use this service if you’re still waiting for a decision on your visa application."},"diff":[{"op":"added","text":"You should not use this service if you’re still waiting for a decision on your visa application."}],"labels":["obligation","condition","negation"]}
+    ],
+    "fromHash": "f9b0959baa1aa202402181df402b5e69ff963240e93befb7f2b9928f7eb95739",
+    "toHash": "27dc5794e6b171153e9caac3ecab40c6fe2eef1a8ba47ceea8276339b4cbd0f2"
+  },
+  {
     "id": "/evisa@2026-12-16T16:48:30Z",
     "path": "/evisa",
     "title": "eVisas: access and use your online immigration status",

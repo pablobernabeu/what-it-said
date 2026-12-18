@@ -1,5 +1,25 @@
 [
   {
+    "id": "/after-a-death@2026-12-18T00:17:40Z",
+    "path": "/after-a-death",
+    "title": "What to do after someone dies",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T17:11:04Z",
+    "before": "2026-12-18T00:17:40Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-02T16:35:33Z",
+    "publicDateAfter": "2024-12-02T16:35:33Z",
+    "labels": ["date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Report the death to government organisations directly","Department for Work and Pensions (DWP)"],"after":{"kind":"callout","text":"On Thursday 17 December and Friday 18 December 2026, the Bereavement Service will close early at 5pm."},"diff":[{"op":"added","text":"On Thursday 17 December and Friday 18 December 2026, the Bereavement Service will close early at 5pm."}],"labels":["date","obligation"]}
+    ],
+    "fromHash": "37791a14e63e15837459c2b7a0ce81a7a3d59f025e67ab3a876f15ff0bbf2abd",
+    "toHash": "9049abe28605207af7a8c921803025ae354db384dadc0c596edf8ba8985dbee1"
+  },
+  {
     "id": "/after-a-death@2026-12-16T16:49:56Z",
     "path": "/after-a-death",
     "title": "What to do after someone dies",
