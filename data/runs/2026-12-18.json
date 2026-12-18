@@ -1,8 +1,12 @@
 {
   "date": "2026-12-18",
   "started": "2026-12-18T00:15:47Z",
-  "finished": "2026-12-18T00:17:50Z",
+  "finished": "2026-12-18T11:30:50Z",
   "checked": 330,
   "changed": ["/universal-credit","/eta","/evisa","/after-a-death","/injunction-domestic-violence","/parental-rights-responsibilities","/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50"],
-  "failed": []
+  "failed": [],
+  "runs": [
+    {"started":"2026-12-18T00:15:47Z","finished":"2026-12-18T00:17:50Z","checked":330,"failed":0},
+    {"started":"2026-12-18T11:28:48Z","finished":"2026-12-18T11:30:50Z","checked":330,"failed":0}
+  ]
 }
