@@ -1,0 +1,26 @@
+{
+  "path": "/vat-rates",
+  "title": "VAT rates",
+  "documentType": "answer",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:15Z",
+  "lastConfirmed": "2026-12-16T16:49:15Z",
+  "publicUpdatedAt": "2014-12-12T14:55:23Z",
+  "latestChangeNote": null,
+  "repeats": true,
+  "hash": "6ca8a35956609eb9db395a73e8c44e9356845295d62170da20134a6fd5542b54",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"VAT rates"},
+    {"kind":"callout","text":"The standard VAT rate is 20%"},
+    {"kind":"callout","text":"This guide is also available in Welsh (Cymraeg).","links":[{"text":"in Welsh (Cymraeg)","href":"/cyfraddau-taw"}]},
+    {"kind":"heading","level":2,"text":"VAT rates for goods and services"},
+    {"kind":"table-row","text":" | % of VAT | What the rate applies to"},
+    {"kind":"table-row","text":"Standard rate | 20% | Most goods and services"},
+    {"kind":"table-row","text":"Reduced rate | 5% | Some goods and services, for example, children’s car seats and home energy"},
+    {"kind":"table-row","text":"Zero rate | 0% | Zero-rated goods and services, for example, most food and children’s clothes"},
+    {"kind":"paragraph","text":"The standard rate of VAT increased to 20% on 4 January 2011 (from 17.5%)."},
+    {"kind":"paragraph","text":"Some things are exempt from VAT, such as postage stamps, financial and property transactions."},
+    {"kind":"paragraph","text":"The VAT rate businesses charge depends on their goods and services.","links":[{"text":"VAT rate businesses charge","href":"/vat-businesses/vat-rates"}]},
+    {"kind":"paragraph","text":"Check the rates of VAT on different goods and services.","links":[{"text":"rates of VAT","href":"/rates-of-vat-on-different-goods-and-services"}]}
+  ]
+}

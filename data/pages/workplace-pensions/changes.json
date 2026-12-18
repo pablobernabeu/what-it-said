@@ -1,0 +1,27 @@
+[
+  {
+    "id": "/workplace-pensions@2026-01-19T14:03:45Z",
+    "path": "/workplace-pensions",
+    "title": "Workplace pensions",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-08T19:01:22Z",
+    "before": "2026-01-19T14:03:45Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-26T15:39:01Z",
+    "publicDateAfter": "2015-01-26T15:39:01Z",
+    "labels": ["wording","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","before":{"kind":"list-item","text":"statutory maternity, paternity or adoption pay"},"after":{"kind":"list-item","text":"statutory maternity pay"},"diff":[{"op":"same","text":"statutory maternity"},{"op":"removed","text":", paternity or adoption"},{"op":"same","text":" pay"}],"labels":["wording"]},
+      {"op":"added","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","after":{"kind":"list-item","text":"statutory paternity pay"},"diff":[{"op":"added","text":"statutory paternity pay"}],"labels":["condition"]},
+      {"op":"added","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","after":{"kind":"list-item","text":"statutory adoption pay"},"diff":[{"op":"added","text":"statutory adoption pay"}],"labels":["condition"]},
+      {"op":"added","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","after":{"kind":"list-item","text":"shared parental pay"},"diff":[{"op":"added","text":"shared parental pay"}],"labels":["condition"]},
+      {"op":"added","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","after":{"kind":"list-item","text":"statutory parental bereavement pay"},"diff":[{"op":"added","text":"statutory parental bereavement pay"}],"labels":["condition"]},
+      {"op":"added","context":["What you, your employer and the government pay","If you’ve been automatically enrolled"],"lead":"Your total earnings include:","after":{"kind":"list-item","text":"neonatal care pay"},"diff":[{"op":"added","text":"neonatal care pay"}],"labels":["condition"]}
+    ],
+    "fromHash": "8c092ae11a846e7e56eeb1935b9895711dd599091b66efbf4378fe6f172e8384",
+    "toHash": "356121c18ffaefb69606f1f8884ffb62e52e7e0b470f8fbea0bfbcbb6128e5d2"
+  }
+]

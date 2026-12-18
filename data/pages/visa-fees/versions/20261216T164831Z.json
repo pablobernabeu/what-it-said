@@ -1,0 +1,18 @@
+{
+  "path": "/visa-fees",
+  "title": "Visa fees",
+  "documentType": "transaction",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:48:31Z",
+  "lastConfirmed": "2026-12-16T16:48:31Z",
+  "publicUpdatedAt": "2015-04-27T14:14:19Z",
+  "latestChangeNote": null,
+  "hash": "968495a4ea5e9d02f21e2b790b962d4a85a7e42e44cbb87840e031451a06bc03",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Visa fees"},
+    {"kind":"paragraph","text":"Use this tool to work out the cost of your UK visa application."},
+    {"kind":"paragraph","text":"Start now on the Home Office website","links":[{"text":"Start now","href":"https://visa-fees.homeoffice.gov.uk/y"}]},
+    {"kind":"heading","level":2,"text":"Before you start"},
+    {"kind":"paragraph","text":"You can check what visa you need to come to the UK - such as a work, study or visit visa.","links":[{"text":"check what visa you need","href":"/uk-visa"}]}
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "/order-copy-birth-death-marriage-certificate@2026-07-22T21:10:20Z",
+    "path": "/order-copy-birth-death-marriage-certificate",
+    "title": "Order a birth, death, marriage or civil partnership certificate",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-08T15:19:42Z",
+    "before": "2026-07-22T21:10:20Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-06-09T15:45:02Z",
+    "publicDateAfter": "2015-06-09T15:45:02Z",
+    "labels": ["wording","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":[],"before":{"kind":"paragraph","text":"You can use this service to research your family tree."},"diff":[{"op":"removed","text":"You can use this service to research your family tree."}],"labels":["wording"]},
+      {"op":"added","context":[],"after":{"kind":"paragraph","text":"You can also use this service to:"},"diff":[{"op":"added","text":"You can also use this service to:"}],"labels":["wording"]},
+      {"op":"changed","context":[],"contextBefore":[],"lead":"You can also use this service to:","before":{"kind":"paragraph","text":"Order with the GRO index reference number.","links":[{"text":"GRO index reference number","href":"/research-family-history"}]},"after":{"kind":"list-item","text":"research your family tree (order with the GRO index reference number)","links":[{"text":"GRO index reference number","href":"/research-family-history"}]},"diff":[{"op":"removed","text":"Order "},{"op":"added","text":"research your family tree (order "},{"op":"same","text":"with the GRO index reference number"},{"op":"removed","text":"."},{"op":"added","text":")"}],"labels":["wording"]},
+      {"op":"added","context":[],"lead":"You can also use this service to:","after":{"kind":"list-item","text":"support a passport application"},"diff":[{"op":"added","text":"support a passport application"}],"labels":["wording"]},
+      {"op":"added","context":[],"after":{"kind":"paragraph","text":"If you’re ordering a certificate for a passport application, you can get it sent to HM Passport Office (HMPO). You’ll need your application reference number (usually starting ‘PEX’) and the address HMPO provided."},"diff":[{"op":"added","text":"If you’re ordering a certificate for a passport application, you can get it sent to HM Passport Office (HMPO). You’ll need your application reference number (usually starting ‘PEX’) and the address HMPO provided."}],"labels":["obligation","condition"]},
+      {"op":"moved","context":[],"contextBefore":[],"along":5,"before":{"kind":"heading","level":2,"text":"Registration of births or deaths abroad"},"after":{"kind":"heading","level":2,"text":"Registration of births or deaths abroad"},"diff":[{"op":"same","text":"Registration of births or deaths abroad"}],"labels":["wording"]}
+    ],
+    "fromHash": "05ec68e30d01f0ae4f99619cfc281d03416e18807db86c13a076731e18b9daaf",
+    "toHash": "c81e730417c255aac5ab96103002be53436122fe59c00451579eccf92c2cb989"
+  }
+]

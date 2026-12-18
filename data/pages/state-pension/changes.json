@@ -1,0 +1,89 @@
+[
+  {
+    "id": "/state-pension@2026-04-12T14:11:16Z",
+    "path": "/state-pension",
+    "title": "The basic State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-11T23:46:22Z",
+    "before": "2026-04-12T14:11:16Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-03-17T18:23:25Z",
+    "publicDateAfter": "2015-03-17T18:23:25Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Who gets the basic State Pension","If you’re married or in a civil partnership"],"lead":"You might be able to increase your State Pension if either:","before":{"kind":"list-item","text":"your basic State Pension is less than £105.70 per week"},"after":{"kind":"list-item","text":"your basic State Pension is less than £110.75 per week"},"diff":[{"op":"same","text":"your basic State Pension is less than "},{"op":"removed","text":"£105.70"},{"op":"added","text":"£110.75"},{"op":"same","text":" per week"}],"labels":["amount"]},
+      {"op":"changed","context":["Who gets the basic State Pension","If you’re married or in a civil partnership"],"lead":"You might be able to inherit State Pension from your spouse or civil partner if either:","before":{"kind":"list-item","text":"your basic State Pension is less than £176.45 per week"},"after":{"kind":"list-item","text":"your basic State Pension is less than £184.90 per week"},"diff":[{"op":"same","text":"your basic State Pension is less than "},{"op":"removed","text":"£176.45"},{"op":"added","text":"£184.90"},{"op":"same","text":" per week"}],"labels":["amount"]},
+      {"op":"changed","context":["How much you get"],"before":{"kind":"paragraph","text":"The full basic State Pension is £176.45 per week."},"after":{"kind":"paragraph","text":"The full basic State Pension is £184.90 per week."},"diff":[{"op":"same","text":"The full basic State Pension is "},{"op":"removed","text":"£176.45"},{"op":"added","text":"£184.90"},{"op":"same","text":" per week."}],"labels":["amount"]},
+      {"op":"changed","context":["How much you get","Qualifying for the full amount"],"before":{"kind":"paragraph","text":"If you have fewer than the full number of qualifying years, your basic State Pension will be less than £176.45 per week."},"after":{"kind":"paragraph","text":"If you have fewer than the full number of qualifying years, your basic State Pension will be less than £184.90 per week."},"diff":[{"op":"same","text":"If you have fewer than the full number of qualifying years, your basic State Pension will be less than "},{"op":"removed","text":"£176.45"},{"op":"added","text":"£184.90"},{"op":"same","text":" per week."}],"labels":["amount"]},
+      {"op":"changed","context":["Increasing or inheriting State Pension from your spouse or civil partner","Increasing your basic State Pension through your spouse or civil partner"],"before":{"kind":"paragraph","text":"If you’re married or in a civil partnership, you might be able to get up to £105.70 per week if either:"},"after":{"kind":"paragraph","text":"If you’re married or in a civil partnership, you might be able to get up to £110.75 per week if either:"},"diff":[{"op":"same","text":"If you’re married or in a civil partnership, you might be able to get up to "},{"op":"removed","text":"£105.70"},{"op":"added","text":"£110.75"},{"op":"same","text":" per week if either:"}],"labels":["amount"]},
+      {"op":"changed","context":["Increasing or inheriting State Pension from your spouse or civil partner","Increasing your basic State Pension through your spouse or civil partner"],"lead":"If you’re married or in a civil partnership, you might be able to get up to £110.75 per week if either:","before":{"kind":"list-item","text":"you’re not getting the full amount (£105.70 per week)"},"after":{"kind":"list-item","text":"you’re not getting the full amount (£110.75 per week)"},"diff":[{"op":"same","text":"you’re not getting the full amount ("},{"op":"removed","text":"£105.70"},{"op":"added","text":"£110.75"},{"op":"same","text":" per week)"}],"labels":["amount"]},
+      {"op":"changed","context":["Increasing or inheriting State Pension from your spouse or civil partner","Inheriting some of your spouse or civil partner’s State Pension when they die"],"before":{"kind":"paragraph","text":"You may be able to increase your basic State Pension by using their qualifying years if you do not already get the full amount of £176.45 a week."},"after":{"kind":"paragraph","text":"You may be able to increase your basic State Pension by using their qualifying years if you do not already get the full amount of £184.90 a week."},"diff":[{"op":"same","text":"You may be able to increase your basic State Pension by using their qualifying years if you do not already get the full amount of "},{"op":"removed","text":"£176.45"},{"op":"added","text":"£184.90"},{"op":"same","text":" a week."}],"labels":["amount"]}
+    ],
+    "fromHash": "53d20cdd2d73da084378325cab58d45de2cd425cf55e4b54fbc7e556db4cbef7",
+    "toHash": "191d395931ffefd8c3ec1731fc17319624a855b0501d236805812fbadcbcfb3f"
+  },
+  {
+    "id": "/state-pension@2026-02-06T23:18:17Z",
+    "path": "/state-pension",
+    "title": "The basic State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-01-24T01:39:35Z",
+    "before": "2026-02-06T23:18:17Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-03-17T18:23:25Z",
+    "publicDateAfter": "2015-03-17T18:23:25Z",
+    "labels": ["wording","obligation","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Who gets the basic State Pension"],"after":{"kind":"heading","level":2,"text":"If you retire or move abroad"},"diff":[{"op":"added","text":"If you retire or move abroad"}],"labels":["wording"]},
+      {"op":"added","context":["Who gets the basic State Pension","If you retire or move abroad"],"after":{"kind":"paragraph","text":"You can claim State Pension abroad if you’ve paid enough National Insurance contributions to qualify. How much you’ll get might be affected if you retire or move abroad.","links":[{"text":"if you retire or move abroad","href":"/state-pension-if-you-retire-abroad"}]},"diff":[{"op":"added","text":"You can claim State Pension abroad if you’ve paid enough National Insurance contributions to qualify. How much you’ll get might be affected if you retire or move abroad."}],"labels":["obligation","condition","link"]}
+    ],
+    "fromHash": "0f8cab91550f3d7f6f8a4e52c74f9b4297400f0955cc3ab1143e09dae476efb1",
+    "toHash": "53d20cdd2d73da084378325cab58d45de2cd425cf55e4b54fbc7e556db4cbef7"
+  },
+  {
+    "id": "/state-pension@2026-01-23T19:19:14Z",
+    "path": "/state-pension",
+    "title": "The basic State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-17T10:10:28Z",
+    "before": "2026-01-23T19:19:14Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-03-17T18:23:25Z",
+    "publicDateAfter": "2015-03-17T18:23:25Z",
+    "labels": ["contact"],
+    "important": false,
+    "blocks": [
+      {"op":"removed","context":["Claim a delayed (deferred) State Pension","State Pension claim line"],"before":{"kind":"callout","text":"Welsh textphone: 0800 731 7339"},"diff":[{"op":"removed","text":"Welsh textphone: 0800 731 7339"}],"labels":["contact"]}
+    ],
+    "fromHash": "849779baf705f2bef1140e896aafcba1fb058380981ee646a889b1e68e9f44cc",
+    "toHash": "0f8cab91550f3d7f6f8a4e52c74f9b4297400f0955cc3ab1143e09dae476efb1"
+  },
+  {
+    "id": "/state-pension@2025-11-09T23:20:36Z",
+    "path": "/state-pension",
+    "title": "The basic State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-09T16:58:06Z",
+    "before": "2025-11-09T23:20:36Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-03-17T18:23:25Z",
+    "publicDateAfter": "2015-03-17T18:23:25Z",
+    "labels": ["contact"],
+    "important": false,
+    "blocks": [
+      {"op":"removed","context":["Claim a delayed (deferred) State Pension","State Pension claim line"],"before":{"kind":"callout","text":"Textphone: 0800 731 7339"},"diff":[{"op":"removed","text":"Textphone: 0800 731 7339"}],"labels":["contact"]}
+    ],
+    "fromHash": "a1d7ee3dafbd96215a29a26983b2da0621025d9a2dd2f449493644f8fd021c21",
+    "toHash": "849779baf705f2bef1140e896aafcba1fb058380981ee646a889b1e68e9f44cc"
+  }
+]

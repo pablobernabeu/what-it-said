@@ -1,0 +1,33 @@
+{
+  "path": "/biometric-residence-permits",
+  "title": "Biometric residence permits (BRPs)",
+  "documentType": "answer",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:48:31Z",
+  "lastConfirmed": "2026-12-16T16:48:31Z",
+  "publicUpdatedAt": "2024-10-31T17:00:02Z",
+  "latestChangeNote": null,
+  "hash": "c245cd66c82008a0987b186158b44e01a819b703007c4558bec2b5025aa5b8f8",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Biometric residence permits (BRPs)"},
+    {"kind":"paragraph","text":"Biometric residence permits (BRPs) were used to prove immigration status. You might have a BRP if you were granted permission to live or work in the UK on or before 31 October 2024."},
+    {"kind":"paragraph","text":"All BRPs have now expired and have been replaced by eVisas. An eVisa is a digital record of your identity and immigration status. If you still have permission to stay in the UK, you can access your eVisa."},
+    {"kind":"paragraph","text":"You cannot use an expired BRP:"},
+    {"kind":"list-item","text":"to extend or apply for permission to stay in the UK"},
+    {"kind":"list-item","text":"as evidence of identity or immigration status"},
+    {"kind":"heading","level":2,"text":"Using your eVisa"},
+    {"kind":"paragraph","text":"You can use your eVisa to:"},
+    {"kind":"list-item","text":"prove your right to rent and work in the UK"},
+    {"kind":"list-item","text":"apply to extend your permission to stay in the UK"},
+    {"kind":"paragraph","text":"You’ll need a UKVI account to access your eVisa."},
+    {"kind":"heading","level":2,"text":"Sign in to your UKVI account"},
+    {"kind":"paragraph","text":"Sign in to your UKVI account to view your eVisa and get a share code.","links":[{"text":"view your eVisa and get a share code","href":"/evisa/view-evisa-get-share-code-prove-immigration-status"}]},
+    {"kind":"paragraph","text":"If you used your BRP to create a UKVI account, use this to sign in."},
+    {"kind":"paragraph","text":"If you have updated your UKVI account with your passport details, use your passport number to sign in."},
+    {"kind":"heading","level":3,"text":"If there’s a problem signing in"},
+    {"kind":"paragraph","text":"Check that you have finished setting up your UKVI account to access your eVisa.","links":[{"text":"setting up your UKVI account to access your eVisa","href":"/evisa/set-up-ukvi-account"}]},
+    {"kind":"paragraph","text":"If you created your account using your BRP and have since updated your UKVI account with your passport details, you need to use your passport number to sign in instead."},
+    {"kind":"heading","level":2,"text":"Create a UKVI account"},
+    {"kind":"paragraph","text":"If you do not have a UKVI account, you can create one to access your eVisa.","links":[{"text":"access your eVisa","href":"/evisa/set-up-ukvi-account"}]}
+  ]
+}

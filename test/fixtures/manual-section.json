@@ -1,0 +1,11 @@
+{
+ "base_path": "/guidance/calculating-the-minimum-wage/overview",
+ "title": "Overview",
+ "description": "Introduction to this manual on how to calculate the minimum wage.",
+ "document_type": "manual_section",
+ "schema_name": "manual_section",
+ "public_updated_at": "2025-04-01T09:00:12+01:00",
+ "details": {
+  "body": "<p>The national minimum wage is the legal minimum hourly rate of pay for workers over the compulsory school age, generally 16 years of age.</p>\n\n<p>There are different minimum wage rates for workers depending on their age. The top rate (called the National Living Wage) applies to workers aged 21 and over. (Until 1 April 2024 it applied to workers aged 23 and over.) Other rates are known as National Minimum Wage rates. This guidance applies to all workers, regardless of which rate applies to them.</p>\n\n<p>For ease of reference, the remainder of this guidance uses ‘minimum wage’ as a collective term to refer to both the National Minimum Wage and the National Living Wage.</p>\n\n<p>The ‘real living wage’ is a voluntary rate proposed by the Living Wage Foundation that has no statutory basis and is not the subject of this guidance.</p>"
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "path": "/guidance/calculating-the-minimum-wage/overview",
+  "title": "Overview",
+  "documentType": "manual_section",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:01Z",
+  "lastConfirmed": "2026-12-16T16:49:01Z",
+  "publicUpdatedAt": "2025-04-01T08:00:12Z",
+  "latestChangeNote": {
+    "date": "2025-04-01T08:00:11Z",
+    "note": "Page updated to reflect that the manual now uses 2025 to 2026 minimum wage rates and age bands,"
+  },
+  "hash": "4223cf45aae33f84b513140bdd4cf4475ac171872834e609d4491ca4743359d0",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Overview"},
+    {"kind":"paragraph","text":"Introduction to this manual on how to calculate the minimum wage."},
+    {"kind":"paragraph","text":"The national minimum wage is the legal minimum hourly rate of pay for workers over the compulsory school age, generally 16 years of age."},
+    {"kind":"paragraph","text":"There are different minimum wage rates for workers depending on their age. The top rate (called the National Living Wage) applies to workers aged 21 and over. (Until 1 April 2024 it applied to workers aged 23 and over.) Other rates are known as National Minimum Wage rates. This guidance applies to all workers, regardless of which rate applies to them."},
+    {"kind":"paragraph","text":"For ease of reference, the remainder of this guidance uses ‘minimum wage’ as a collective term to refer to both the National Minimum Wage and the National Living Wage."},
+    {"kind":"paragraph","text":"The ‘real living wage’ is a voluntary rate proposed by the Living Wage Foundation that has no statutory basis and is not the subject of this guidance."},
+    {"kind":"heading","level":2,"text":"Using this guidance"},
+    {"kind":"paragraph","text":"This is general guidance designed to assist employers in calculating minimum wage entitlement; all references to ‘you’ or ‘your’ therefore relate to employers. It may be used by employers, and also by workers, to help gain and check understanding of the minimum wage rules. However, it does not and cannot provide definitive answers to individual queries. It is not intended to be relied upon in any specific context or as a substitute for seeking advice on specific circumstances, as each case may be different."},
+    {"kind":"paragraph","text":"The Checklist for employers highlights common causes of minimum wage underpayment and includes links to the relevant sections of this guidance. Example scenarios and example calculations (using 2025 to 2026 minimum wage rates and age bands, and using figures rounded to the nearest number for clarity) are also included throughout the guidance to assist employers further.","links":[{"text":"Checklist for employers","href":"/guidance/calculating-the-minimum-wage/a-checklist-for-employers"}]},
+    {"kind":"paragraph","text":"Anyone, whether worker or employer, who is unsure about any aspect of minimum wage entitlement can contact the Acas Helpline on 0300 123 1100, Monday to Friday 8am to 6pm for free, impartial and confidential advice."},
+    {"kind":"heading","level":2,"text":"National Minimum Wage rates"},
+    {"kind":"paragraph","text":"You are legally responsible for paying the correct minimum wage rates to eligible workers. There are 4 rates:"},
+    {"kind":"list-item","text":"the National Living Wage rate for workers aged 21 and over (from 1 April 2024, previously 23 and over)"},
+    {"kind":"list-item","text":"the 18 to 20 year old rate"},
+    {"kind":"list-item","text":"the rate for under 18 year olds over compulsory school age"},
+    {"kind":"list-item","text":"the apprentice rate"},
+    {"kind":"paragraph","text":"To view the current minimum wage rates see National Minimum Wage and National Living Wage rates.","links":[{"text":"National Minimum Wage and National Living Wage rates","href":"/national-minimum-wage-rates"}]},
+    {"kind":"paragraph","text":"When a worker reaches the age of 18 or 21 years they will move on to a new minimum wage rate. You are responsible for holding accurate information about your workers’ ages to ensure this happens."},
+    {"kind":"paragraph","text":"The rates are reviewed each year and any changes are implemented with effect from 1 April. Prior to 2017, the rates were reviewed and/or changed in October."},
+    {"kind":"paragraph","text":"Any increase to a new minimum wage rate, whether due to the annual increase or a worker moving up to the new age rate, must be paid for the first pay reference period that begins on or after the day of the rate increase.","links":[{"text":"pay reference period","href":"/guidance/calculating-the-minimum-wage/calculating-the-minimum-wage#pay-counted-during-a-pay-reference-period-for-the-purposes-of-the-minimum-wage"}]},
+    {"kind":"list-item","text":"Next section: Eligibility for the minimum wage","links":[{"text":"Next section: Eligibility for the minimum wage","href":"/guidance/calculating-the-minimum-wage/eligibility-for-the-minimum-wage"}]}
+  ]
+}

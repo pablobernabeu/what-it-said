@@ -1,0 +1,27 @@
+[
+  {
+    "id": "/holiday-entitlement-rights@2026-07-13T13:25:42Z",
+    "path": "/holiday-entitlement-rights",
+    "title": "Holiday entitlement",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-19T21:36:22Z",
+    "before": "2026-07-13T13:25:42Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2014-11-17T13:29:29Z",
+    "publicDateAfter": "2014-11-17T13:29:29Z",
+    "labels": ["link","wording","date","obligation","condition","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Entitlement","Other aspects of holiday entitlement"],"lead":"Workers have the right to:","before":{"kind":"list-item","text":"get holiday pay","links":[{"text":"get holiday pay","href":"/holiday-entitlement-rights/holiday-pay-the-basics"}]},"after":{"kind":"list-item","text":"get holiday pay","links":[{"text":"get holiday pay","href":"/holiday-entitlement-rights/holiday-pay"}]},"diff":[{"op":"same","text":"get holiday pay"}],"labels":["link"]},
+      {"op":"changed","context":["Calculate leave entitlement","If a worker was unable to take leave"],"lead":"Workers can carry over their whole leave entitlement if any of the following apply:","before":{"kind":"list-item","text":"they did not receive ‘rolled-up holiday pay’ that they were entitled to","links":[{"text":"‘rolled-up holiday pay’","href":"/holiday-entitlement-rights/holiday-pay-the-basics"}]},"after":{"kind":"list-item","text":"they did not receive ‘rolled-up holiday pay’ that they were entitled to","links":[{"text":"‘rolled-up holiday pay’","href":"/holiday-entitlement-rights/holiday-pay"}]},"diff":[{"op":"same","text":"they did not receive ‘rolled-up holiday pay’ that they were entitled to"}],"labels":["link"]},
+      {"op":"added","context":["Holiday pay"],"after":{"kind":"heading","level":2,"text":"Keeping records"},"diff":[{"op":"added","text":"Keeping records"}],"labels":["wording"]},
+      {"op":"added","context":["Holiday pay","Keeping records"],"after":{"kind":"paragraph","text":"From 6 April 2026, employers must keep detailed records of annual leave and holiday pay for a minimum of 6 years from the date they were made. For example, they should document the number of annual leave days taken and how much holiday pay is paid."},"diff":[{"op":"added","text":"From 6 April 2026, employers must keep detailed records of annual leave and holiday pay for a minimum of 6 years from the date they were made. For example, they should document the number of annual leave days taken and how much holiday pay is paid."}],"labels":["date","obligation"]},
+      {"op":"added","context":["Holiday pay","Keeping records"],"after":{"kind":"paragraph","text":"Employers can choose how to create, maintain and keep records."},"diff":[{"op":"added","text":"Employers can choose how to create, maintain and keep records."}],"labels":["obligation"]},
+      {"op":"added","context":["Holiday pay","Keeping records"],"after":{"kind":"callout","text":"Employers may have to pay a fine if they cannot show that they keep holiday records."},"diff":[{"op":"added","text":"Employers may have to pay a fine if they cannot show that they keep holiday records."}],"labels":["obligation","condition","negation"]}
+    ],
+    "fromHash": "0e23887b6f82361937b6cd41797d7232b64491b6c0eb432aafabec0767888743",
+    "toHash": "62b9f4d7bbf04767bd5b0fc8f8921c673c191b9242c93734a556e1054d8f0ed0"
+  }
+]

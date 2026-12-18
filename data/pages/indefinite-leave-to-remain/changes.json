@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/indefinite-leave-to-remain@2026-03-10T19:59:10Z",
+    "path": "/indefinite-leave-to-remain",
+    "title": "Check if you can get indefinite leave to remain",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-16T21:04:34Z",
+    "before": "2026-03-10T19:59:10Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-29T14:31:08Z",
+    "publicDateAfter": "2024-11-29T14:31:08Z",
+    "labels": ["wording","date","obligation","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":[],"after":{"kind":"heading","level":3,"text":"British National (Overseas) visa"},"diff":[{"op":"added","text":"British National (Overseas) visa"}],"labels":["wording"]},
+      {"op":"added","context":["British National (Overseas) visa"],"after":{"kind":"paragraph","text":"You can apply if you have a British National (Overseas) visa and you’ve been living in the UK for 5 years.","links":[{"text":"British National (Overseas) visa","href":"/british-national-overseas-bno-visa/settle-in-the-uk"}]},"diff":[{"op":"added","text":"You can apply if you have a British National (Overseas) visa and you’ve been living in the UK for 5 years."}],"labels":["date","obligation","condition","link"]}
+    ],
+    "fromHash": "0f4e60197d8cfa374d6fc465e23a2d129c03c2232d4808d496270ad56e506ed2",
+    "toHash": "807bd92ac7d133e9554d0a92a03bd1363323a2975c5e2ad509e099f609b03c05"
+  }
+]

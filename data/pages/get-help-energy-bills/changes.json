@@ -1,0 +1,43 @@
+[
+  {
+    "id": "/get-help-energy-bills@2026-12-16T16:49:29Z",
+    "path": "/get-help-energy-bills",
+    "title": "Help with your energy bills",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-12T13:50:44Z",
+    "before": "2026-12-16T16:49:29Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2023-01-24T17:01:56Z",
+    "publicDateAfter": "2023-01-24T17:01:56Z",
+    "labels": ["amount","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["If you're on benefits or have a low income","Other help"],"lead":"You may be able to get other kinds of support, including:","after":{"kind":"list-item","text":"a £100 Household Energy Payment if you live in England and your home is in council tax band A, B, C or D","links":[{"text":"Household Energy Payment","href":"/government/publications/household-energy-payment-2027-factsheet-for-households"}]},"diff":[{"op":"added","text":"a £100 Household Energy Payment if you live in England and your home is in council tax band A, B, C or D"}],"labels":["amount","condition","link"]}
+    ],
+    "fromHash": "93437c33cd94df049805fc85d799e535ef5d1ab73c3be27ca41069c22360410e",
+    "toHash": "3592b813689b4cd11e6a19d019ac4ef0fe5e51a2546e8524ae5eaa0eb058e34e"
+  },
+  {
+    "id": "/get-help-energy-bills@2026-11-12T13:50:44Z",
+    "path": "/get-help-energy-bills",
+    "title": "Help with your energy bills",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-15T06:08:09Z",
+    "before": "2026-11-12T13:50:44Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2023-01-24T17:01:56Z",
+    "publicDateAfter": "2023-01-24T17:01:56Z",
+    "labels": ["date","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["If you're on benefits or have a low income","Warm Home Discount Scheme"],"before":{"kind":"paragraph","text":"You could get £150 off your electricity bill for winter 2025 to 2026 under the Warm Home Discount Scheme if you either:","links":[{"text":"Warm Home Discount Scheme","href":"/the-warm-home-discount-scheme"}]},"after":{"kind":"paragraph","text":"You could get £150 off your electricity bill under the Warm Home Discount Scheme if you either:","links":[{"text":"Warm Home Discount Scheme","href":"/the-warm-home-discount-scheme"}]},"diff":[{"op":"same","text":"You could get £150 off your electricity bill "},{"op":"removed","text":"for winter 2025 to 2026 "},{"op":"same","text":"under the Warm Home Discount Scheme if you either:"}],"labels":["date"]},
+      {"op":"changed","context":["If you're on benefits or have a low income","Other help"],"lead":"You may be able to get other kinds of support, including:","before":{"kind":"list-item","text":"help from the Household Support Fund from your local council","links":[{"text":"Household Support Fund","href":"/cost-living-help-local-council"}]},"after":{"kind":"list-item","text":"help from the Crisis and Resilience Fund from your local council","links":[{"text":"Crisis and Resilience Fund","href":"/cost-living-help-local-council"}]},"diff":[{"op":"same","text":"help from the "},{"op":"removed","text":"Household Support"},{"op":"added","text":"Crisis and Resilience"},{"op":"same","text":" Fund from your local council"}],"labels":["wording"]}
+    ],
+    "fromHash": "49573fdd895f43e9686f75a9bacc965c0404f74a02913f6cc2d1dbeb53b00b82",
+    "toHash": "93437c33cd94df049805fc85d799e535ef5d1ab73c3be27ca41069c22360410e"
+  }
+]

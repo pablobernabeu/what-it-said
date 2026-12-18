@@ -1,0 +1,76 @@
+[
+  {
+    "id": "/national-minimum-wage-rates@2026-11-14T22:51:47Z",
+    "path": "/national-minimum-wage-rates",
+    "title": "National Minimum Wage and National Living Wage rates",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-08T10:11:09Z",
+    "before": "2026-11-14T22:51:47Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-30T11:07:08Z",
+    "publicDateAfter": "2024-10-30T11:07:08Z",
+    "labels": ["amount","date"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Current rates"],"after":{"kind":"table-row","text":"April 2027 | £13.21 | £11.27 | £8.31 | £8.31"},"diff":[{"op":"added","text":"April 2027 | £13.21 | £11.27 | £8.31 | £8.31"}],"labels":["amount","date"]}
+    ],
+    "fromHash": "d1560b0e81c91144b46189633b49731e97f4f93bfa3277a6e2ccac7bf64e51e6",
+    "toHash": "6a51b21007a6ecce772120fcf7a8eb3b946334eec6cb0b724f277eaefcb387f9"
+  },
+  {
+    "id": "/national-minimum-wage-rates@2026-04-18T10:15:42Z",
+    "path": "/national-minimum-wage-rates",
+    "title": "National Minimum Wage and National Living Wage rates",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-16T03:52:21Z",
+    "before": "2026-04-18T10:15:42Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-30T11:07:08Z",
+    "publicDateAfter": "2024-10-30T11:07:08Z",
+    "labels": ["amount","date","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Apprentices"],"before":{"kind":"callout","text":"An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £7.55."},"after":{"kind":"callout","text":"An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of £8."},"diff":[{"op":"same","text":"An apprentice aged 21 in the first year of their apprenticeship is entitled to a minimum hourly rate of "},{"op":"removed","text":"£7.55"},{"op":"added","text":"£8"},{"op":"same","text":"."}],"labels":["amount"]},
+      {"op":"changed","context":["Apprentices"],"before":{"kind":"callout","text":"An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.21."},"after":{"kind":"callout","text":"An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of £12.71."},"diff":[{"op":"same","text":"An apprentice aged 21 who has completed the first year of their apprenticeship is entitled to a minimum hourly rate of "},{"op":"removed","text":"£12.21"},{"op":"added","text":"£12.71"},{"op":"same","text":"."}],"labels":["amount"]},
+      {"op":"changed","context":["Previous rates"],"before":{"kind":"paragraph","text":"The following rates were for the National Living Wage and the National Minimum Wage from April 2018."},"after":{"kind":"paragraph","text":"The following rates were for the National Living Wage and the National Minimum Wage from April 2019."},"diff":[{"op":"same","text":"The following rates were for the National Living Wage and the National Minimum Wage from "},{"op":"removed","text":"April 2018"},{"op":"added","text":"April 2019"},{"op":"same","text":"."}],"labels":["date"]},
+      {"op":"changed","context":[],"before":{"kind":"heading","level":3,"text":"Rates from 1 April 2024"},"after":{"kind":"heading","level":3,"text":"Rates between 1 April 2024 and 31 March 2026"},"diff":[{"op":"same","text":"Rates "},{"op":"removed","text":"from"},{"op":"added","text":"between"},{"op":"same","text":" 1 April 2024"},{"op":"added","text":" and 31 March 2026"}],"labels":["date"]},
+      {"op":"changed","context":["Rates between 1 April 2024 and 31 March 2026"],"before":{"kind":"paragraph","text":"From 1 April 2024 the National Living Wage has been for those aged 21 and over."},"after":{"kind":"paragraph","text":"Since 1 April 2024 the National Living Wage has been for those aged 21 and over."},"diff":[{"op":"removed","text":"From"},{"op":"added","text":"Since"},{"op":"same","text":" 1 April 2024 the National Living Wage has been for those aged 21 and over."}],"labels":["wording"]},
+      {"op":"changed","context":["Rates between 1 April 2024 and 31 March 2026"],"contextBefore":["Current rates"],"before":{"kind":"table-row","text":"April 2025 | £12.21 | £10 | £7.55 | £7.55"},"after":{"kind":"table-row","text":"April 2025 to March 2026 | £12.21 | £10 | £7.55 | £7.55"},"diff":[{"op":"same","text":"April 2025 "},{"op":"added","text":"to March 2026 "},{"op":"same","text":"| £12.21 | £10 | £7.55 | £7.55"}],"labels":["date"]},
+      {"op":"changed","context":["Rates between 1 April 2024 and 31 March 2026"],"before":{"kind":"table-row","text":"April 2024 | £11.44 | £8.60 | £6.40 | £6.40"},"after":{"kind":"table-row","text":"April 2024 to March 2025 | £11.44 | £8.60 | £6.40 | £6.40"},"diff":[{"op":"same","text":"April 2024 "},{"op":"added","text":"to March 2025 "},{"op":"same","text":"| £11.44 | £8.60 | £6.40 | £6.40"}],"labels":["date"]},
+      {"op":"removed","context":["Rates before 1 April 2021"],"before":{"kind":"table-row","text":"April 2018 to March 2019 | £7.83 | £7.38 | £5.90 | £4.20 | £3.70"},"diff":[{"op":"removed","text":"April 2018 to March 2019 | £7.83 | £7.38 | £5.90 | £4.20 | £3.70"}],"labels":["amount","date"]}
+    ],
+    "fromHash": "342bd9f80cbfd4846cbda942441de033f0c27bf9b15bc64416820c50e68ae53b",
+    "toHash": "d1560b0e81c91144b46189633b49731e97f4f93bfa3277a6e2ccac7bf64e51e6"
+  },
+  {
+    "id": "/national-minimum-wage-rates@2025-12-04T19:37:52Z",
+    "path": "/national-minimum-wage-rates",
+    "title": "National Minimum Wage and National Living Wage rates",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-18T16:59:11Z",
+    "before": "2025-12-04T19:37:52Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-30T11:07:08Z",
+    "publicDateAfter": "2024-10-30T11:07:08Z",
+    "labels": ["date","amount","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Current rates"],"before":{"kind":"paragraph","text":"From April 2025, the rates are:"},"diff":[{"op":"removed","text":"From April 2025, the rates are:"}],"labels":["date"]},
+      {"op":"removed","context":["Current rates"],"lead":"From April 2025, the rates are:","before":{"kind":"list-item","text":"£12.21 (aged 21 and over)"},"diff":[{"op":"removed","text":"£12.21 (aged 21 and over)"}],"labels":["amount","condition"]},
+      {"op":"removed","context":["Current rates"],"lead":"From April 2025, the rates are:","before":{"kind":"list-item","text":"£10 (aged 18 to 20)"},"diff":[{"op":"removed","text":"£10 (aged 18 to 20)"}],"labels":["amount"]},
+      {"op":"removed","context":["Current rates"],"lead":"From April 2025, the rates are:","before":{"kind":"list-item","text":"£7.55 (aged under 18)"},"diff":[{"op":"removed","text":"£7.55 (aged under 18)"}],"labels":["amount"]},
+      {"op":"removed","context":["Current rates"],"lead":"From April 2025, the rates are:","before":{"kind":"list-item","text":"£7.55 (apprentice rate)"},"diff":[{"op":"removed","text":"£7.55 (apprentice rate)"}],"labels":["amount"]},
+      {"op":"added","context":["Current rates"],"elsewhere":true,"after":{"kind":"table-row","text":" | 21 and over | 18 to 20 | Under 18 | Apprentice"},"diff":[{"op":"added","text":" | 21 and over | 18 to 20 | Under 18 | Apprentice"}],"labels":["amount","condition"]},
+      {"op":"added","context":["Current rates"],"after":{"kind":"table-row","text":"April 2025 | £12.21 | £10 | £7.55 | £7.55"},"diff":[{"op":"added","text":"April 2025 | £12.21 | £10 | £7.55 | £7.55"}],"labels":["amount","date"]},
+      {"op":"added","context":["Current rates"],"after":{"kind":"table-row","text":"April 2026 | £12.71 | £10.85 | £8 | £8"},"diff":[{"op":"added","text":"April 2026 | £12.71 | £10.85 | £8 | £8"}],"labels":["amount","date"]}
+    ],
+    "fromHash": "936d21cd0de235521362ab3893b00fb1bb3189aa1c89401558e856af3a4eb590",
+    "toHash": "342bd9f80cbfd4846cbda942441de033f0c27bf9b15bc64416820c50e68ae53b"
+  }
+]

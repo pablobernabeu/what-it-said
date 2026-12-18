@@ -1,0 +1,41 @@
+{
+  "path": "/self-employed-national-insurance-rates",
+  "title": "Self-employed National Insurance rates",
+  "documentType": "answer",
+  "source": "common-crawl",
+  "seen": "2026-01-23T11:02:44Z",
+  "lastConfirmed": "2026-05-20T09:50:20Z",
+  "publicUpdatedAt": "2015-02-10T17:25:05Z",
+  "latestChangeNote": null,
+  "sentOutAt": "2026-01-21T13:56:25Z",
+  "warc": [
+    {"time":"2026-01-23T11:02:44Z","path":"/self-employed-national-insurance-rates","crawl":"CC-MAIN-2026-04","file":"crawl-data/CC-MAIN-2026-04/segments/1768220836600.92/warc/CC-MAIN-20260123095607-20260123125607-00358.warc.gz","offset":619516752,"length":15617},
+    {"time":"2026-05-20T09:50:20Z","path":"/self-employed-national-insurance-rates","crawl":"CC-MAIN-2026-21","file":"crawl-data/CC-MAIN-2026-21/segments/1778213377043.87/warc/CC-MAIN-20260520092341-20260520122341-00358.warc.gz","offset":641283622,"length":15582}
+  ],
+  "hash": "8f4f1a92e78ce24c5d88642434ecdd2ae4595187d4da0eee6547d250c446f80c",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Self-employed National Insurance rates"},
+    {"kind":"paragraph","text":"The class you pay depends on your profits."},
+    {"kind":"paragraph","text":"You work out your profits by deducting your expenses from your self-employed income.","links":[{"text":"expenses from your self-employed income","href":"/expenses-if-youre-self-employed"}]},
+    {"kind":"callout","text":"This guide is also available in Welsh (Cymraeg).","links":[{"text":"in Welsh (Cymraeg)","href":"/cyfraddau-yswiriant-gwladol-ir-hunangyflogedig"}]},
+    {"kind":"heading","level":2,"text":"If your profits are £6,845 or more a year"},
+    {"kind":"paragraph","text":"Class 2 contributions are treated as having been paid to protect your National Insurance record. This means you do not have to pay Class 2 contributions."},
+    {"kind":"paragraph","text":"If your profits are more than £12,570 a year, you must pay Class 4 contributions."},
+    {"kind":"paragraph","text":"For tax year 2025 to 2026 you’ll pay:"},
+    {"kind":"list-item","text":"6% on profits over £12,570 up to £50,270"},
+    {"kind":"list-item","text":"2% on profits over £50,270"},
+    {"kind":"paragraph","text":"You can see National Insurance rates for past tax years.","links":[{"text":"National Insurance rates for past tax years","href":"/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions"}]},
+    {"kind":"heading","level":2,"text":"If your profits are less than £6,845 a year"},
+    {"kind":"paragraph","text":"You do not have to pay anything but you can choose to pay voluntary Class 2 contributions.","links":[{"text":"pay voluntary Class 2 contributions","href":"/voluntary-national-insurance-contributions"}]},
+    {"kind":"paragraph","text":"The Class 2 rate for tax year 2025 to 2026 is £3.50 a week."},
+    {"kind":"heading","level":2,"text":"How to pay"},
+    {"kind":"paragraph","text":"Most people pay Class 2 and Class 4 National Insurance through Self Assessment.","links":[{"text":"Self Assessment","href":"/self-assessment-tax-returns"}]},
+    {"kind":"callout","text":"You must tell HM Revenue and Customs (HMRC) when you become self-employed as a sole trader or as a partnership.","links":[{"text":"sole trader","href":"/set-up-sole-trader/register"},{"text":"as a partnership","href":"/set-up-business-partnership/register-partnership-with-hmrc"}]},
+    {"kind":"heading","level":3,"text":"Special rules for specific jobs"},
+    {"kind":"paragraph","text":"Some self-employed people do not pay National Insurance through Self Assessment, but may want to pay voluntary contributions. These are:","links":[{"text":"voluntary contributions","href":"/voluntary-national-insurance-contributions"}]},
+    {"kind":"list-item","text":"examiners, moderators, invigilators and people who set exam questions"},
+    {"kind":"list-item","text":"ministers of religion who do not receive a salary or stipend"},
+    {"kind":"list-item","text":"people who make investments for themselves or others - but not as a business and without getting a fee or commission"},
+    {"kind":"paragraph","text":"If you rent out a property, check whether you need you need to pay National Insurance.","links":[{"text":"check whether you need you need to pay National Insurance","href":"/renting-out-a-property/paying-tax"}]}
+  ]
+}

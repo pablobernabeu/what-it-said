@@ -1,0 +1,25 @@
+{
+  "path": "/apply-council-tax-reduction",
+  "title": "Apply for Council Tax Reduction",
+  "documentType": "local_transaction",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:28Z",
+  "lastConfirmed": "2026-12-16T16:49:28Z",
+  "publicUpdatedAt": "2022-05-27T07:44:02Z",
+  "latestChangeNote": null,
+  "hash": "f5ea662aa24ddc8d56e803ae7d77a86da9df43d2a11c291ffaba2d19a6a8abb3",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Apply for Council Tax Reduction"},
+    {"kind":"paragraph","text":"Apply to your local council for Council Tax Reduction (sometimes called Council Tax Support)."},
+    {"kind":"paragraph","text":"You’ll get a discount on your bill if you’re eligible."},
+    {"kind":"callout","text":"There’s a different scheme in Northern Ireland.","links":[{"text":"scheme in Northern Ireland","href":"http://www.nidirect.gov.uk/index/information-and-services/property-and-housing/rates/help-with-paying-your-rates.htm"}]},
+    {"kind":"paragraph","text":"You could be eligible if you’re on a low income or claim benefits. Your bill could be reduced by up to 100%."},
+    {"kind":"paragraph","text":"You can apply if you own your home, rent, are unemployed or working."},
+    {"kind":"paragraph","text":"What you get depends on:"},
+    {"kind":"list-item","text":"where you live - each council runs its own scheme"},
+    {"kind":"list-item","text":"your circumstances (for example income, number of children, benefits, residency status)"},
+    {"kind":"list-item","text":"your household income - this includes savings, pensions and your partner’s income"},
+    {"kind":"list-item","text":"if your children live with you"},
+    {"kind":"list-item","text":"if other adults live with you"}
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "/income-tax@2026-10-12T03:17:58Z",
+    "path": "/income-tax",
+    "title": "Income Tax: introduction",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-14T00:22:03Z",
+    "before": "2026-10-12T03:17:58Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-02-11T14:42:57Z",
+    "publicDateAfter": "2015-02-11T14:42:57Z",
+    "labels": ["link","wording","condition","obligation","date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","Income Tax allowances and reliefs"],"before":{"kind":"paragraph","text":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them.","links":[{"text":"tax reliefs","href":"/income-tax-reliefs"}]},"after":{"kind":"paragraph","text":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:"},"diff":[{"op":"same","text":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them"},{"op":"removed","text":"."},{"op":"added","text":", for example:"}],"labels":["link","wording"]},
+      {"op":"added","context":["Overview","Income Tax allowances and reliefs"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"charity donations","links":[{"text":"charity donations","href":"/donating-to-charity"}]},"diff":[{"op":"added","text":"charity donations"}],"labels":["link","wording"]},
+      {"op":"added","context":["Overview","Income Tax allowances and reliefs"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"job expenses","links":[{"text":"job expenses","href":"/tax-relief-for-employees"}]},"diff":[{"op":"added","text":"job expenses"}],"labels":["link","wording"]},
+      {"op":"added","context":["Overview","Income Tax allowances and reliefs"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"private pension contributions","links":[{"text":"private pension contributions","href":"/tax-on-your-private-pension/pension-tax-relief"}]},"diff":[{"op":"added","text":"private pension contributions"}],"labels":["link","wording"]},
+      {"op":"added","context":["Overview","Income Tax allowances and reliefs"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"maintenance payments","links":[{"text":"maintenance payments","href":"/income-tax-relief-maintenance-payments"}]},"diff":[{"op":"added","text":"maintenance payments"}],"labels":["link","wording"]},
+      {"op":"added","context":["Tax-free and taxable state benefits","Tax-free state benefits"],"lead":"The most common state benefits you do not have to pay Income Tax on are:","after":{"kind":"list-item","text":"Adult Disability Payment (ADP) in Scotland"},"diff":[{"op":"added","text":"Adult Disability Payment (ADP) in Scotland"}],"labels":["condition"]},
+      {"op":"removed","context":["Tax-free and taxable state benefits","Tax-free state benefits"],"lead":"The most common state benefits you do not have to pay Income Tax on are:","before":{"kind":"list-item","text":"Income Support - though you may have to pay tax on Income Support if you’re involved in a strike"},"diff":[{"op":"removed","text":"Income Support - though you may have to pay tax on Income Support if you’re involved in a strike"}],"labels":["obligation","condition"]},
+      {"op":"changed","context":["Check you're paying the right amount"],"before":{"kind":"paragraph","text":"You can see if you’re paying the right amount of Income Tax online. For the current tax year (6 April 2025 to 5 April 2026), you can:"},"after":{"kind":"paragraph","text":"You can see if you’re paying the right amount of Income Tax online. For the current tax year (6 April 2026 to 5 April 2027), you can:"},"diff":[{"op":"same","text":"You can see if you’re paying the right amount of Income Tax online. For the current tax year ("},{"op":"removed","text":"6 April 2025"},{"op":"added","text":"6 April 2026"},{"op":"same","text":" to "},{"op":"removed","text":"5 April 2026"},{"op":"added","text":"5 April 2027"},{"op":"same","text":"), you can:"}],"labels":["date"]},
+      {"op":"changed","context":["Check you're paying the right amount"],"lead":"You can also:","before":{"kind":"list-item","text":"check how much Income Tax you paid last year (6 April 2024 to 5 April 2025)","links":[{"text":"check how much Income Tax you paid last year (6 April 2024 to 5 April 2025)","href":"/check-income-tax-last-year"}]},"after":{"kind":"list-item","text":"check how much Income Tax you paid last year (6 April 2025 to 5 April 2026)","links":[{"text":"check how much Income Tax you paid last year (6 April 2025 to 5 April 2026)","href":"/check-income-tax-last-year"}]},"diff":[{"op":"same","text":"check how much Income Tax you paid last year ("},{"op":"removed","text":"6 April 2024"},{"op":"added","text":"6 April 2025"},{"op":"same","text":" to "},{"op":"removed","text":"5 April 2025"},{"op":"added","text":"5 April 2026"},{"op":"same","text":")"}],"labels":["date"]}
+    ],
+    "fromHash": "f137e65dd727362b5e6da1bdb46427e04250bca7cf1801baec246ef2b8c238f1",
+    "toHash": "59916032b41fb54c767f0fcbc6a8f23cec01766dca4005588db441bcb43713c6"
+  }
+]

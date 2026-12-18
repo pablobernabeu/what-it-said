@@ -1,0 +1,27 @@
+[
+  {
+    "id": "/your-rights-bailiffs@2026-09-04T18:13:56Z",
+    "path": "/your-rights-bailiffs",
+    "title": "Bailiff powers when they visit your home",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-18T14:22:47Z",
+    "before": "2026-09-04T18:13:56Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2014-12-17T09:49:05Z",
+    "publicDateAfter": "2014-12-17T09:49:05Z",
+    "labels": ["date","condition","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What you can do when a bailiff visits"],"before":{"kind":"paragraph","text":"Bailiffs must usually give you at least 7 days’ notice of their first visit."},"after":{"kind":"paragraph","text":"Bailiffs must usually give you at least 14 days’ notice of their first visit."},"diff":[{"op":"same","text":"Bailiffs must usually give you at least "},{"op":"removed","text":"7"},{"op":"added","text":"14"},{"op":"same","text":" days’ notice of their first visit."}],"labels":["date"]},
+      {"op":"removed","context":["What you can do when a bailiff visits","Check the bailiff’s identity"],"lead":"If they say they’re an Approved Enforcement Agent, check they’re from one of the following companies:","before":{"kind":"list-item","text":"Excel Civil Enforcement Limited"},"diff":[{"op":"removed","text":"Excel Civil Enforcement Limited"}],"labels":["condition"]},
+      {"op":"removed","context":["What you can do when a bailiff visits","Check the bailiff’s identity"],"lead":"If they say they’re an Approved Enforcement Agent, check they’re from one of the following companies:","before":{"kind":"list-item","text":"Swift Credit Services Limited"},"diff":[{"op":"removed","text":"Swift Credit Services Limited"}],"labels":["condition"]},
+      {"op":"changed","context":["What you can do when a bailiff visits","What bailiffs can and cannot take"],"before":{"kind":"paragraph","text":"Bailiffs can take luxury items, for example a TV or games console."},"after":{"kind":"paragraph","text":"Bailiffs can take non-essential items, for example a TV or games console."},"diff":[{"op":"same","text":"Bailiffs can take "},{"op":"removed","text":"luxury"},{"op":"added","text":"non-essential"},{"op":"same","text":" items, for example a TV or games console."}],"labels":["wording"]},
+      {"op":"moved","context":["What you can do when a bailiff visits","Help or advice"],"contextBefore":["What you can do when a bailiff visits","Help or advice"],"lead":"You can get free help or advice on dealing with bailiffs from:","leadBefore":"You can get free help or advice on dealing with bailiffs from:","before":{"kind":"list-item","text":"MoneyHelper","links":[{"text":"MoneyHelper","href":"https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt"}]},"after":{"kind":"list-item","text":"MoneyHelper","links":[{"text":"MoneyHelper","href":"https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt"}]},"diff":[{"op":"same","text":"MoneyHelper"}],"labels":["wording"]},
+      {"op":"moved","context":["What you can do when a bailiff visits","Help or advice"],"contextBefore":["What you can do when a bailiff visits","Help or advice"],"lead":"You can get free help or advice on dealing with bailiffs from:","leadBefore":"You can get free help or advice on dealing with bailiffs from:","before":{"kind":"list-item","text":"National Debtline","links":[{"text":"National Debtline","href":"https://www.nationaldebtline.org/EW/Pages/default.aspx"}]},"after":{"kind":"list-item","text":"National Debtline","links":[{"text":"National Debtline","href":"https://www.nationaldebtline.org/EW/Pages/default.aspx"}]},"diff":[{"op":"same","text":"National Debtline"}],"labels":["wording"]}
+    ],
+    "fromHash": "b08c6e99d85b179ba2d28b1ba16f16b8c13e3f9eabaec96f7c609ef540854e51",
+    "toHash": "5226bf402ac6370f3190ad4e736f1e67a6df15e7757127c23f6cc55833660780"
+  }
+]

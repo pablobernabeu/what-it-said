@@ -1,0 +1,15 @@
+{
+ "base_path": "/government/publications/how-the-nhs-charges-overseas-visitors-for-nhs-hospital-care/how-the-nhs-charges-overseas-visitors-for-nhs-hospital-care",
+ "title": "[Withdrawn] How charges for NHS healthcare apply to overseas visitors",
+ "description": null,
+ "document_type": "html_publication",
+ "schema_name": "html_publication",
+ "public_updated_at": "2020-12-31T23:01:43+00:00",
+ "withdrawn_notice": {
+  "explanation": "<div class=\"govspeak\"><p>The guidance has been superseded by <a href=\"https://www.gov.uk/government/publications/nhs-cost-recovery-overseas-visitors\">NHS cost recovery - overseas visitors</a>.</p>\n</div>",
+  "withdrawn_at": "2024-12-17T10:08:03Z"
+ },
+ "details": {
+  "body": "<div class=\"govspeak\"><p>Within England, free NHS hospital treatment is provided on the basis of someone being ‘ordinarily resident’. Being ordinarily resident is not dependent upon nationality, payment of UK taxes, National Insurance contributions, being registered with a <abbr title=\"general practitioner\">GP</abbr>, having an NHS number or owning property in the UK.</p>\n\n<p>Those who are not ordinarily resident in the UK, including former UK residents, are overseas visitors and may be charged for NHS services.</p>\n\n<p>Treatment in <abbr title=\"accident and emergency\">A&amp;E</abbr> departments and at <abbr title=\"general practitioner\">GP</abbr> surgeries remains free for all.</p></div>"
+ }
+}

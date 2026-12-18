@@ -1,0 +1,113 @@
+[
+  {
+    "id": "/life-in-the-uk-test@2026-12-16T16:48:39Z",
+    "path": "/life-in-the-uk-test",
+    "title": "Life in the UK Test",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-15T23:05:31Z",
+    "before": "2026-12-16T16:48:39Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-04T15:54:02Z",
+    "publicDateAfter": "2024-12-04T15:54:02Z",
+    "labels": ["wording","date","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Book the Life in the UK Test","Accepted forms of ID"],"before":{"kind":"paragraph","text":"If you do not have an eVisa (or cannot access it), you can use one of the following forms of ID to book the test:"},"after":{"kind":"paragraph","text":"If you do not have an eVisa or cannot access it, you can use one of the following forms of ID to book the test:"},"diff":[{"op":"same","text":"If you do not have an eVisa "},{"op":"removed","text":"("},{"op":"same","text":"or cannot access it"},{"op":"removed","text":")"},{"op":"same","text":", you can use one of the following forms of ID to book the test:"}],"labels":["wording"]},
+      {"op":"removed","context":["Book the Life in the UK Test","Accepted forms of ID"],"lead":"If you do not have an eVisa (or cannot access it), you can use one of the following forms of ID to book the test:","before":{"kind":"list-item","text":"biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 24 months after the expiry date printed on the card or before 31 December 2026, whichever comes first"},"diff":[{"op":"removed","text":"biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 24 months after the expiry date printed on the card or before 31 December 2026, whichever comes first"}],"labels":["date","obligation","condition"]}
+    ],
+    "fromHash": "2c787eb9f2967b663d30160eaec995170d8bbe8990d1f7e99f277594ea0753f4",
+    "toHash": "049f4eb6ff328bb4d1052ef49fe71fb20c5b1a01f2d5562c4673c9483113d5f5"
+  },
+  {
+    "id": "/life-in-the-uk-test@2026-10-06T17:33:34Z",
+    "path": "/life-in-the-uk-test",
+    "title": "Life in the UK Test",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-11T14:56:47Z",
+    "before": "2026-10-06T17:33:34Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-04T15:54:02Z",
+    "publicDateAfter": "2024-12-04T15:54:02Z",
+    "labels": ["obligation","wording","link","contact"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Book the Life in the UK Test"],"before":{"kind":"paragraph","text":"You need to take the test as part of your application for British citizenship or settlement in the UK."},"after":{"kind":"paragraph","text":"You may need to take the test as part of your application for British citizenship or settlement in the UK. When you apply, check the guidance and application form to find out if you need to take a Life in the UK Test."},"diff":[{"op":"same","text":"You "},{"op":"added","text":"may "},{"op":"same","text":"need to take the test as part of your application for British citizenship or settlement in the UK"},{"op":"added","text":". When you apply, check the guidance and application form to find out if you need to take a Life in the UK Test"},{"op":"same","text":"."}],"labels":["obligation"]},
+      {"op":"changed","context":["Book the Life in the UK Test"],"before":{"kind":"paragraph","text":"You must book your Life in the UK Test online at least 3 days in advance. It costs £50."},"after":{"kind":"paragraph","text":"You must book your test online at least 3 days in advance. It costs £50."},"diff":[{"op":"same","text":"You must book your "},{"op":"removed","text":"Life in the UK Test"},{"op":"added","text":"test"},{"op":"same","text":" online at least 3 days in advance. It costs £50."}],"labels":["wording"]},
+      {"op":"changed","context":["Book the Life in the UK Test","Accepted forms of ID"],"before":{"kind":"paragraph","text":"If you do not have any of these documents, email the Home Office for help."},"after":{"kind":"paragraph","text":"If you do not have any of these documents, contact UKVI for help.","links":[{"text":"contact UKVI","href":"/contact-ukvi-inside-outside-uk"}]},"diff":[{"op":"same","text":"If you do not have any of these documents, "},{"op":"removed","text":"email the Home Office"},{"op":"added","text":"contact UKVI"},{"op":"same","text":" for help."}],"labels":["link","wording"]},
+      {"op":"removed","context":["Book the Life in the UK Test","Accepted forms of ID"],"before":{"kind":"callout","text":"Nationality enquiries"},"diff":[{"op":"removed","text":"Nationality enquiries"}],"labels":["wording"]},
+      {"op":"removed","context":["Book the Life in the UK Test","Accepted forms of ID"],"before":{"kind":"callout","text":"nationalityenquiries@homeoffice.gov.uk","links":[{"text":"nationalityenquiries@homeoffice.gov.uk","href":"mailto:nationalityenquiries@homeoffice.gov.uk"}]},"diff":[{"op":"removed","text":"nationalityenquiries@homeoffice.gov.uk"}],"labels":["contact","link"]}
+    ],
+    "fromHash": "5d74e1b65a301d37dcce0699ae547608d3c20301f086af5ffe70e38b5c2a3cda",
+    "toHash": "2c787eb9f2967b663d30160eaec995170d8bbe8990d1f7e99f277594ea0753f4"
+  },
+  {
+    "id": "/life-in-the-uk-test@2026-06-10T03:15:43Z",
+    "path": "/life-in-the-uk-test",
+    "title": "Life in the UK Test",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-06-07T23:42:05Z",
+    "before": "2026-06-10T03:15:43Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-04T15:54:02Z",
+    "publicDateAfter": "2024-12-04T15:54:02Z",
+    "labels": ["date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Book the Life in the UK Test","Accepted forms of ID"],"lead":"If you do not have an eVisa (or cannot access it), you can use one of the following forms of ID to book the test:","before":{"kind":"list-item","text":"biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 18 months after the expiry date printed on the card"},"after":{"kind":"list-item","text":"biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 24 months after the expiry date printed on the card or before 31 December 2026, whichever comes first"},"diff":[{"op":"same","text":"biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than "},{"op":"removed","text":"18"},{"op":"added","text":"24"},{"op":"same","text":" months after the expiry date printed on the card"},{"op":"added","text":" or before 31 December 2026, whichever comes first"}],"labels":["date"]}
+    ],
+    "fromHash": "8a825a7c858b11df4dacdd906f421ef7657c61871742a2c192ebf3bf7cff6bff",
+    "toHash": "5d74e1b65a301d37dcce0699ae547608d3c20301f086af5ffe70e38b5c2a3cda"
+  },
+  {
+    "id": "/life-in-the-uk-test@2025-12-06T06:06:05Z",
+    "path": "/life-in-the-uk-test",
+    "title": "Life in the UK Test",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-13T23:50:22Z",
+    "before": "2025-12-06T06:06:05Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-04T15:54:02Z",
+    "publicDateAfter": "2024-12-04T15:54:02Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Book the Life in the UK Test","Accepted forms of ID"],"before":{"kind":"paragraph","text":"If you have an eVisa, you should use a share code to book the test. You’ll need to sign in to your UKVI account to view your eVisa and get a share code.","links":[{"text":"view your eVisa and get a share code","href":"/evisa/view-evisa-get-share-code-prove-immigration-status"}]},"after":{"kind":"paragraph","text":"If you have an eVisa (a digital record of your identity and immigration status), you should use a share code to book the test. You’ll need to sign in to your UK Visas and Immigration (UKVI) account to view your eVisa and get a share code.","links":[{"text":"view your eVisa and get a share code","href":"/evisa/view-evisa-get-share-code-prove-immigration-status"}]},"diff":[{"op":"same","text":"If you have an eVisa"},{"op":"added","text":" (a digital record of your identity and immigration status)"},{"op":"same","text":", you should use a share code to book the test. You’ll need to sign in to your "},{"op":"added","text":"UK Visas and Immigration ("},{"op":"same","text":"UKVI"},{"op":"added","text":")"},{"op":"same","text":" account to view your eVisa and get a share code."}],"labels":["wording"]}
+    ],
+    "fromHash": "3b9ad1b706f354127b647af2d054eb47a9b6e2cd7656a0613bc3450d02dc273b",
+    "toHash": "8a825a7c858b11df4dacdd906f421ef7657c61871742a2c192ebf3bf7cff6bff"
+  },
+  {
+    "id": "/life-in-the-uk-test@2025-11-13T23:50:22Z",
+    "path": "/life-in-the-uk-test",
+    "title": "Life in the UK Test",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-16T12:17:38Z",
+    "before": "2025-11-13T23:50:22Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-04T15:54:02Z",
+    "publicDateAfter": "2024-12-04T15:54:02Z",
+    "labels": ["wording","amount","contact"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Cancellations, refunds and complaints","Ask for a refund"],"before":{"kind":"paragraph","text":"PO BOX 10678"},"diff":[{"op":"removed","text":"PO BOX 10678"}],"labels":["wording"]},
+      {"op":"removed","context":["Cancellations, refunds and complaints","Ask for a refund"],"before":{"kind":"paragraph","text":"Leicester"},"diff":[{"op":"removed","text":"Leicester"}],"labels":["wording"]},
+      {"op":"added","context":["Cancellations, refunds and complaints","Ask for a refund"],"after":{"kind":"paragraph","text":"2nd Floor"},"diff":[{"op":"added","text":"2nd Floor"}],"labels":["amount"]},
+      {"op":"added","context":["Cancellations, refunds and complaints","Ask for a refund"],"after":{"kind":"paragraph","text":"Boardman House"},"diff":[{"op":"added","text":"Boardman House"}],"labels":["wording"]},
+      {"op":"added","context":["Cancellations, refunds and complaints","Ask for a refund"],"after":{"kind":"paragraph","text":"64 Broadway"},"diff":[{"op":"added","text":"64 Broadway"}],"labels":["amount"]},
+      {"op":"added","context":["Cancellations, refunds and complaints","Ask for a refund"],"after":{"kind":"paragraph","text":"London"},"diff":[{"op":"added","text":"London"}],"labels":["wording"]},
+      {"op":"changed","context":["Cancellations, refunds and complaints","Ask for a refund"],"before":{"kind":"paragraph","text":"LE1 8EY"},"after":{"kind":"paragraph","text":"E15 1NT"},"diff":[{"op":"removed","text":"LE1 8EY"},{"op":"added","text":"E15 1NT"}],"labels":["contact"]}
+    ],
+    "fromHash": "7d97022baa151f6100e8fa6864a9469fe6d2268d9693ea2f1327e7c6e0bfe779",
+    "toHash": "3b9ad1b706f354127b647af2d054eb47a9b6e2cd7656a0613bc3450d02dc273b"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa@2026-11-06T23:26:55Z",
+    "path": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+    "title": "Indefinite leave to remain if you have a Skilled Worker, Health and Care Worker, T2 or Tier 2 visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-16T03:47:24Z",
+    "before": "2026-11-06T23:26:55Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-06T10:28:39Z",
+    "publicDateAfter": "2025-01-06T10:28:39Z",
+    "labels": ["amount","condition","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","Fees and how long it takes"],"before":{"kind":"paragraph","text":"It costs £3,029 for each person applying. You can include your partner and children on the same application form, if they’re eligible.","links":[{"text":"partner and children","href":"/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa/family-members"}]},"after":{"kind":"paragraph","text":"It costs £3,226 for each person applying. You can include your partner and children on the same application form, if they’re eligible.","links":[{"text":"partner and children","href":"/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa/family-members"}]},"diff":[{"op":"same","text":"It costs "},{"op":"removed","text":"£3,029"},{"op":"added","text":"£3,226"},{"op":"same","text":" for each person applying. You can include your partner and children on the same application form, if they’re eligible."}],"labels":["amount"]},
+      {"op":"changed","context":["Overview","Fees and how long it takes"],"before":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months if you apply using the standard service."},"after":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months of providing your fingerprints and photo."},"diff":[{"op":"same","text":"You’ll usually get a decision within 6 months "},{"op":"removed","text":"if you apply using the standard service"},{"op":"added","text":"of providing your fingerprints and photo"},{"op":"same","text":"."}],"labels":["condition"]},
+      {"op":"changed","context":["After you apply","Getting a decision"],"before":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months."},"after":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months of providing your fingerprints and photo."},"diff":[{"op":"same","text":"You’ll usually get a decision within 6 months"},{"op":"added","text":" of providing your fingerprints and photo"},{"op":"same","text":"."}],"labels":["wording"]}
+    ],
+    "fromHash": "a96053894ef4805691c5bea1a1b3bfd8dd76165ae0f48832ad71847ea2a4342e",
+    "toHash": "f8677addfa9ff7ac45eaadaaa6a454e3d1a283302a0cd5ca3bce584246811b76"
+  }
+]

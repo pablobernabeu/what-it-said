@@ -1,0 +1,64 @@
+[
+  {
+    "id": "/housing-benefit@2026-04-18T04:56:49Z",
+    "path": "/housing-benefit",
+    "title": "Housing Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-12T05:56:21Z",
+    "before": "2026-04-18T04:56:49Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T14:05:33Z",
+    "publicDateAfter": "2024-10-17T14:05:33Z",
+    "labels": ["condition","negation","link","obligation","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Other help with housing costs","Extra help to pay the rent"],"before":{"kind":"paragraph","text":"You might be able to get extra money from your local council if your Housing Benefit does not cover all your rent. This is called a ‘Discretionary Housing Payment’.","links":[{"text":"Discretionary Housing Payment","href":"/government/publications/claiming-discretionary-housing-payments"}]},"after":{"kind":"paragraph","text":"You might be able to get extra money from your local council to help with your rent and other housing costs."},"diff":[{"op":"same","text":"You might be able to get extra money from your local council "},{"op":"removed","text":"if your Housing Benefit does not cover all"},{"op":"added","text":"to help with"},{"op":"same","text":" your rent"},{"op":"removed","text":". This is called a ‘Discretionary Housing Payment’"},{"op":"added","text":" and other housing costs"},{"op":"same","text":"."}],"labels":["condition","negation","link"]},
+      {"op":"added","context":["Other help with housing costs","Extra help to pay the rent"],"after":{"kind":"paragraph","text":"You can apply for help from your council’s ‘Crisis and Resilience Fund’ in England or for a ‘Discretionary Housing Payment’ in Scotland or in Wales.","links":[{"text":"Crisis and Resilience Fund","href":"/cost-living-help-local-council"},{"text":"in Scotland","href":"https://www.mygov.scot/discretionary-housing-payment"},{"text":"in Wales","href":"https://www.gov.wales/find-out-about-discretionary-housing-payments"}]},"diff":[{"op":"added","text":"You can apply for help from your council’s ‘Crisis and Resilience Fund’ in England or for a ‘Discretionary Housing Payment’ in Scotland or in Wales."}],"labels":["obligation","link"]},
+      {"op":"changed","context":["Other help with housing costs","Extra help to pay the rent"],"before":{"kind":"paragraph","text":"To apply for a Discretionary Housing Payment, contact your local council.","links":[{"text":"contact your local council","href":"/find-local-council"}]},"after":{"kind":"paragraph","text":"Contact your local council to apply.","links":[{"text":"Contact your local council","href":"/find-local-council"}]},"diff":[{"op":"removed","text":"To apply for a Discretionary Housing Payment, contact"},{"op":"added","text":"Contact"},{"op":"same","text":" your local council"},{"op":"added","text":" to apply"},{"op":"same","text":"."}],"labels":["wording"]}
+    ],
+    "fromHash": "7b55b92b4dcd73c73305e6dc409fd8380f6eeaa5fdd16b225e6b31fd846a278a",
+    "toHash": "5dc66cf2183510469916d07c68f48957ec37e12ca8f54fed3ec78f68cc1c6fad"
+  },
+  {
+    "id": "/housing-benefit@2026-01-17T06:23:36Z",
+    "path": "/housing-benefit",
+    "title": "Housing Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-16T23:35:59Z",
+    "before": "2026-01-17T06:23:36Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T14:05:33Z",
+    "publicDateAfter": "2024-10-17T14:05:33Z",
+    "labels": ["obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Report a change of circumstances"],"after":{"kind":"callout","text":"If you’re below State Pension age and move out of supported, sheltered or temporary housing, your Housing Benefit will end. You can apply for Universal Credit instead."},"diff":[{"op":"added","text":"If you’re below State Pension age and move out of supported, sheltered or temporary housing, your Housing Benefit will end. You can apply for Universal Credit instead."}],"labels":["obligation","condition"]}
+    ],
+    "fromHash": "bad471ddbe669f39c2d631e147184a76a41a7a7e3158b74e0d7ff8cf60d5157b",
+    "toHash": "7b55b92b4dcd73c73305e6dc409fd8380f6eeaa5fdd16b225e6b31fd846a278a"
+  },
+  {
+    "id": "/housing-benefit@2025-12-08T13:04:31Z",
+    "path": "/housing-benefit",
+    "title": "Housing Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-09T18:09:39Z",
+    "before": "2025-12-08T13:04:31Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T14:05:33Z",
+    "publicDateAfter": "2024-10-17T14:05:33Z",
+    "labels": ["contact"],
+    "important": false,
+    "blocks": [
+      {"op":"removed","context":["How to claim","If you’re applying for Pension Credit"],"before":{"kind":"callout","text":"Textphone: 0800 169 0133"},"diff":[{"op":"removed","text":"Textphone: 0800 169 0133"}],"labels":["contact"]}
+    ],
+    "fromHash": "822602044bcf20cb8bf88abc7570419056d571bff22212a92bab07734e05ce4e",
+    "toHash": "bad471ddbe669f39c2d631e147184a76a41a7a7e3158b74e0d7ff8cf60d5157b"
+  }
+]

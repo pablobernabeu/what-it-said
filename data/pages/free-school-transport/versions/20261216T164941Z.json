@@ -1,0 +1,30 @@
+{
+  "path": "/free-school-transport",
+  "title": "Free school transport",
+  "documentType": "answer",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:41Z",
+  "lastConfirmed": "2026-12-16T16:49:41Z",
+  "publicUpdatedAt": "2016-06-24T09:05:23Z",
+  "latestChangeNote": null,
+  "hash": "ba98e05eed46f25acda36c32c88bb8532f767c3d37942b66a8a1e261dd478a92",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Free school transport"},
+    {"kind":"paragraph","text":"Children of compulsory school age qualify for free school transport if they go to their nearest suitable school and any of the following apply:","links":[{"text":"compulsory school age","href":"/schools-admissions/school-starting-age"}]},
+    {"kind":"list-item","text":"the school is more than 2 miles away and the child is under 8"},
+    {"kind":"list-item","text":"the school is more than 3 miles away and the child is 8 or over"},
+    {"kind":"list-item","text":"there’s no safe walking route between their home and school"},
+    {"kind":"list-item","text":"they cannot walk there because of their special educational needs or disabilities or a mobility problem","links":[{"text":"special educational needs or disabilities or a mobility problem","href":"/apply-school-transport-for-child-with-special-educational-needs-sen"}]},
+    {"kind":"callout","text":"If your child is 16 or over and still in education, ask your local council if they offer any help with transport.","links":[{"text":"ask your local council","href":"/subsidised-college-transport-16-19"}]},
+    {"kind":"heading","level":2,"text":"If your child is eligible for free school meals"},
+    {"kind":"paragraph","text":"Your child may also qualify for free school transport if they’re eligible for free school meals. They may be eligible for free school meals if you get certain benefits."},
+    {"kind":"paragraph","text":"Check if your child is eligible for free school meals.","links":[{"text":"Check if your child is eligible for free school meals","href":"/apply-free-school-meals"}]},
+    {"kind":"paragraph","text":"From the start of the 2026 to 2027 academic year, your child will continue to be eligible for free school transport if you get Universal Credit and have a household income of £7,400 or less a year (after tax and not including any benefits you get)."},
+    {"kind":"paragraph","text":"Your child must also be:"},
+    {"kind":"list-item","text":"aged 8 to 11, go to their nearest school and it’s at least 2 miles away"},
+    {"kind":"list-item","text":"aged 11 to 16 and go to a school 2 to 6 miles away - if it’s one of their 3 nearest suitable schools"},
+    {"kind":"list-item","text":"aged 11 to 16 and go to a school 2 to 15 miles away - if it’s one you chose because of your religion or belief"},
+    {"kind":"heading","level":2,"text":"How to apply"},
+    {"kind":"paragraph","text":"Find out more about applying for free school transport from your local council.","links":[{"text":"applying for free school transport","href":"/help-home-school-transport"}]}
+  ]
+}

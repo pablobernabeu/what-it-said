@@ -1,0 +1,27 @@
+[
+  {
+    "id": "/data-protection@2026-11-17T06:17:46Z",
+    "path": "/data-protection",
+    "title": "Data protection",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-08-11T11:15:50Z",
+    "before": "2026-11-17T06:17:46Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-22T15:54:24Z",
+    "publicDateAfter": "2025-01-22T15:54:24Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["The UK's data protection legislation"],"before":{"kind":"paragraph","text":"Everyone responsible for using personal data has to follow strict rules called ‘data protection principles’ unless an exemption applies. There is a guide to the data protection exemptions on the Information Commissioner’s Office (ICO) website.","links":[{"text":"guide to the data protection exemptions on the Information Commissioner’s Office (ICO) website","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/"}]},"after":{"kind":"paragraph","text":"Everyone responsible for using personal data has to follow strict rules called ‘data protection principles’ unless an exemption applies. There is a guide to the data protection exemptions on the Information Commission (ICO) website.","links":[{"text":"guide to the data protection exemptions on the Information Commission (ICO) website","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/"}]},"diff":[{"op":"same","text":"Everyone responsible for using personal data has to follow strict rules called ‘data protection principles’ unless an exemption applies. There is a guide to the data protection exemptions on the Information "},{"op":"removed","text":"Commissioner’s Office"},{"op":"added","text":"Commission"},{"op":"same","text":" (ICO) website."}],"labels":["wording"]},
+      {"op":"removed","context":["The UK's data protection legislation","If you’re concerned about how an organisation is handling your personal data"],"before":{"kind":"paragraph","text":"Information Commissioner’s Office"},"diff":[{"op":"removed","text":"Information Commissioner’s Office"}],"labels":["wording"]},
+      {"op":"added","context":["The UK's data protection legislation","If you’re concerned about how an organisation is handling your personal data"],"after":{"kind":"paragraph","text":"Information Commission"},"diff":[{"op":"added","text":"Information Commission"}],"labels":["wording"]},
+      {"op":"changed","context":["Make a complaint"],"before":{"kind":"paragraph","text":"If you’re unhappy with their response, you can make a complaint to the Information Commissioner’s Office (ICO) or get advice from the ICO.","links":[{"text":"make a complaint to the Information Commissioner’s Office (ICO)","href":"https://ico.org.uk/make-a-complaint/data-protection-complaints/"}]},"after":{"kind":"paragraph","text":"If you’re unhappy with their response, you can make a complaint to the Information Commission (ICO) or get advice from the ICO.","links":[{"text":"make a complaint to the Information Commission (ICO)","href":"https://ico.org.uk/make-a-complaint/data-protection-complaints/"}]},"diff":[{"op":"same","text":"If you’re unhappy with their response, you can make a complaint to the Information "},{"op":"removed","text":"Commissioner’s Office"},{"op":"added","text":"Commission"},{"op":"same","text":" (ICO) or get advice from the ICO."}],"labels":["wording"]},
+      {"op":"removed","context":["Make a complaint"],"before":{"kind":"paragraph","text":"Information Commissioner’s Office"},"diff":[{"op":"removed","text":"Information Commissioner’s Office"}],"labels":["wording"]},
+      {"op":"added","context":["Make a complaint"],"after":{"kind":"paragraph","text":"Information Commission"},"diff":[{"op":"added","text":"Information Commission"}],"labels":["wording"]}
+    ],
+    "fromHash": "b08a8bf2518a84c588a396bb7ad9ac7211b82c513d2f04a5d1128173c4f36c7a",
+    "toHash": "2a5e57f7043b66648e2db9ec053c2d458da3350f8568b6897b6016770a4b1334"
+  }
+]

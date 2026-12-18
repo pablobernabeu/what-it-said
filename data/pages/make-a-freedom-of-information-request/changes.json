@@ -1,0 +1,25 @@
+[
+  {
+    "id": "/make-a-freedom-of-information-request@2026-12-16T16:49:57Z",
+    "path": "/make-a-freedom-of-information-request",
+    "title": "How to make a freedom of information (FOI) request",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-10T06:22:50Z",
+    "before": "2026-12-16T16:49:57Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2017-04-05T13:01:28Z",
+    "publicDateAfter": "2017-04-05T13:01:28Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Organisations you can ask for information"],"lead":"If you’re not sure if the organisation is one you can make a request to, check with the information commissioner for:","before":{"kind":"list-item","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - contact the Information Commissioner’s Office"},"after":{"kind":"list-item","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - contact the Information Commission"},"diff":[{"op":"same","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - contact the Information "},{"op":"removed","text":"Commissioner’s Office"},{"op":"added","text":"Commission"}],"labels":["wording"]},
+      {"op":"removed","context":["Organisations you can ask for information"],"before":{"kind":"callout","text":"Information Commissioner’s Office"},"diff":[{"op":"removed","text":"Information Commissioner’s Office"}],"labels":["wording"]},
+      {"op":"added","context":["Organisations you can ask for information"],"after":{"kind":"callout","text":"Information Commission"},"diff":[{"op":"added","text":"Information Commission"}],"labels":["wording"]},
+      {"op":"changed","context":["If your request is turned down","Reviews and complaints"],"lead":"If you’re not satisfied with the organisation’s response, you can complain or appeal to the information commissioner for:","before":{"kind":"list-item","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - complain to the Information Commissioner’s Office","links":[{"text":"complain to the Information Commissioner’s Office","href":"https://ico.org.uk/make-a-complaint/"}]},"after":{"kind":"list-item","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - complain to the Information Commission","links":[{"text":"complain to the Information Commission","href":"https://ico.org.uk/make-a-complaint/"}]},"diff":[{"op":"same","text":"England, Wales or Northern Ireland and organisations that cover the whole of the UK - complain to the Information "},{"op":"removed","text":"Commissioner’s Office"},{"op":"added","text":"Commission"}],"labels":["wording"]}
+    ],
+    "fromHash": "06296d15309bbc88766fe031b8f985b3b7321f08fce42a52a91a02ef020449af",
+    "toHash": "be21ecb49f69d7d807fa8413d7c53b0f72501637c5a17d63beccba5c205be37c"
+  }
+]

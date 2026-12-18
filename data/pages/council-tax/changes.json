@@ -1,0 +1,66 @@
+[
+  {
+    "id": "/council-tax@2026-12-16T17:10:35Z",
+    "path": "/council-tax",
+    "title": "How Council Tax works",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-16T16:49:27Z",
+    "before": "2026-12-16T17:10:35Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-02-05T14:40:44Z",
+    "publicDateAfter": "2025-02-05T14:40:44Z",
+    "labels": ["wording","link","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Working out your Council Tax"],"lead":"You’ll need to know 3 things:","before":{"kind":"list-item","text":"the valuation band for your home in England and Wales or in Scotland","links":[{"text":"in England and Wales","href":"/council-tax-bands"},{"text":"in Scotland","href":"http://www.saa.gov.uk/"}]},"after":{"kind":"list-item","text":"the Council Tax band for your home in England and Wales or the band for your home in Scotland","links":[{"text":"Council Tax band for your home in England and Wales","href":"/council-tax-bands"},{"text":"band for your home in Scotland","href":"http://www.saa.gov.uk/"}]},"diff":[{"op":"same","text":"the "},{"op":"removed","text":"valuation "},{"op":"added","text":"Council Tax "},{"op":"same","text":"band for your home in England and Wales or"},{"op":"added","text":" the band for your home"},{"op":"same","text":" in Scotland"}],"labels":["wording"]},
+      {"op":"changed","context":["Working out your Council Tax"],"lead":"You’ll need to know 3 things:","before":{"kind":"list-item","text":"how much your local council charges for that band","links":[{"text":"local council","href":"http://local.direct.gov.uk/LDGRedirect/index.jsp?LGSL=57&LGIL=8&ServiceN"}]},"after":{"kind":"list-item","text":"how much your local council charges for that band","links":[{"text":"local council","href":"/find-local-council"}]},"diff":[{"op":"same","text":"how much your local council charges for that band"}],"labels":["link"]},
+      {"op":"added","context":["Working out your Council Tax"],"after":{"kind":"callout","text":"Contact your local council to register for Council Tax, for example if you move to a new home. They’ll then send you a Council Tax bill.","links":[{"text":"local council","href":"/find-local-council"},{"text":"Council Tax bill","href":"/council-tax/paying-your-bill"}]},"diff":[{"op":"added","text":"Contact your local council to register for Council Tax, for example if you move to a new home. They’ll then send you a Council Tax bill."}],"labels":["obligation","condition","link"]},
+      {"op":"added","context":["Working out your Council Tax"],"after":{"kind":"heading","level":2,"text":"If you think your home is in the wrong Council Tax band"},"diff":[{"op":"added","text":"If you think your home is in the wrong Council Tax band"}],"labels":["wording"]},
+      {"op":"changed","context":["Working out your Council Tax","If you think your home is in the wrong Council Tax band"],"contextBefore":["Working out your Council Tax"],"before":{"kind":"callout","text":"You can challenge your Council Tax band if you think your home is in the wrong valuation band.","links":[{"text":"challenge your Council Tax band","href":"/challenge-council-tax-band"}]},"after":{"kind":"paragraph","text":"You can challenge your Council Tax band.","links":[{"text":"challenge your Council Tax band","href":"/challenge-council-tax-band"}]},"diff":[{"op":"same","text":"You can challenge your Council Tax band"},{"op":"removed","text":" if you think your home is in the wrong valuation band"},{"op":"same","text":"."}],"labels":["condition"]}
+    ],
+    "fromHash": "b7a60fcb1007bbd11510c09b487d1ebf7aed52eb0304c1f08974f28d19251f1f",
+    "toHash": "06ae23f99d512844e04e76ab102cf080fc0603525dab26068cfe43f866490d8e"
+  },
+  {
+    "id": "/council-tax@2026-11-10T21:20:58Z",
+    "path": "/council-tax",
+    "title": "How Council Tax works",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-16T17:30:19Z",
+    "before": "2026-11-10T21:20:58Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-02-05T14:40:44Z",
+    "publicDateAfter": "2025-02-05T14:40:44Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Second homes and empty properties","If your home has been empty for at least one year"],"lead":"You may not have to pay the premium for up to 12 months if:","before":{"kind":"list-item","text":"the empty home is undergoing major repairs or structural alternations"},"after":{"kind":"list-item","text":"the empty home is undergoing major repairs or structural alterations"},"diff":[{"op":"same","text":"the empty home is undergoing major repairs or structural "},{"op":"removed","text":"alternations"},{"op":"added","text":"alterations"}],"labels":["wording"]}
+    ],
+    "fromHash": "d02b02a2fe2ccb68fa0590feaeb26ba8bcc3a54aa3e6715b6aa9057483ed8236",
+    "toHash": "b7a60fcb1007bbd11510c09b487d1ebf7aed52eb0304c1f08974f28d19251f1f"
+  },
+  {
+    "id": "/council-tax@2026-04-13T15:15:11Z",
+    "path": "/council-tax",
+    "title": "How Council Tax works",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-13T18:18:13Z",
+    "before": "2026-04-13T15:15:11Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-02-05T14:40:44Z",
+    "publicDateAfter": "2025-02-05T14:40:44Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Working out your Council Tax","Changes that may affect your Council Tax band"],"before":{"kind":"paragraph","text":"Ask the Valuation Office Agency (VOA) if you want to know if changes to your property will affect your Council Tax band.","links":[{"text":"Ask the Valuation Office Agency (VOA)","href":"/contact-voa"}]},"after":{"kind":"paragraph","text":"Ask the Valuation Office (VO) if you want to know if changes to your property will affect your Council Tax band.","links":[{"text":"Ask the Valuation Office (VO)","href":"/find-hmrc-contacts/valuation-office-enquiries"}]},"diff":[{"op":"same","text":"Ask the Valuation Office "},{"op":"removed","text":"Agency (VOA"},{"op":"added","text":"(VO"},{"op":"same","text":") if you want to know if changes to your property will affect your Council Tax band."}],"labels":["link","wording"]}
+    ],
+    "fromHash": "54f28d8dbd811c540812faae3d49a1d1483d3b7beae8e362442038fb5557bc12",
+    "toHash": "d02b02a2fe2ccb68fa0590feaeb26ba8bcc3a54aa3e6715b6aa9057483ed8236"
+  }
+]

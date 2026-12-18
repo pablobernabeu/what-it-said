@@ -1,0 +1,47 @@
+[
+  {
+    "id": "/new-state-pension@2026-04-12T00:58:21Z",
+    "path": "/new-state-pension",
+    "title": "The new State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-09T13:54:40Z",
+    "before": "2026-04-12T00:58:21Z",
+    "publicDateMoved": "yes",
+    "publicDateBefore": "2025-01-31T11:26:31Z",
+    "publicDateAfter": "2026-04-05T23:01:01Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"paragraph","text":"The full rate of new State Pension is £230.25 a week. Your amount could be different depending on:"},"after":{"kind":"paragraph","text":"The full rate of new State Pension is £241.30 a week. Your amount could be different depending on:"},"diff":[{"op":"same","text":"The full rate of new State Pension is "},{"op":"removed","text":"£230.25"},{"op":"added","text":"£241.30"},{"op":"same","text":" a week. Your amount could be different depending on:"}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"heading","level":2,"text":"If you’re getting less than £230.25 a week"},"after":{"kind":"heading","level":2,"text":"If you’re getting less than £241.30 a week"},"diff":[{"op":"same","text":"If you’re getting less than "},{"op":"removed","text":"£230.25"},{"op":"added","text":"£241.30"},{"op":"same","text":" a week"}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"heading","level":2,"text":"If you’re getting more than £230.25 a week"},"after":{"kind":"heading","level":2,"text":"If you’re getting more than £241.30 a week"},"diff":[{"op":"same","text":"If you’re getting more than "},{"op":"removed","text":"£230.25"},{"op":"added","text":"£241.30"},{"op":"same","text":" a week"}],"labels":["amount"]},
+      {"op":"changed","context":["How to increase your retirement income","Adding onto your National Insurance record"],"before":{"kind":"paragraph","text":"Each qualifying year after 6 April 2016 added to your National Insurance record increases your State Pension amount, up to the full rate (£230.25 a week)."},"after":{"kind":"paragraph","text":"Each qualifying year after 6 April 2016 added to your National Insurance record increases your State Pension amount, up to the full rate (£241.30 a week)."},"diff":[{"op":"same","text":"Each qualifying year after 6 April 2016 added to your National Insurance record increases your State Pension amount, up to the full rate ("},{"op":"removed","text":"£230.25"},{"op":"added","text":"£241.30"},{"op":"same","text":" a week)."}],"labels":["amount"]}
+    ],
+    "fromHash": "dcdbbb49e1a9ce5552dc65d288abe59a8754036542151fa7dc6cb392a8b212ff",
+    "toHash": "29cfa77886fb94885dad9d884424d9408e91391dba7360f652c41c6f3c558c8a"
+  },
+  {
+    "id": "/new-state-pension@2026-02-09T13:54:40Z",
+    "path": "/new-state-pension",
+    "title": "The new State Pension",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-11T20:49:42Z",
+    "before": "2026-02-09T13:54:40Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-31T11:26:31Z",
+    "publicDateAfter": "2025-01-31T11:26:31Z",
+    "labels": ["wording","obligation","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Eligibility"],"after":{"kind":"heading","level":2,"text":"If you retire or move abroad"},"diff":[{"op":"added","text":"If you retire or move abroad"}],"labels":["wording"]},
+      {"op":"added","context":["Eligibility","If you retire or move abroad"],"after":{"kind":"paragraph","text":"You can claim State Pension abroad if you’ve paid enough National Insurance contributions to qualify. How much you’ll get might be affected if you retire or move abroad.","links":[{"text":"if you retire or move abroad","href":"/state-pension-if-you-retire-abroad"}]},"diff":[{"op":"added","text":"You can claim State Pension abroad if you’ve paid enough National Insurance contributions to qualify. How much you’ll get might be affected if you retire or move abroad."}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"callout","text":"Find out what tax you might pay on your retirement income.","links":[{"text":"Find out what tax you might pay on your retirement income","href":"/tax-on-pension"}]},"after":{"kind":"callout","text":"Find out what tax you might pay on your retirement income including if you retire abroad.","links":[{"text":"Find out what tax you might pay on your retirement income including if you retire abroad","href":"/tax-on-pension"}]},"diff":[{"op":"same","text":"Find out what tax you might pay on your retirement income"},{"op":"added","text":" including if you retire abroad"},{"op":"same","text":"."}],"labels":["wording"]}
+    ],
+    "fromHash": "55cdec9e077c544041be4a659c7e32a4390f3a25793bb247bdbf9ca0dfe59f45",
+    "toHash": "dcdbbb49e1a9ce5552dc65d288abe59a8754036542151fa7dc6cb392a8b212ff"
+  }
+]

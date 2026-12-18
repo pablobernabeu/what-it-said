@@ -1,0 +1,65 @@
+[
+  {
+    "id": "/whistleblowing@2026-12-16T16:48:58Z",
+    "path": "/whistleblowing",
+    "title": "Whistleblowing for employees",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-19T00:45:57Z",
+    "before": "2026-12-16T16:48:58Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-28T15:00:45Z",
+    "publicDateAfter": "2015-01-28T15:00:45Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"added","context":["What is a whistleblower"],"after":{"kind":"paragraph","text":"You can read detailed guidance on whistleblowing law.","links":[{"text":"detailed guidance on whistleblowing law","href":"/guidance/whistleblowing-guidance-for-workers"}]},"diff":[{"op":"added","text":"You can read detailed guidance on whistleblowing law."}],"labels":["link","wording"]},
+      {"op":"added","context":["Who to tell and what to expect"],"after":{"kind":"paragraph","text":"You can read detailed guidance on how to blow the whistle.","links":[{"text":"detailed guidance on how to blow the whistle","href":"/guidance/whistleblowing-guidance-for-workers#how-to-blow-the-whistle"}]},"diff":[{"op":"added","text":"You can read detailed guidance on how to blow the whistle."}],"labels":["link","wording"]},
+      {"op":"added","context":["If you’re treated unfairly after whistleblowing"],"after":{"kind":"paragraph","text":"You can read detailed guidance on what the law protects whistleblowers from.","links":[{"text":"detailed guidance on what the law protects whistleblowers from","href":"/guidance/whistleblowing-guidance-for-workers#what-protection-is-available"}]},"diff":[{"op":"added","text":"You can read detailed guidance on what the law protects whistleblowers from."}],"labels":["link","wording"]}
+    ],
+    "fromHash": "c36bc02d8b6efc265a7e82c27c9884b999c47099c41eb63e97e9f12e3393f169",
+    "toHash": "7e9e9175d231a0fd09fcec4fc456f9df9eff9b45d36ee11a1d9ae6ae39baf914"
+  },
+  {
+    "id": "/whistleblowing@2026-11-19T00:45:57Z",
+    "path": "/whistleblowing",
+    "title": "Whistleblowing for employees",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-08-15T15:35:00Z",
+    "before": "2026-11-19T00:45:57Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-28T15:00:45Z",
+    "publicDateAfter": "2015-01-28T15:00:45Z",
+    "labels": ["date","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["If you’re treated unfairly after whistleblowing"],"before":{"kind":"paragraph","text":"You must raise any claim of unfair dismissal within 3 months of your employment ending."},"after":{"kind":"paragraph","text":"You usually have to raise any claim of unfair dismissal within 6 months of your employment ending. If your employment ended before 1 October 2026, you may need to make a claim within 3 months."},"diff":[{"op":"same","text":"You "},{"op":"removed","text":"must "},{"op":"added","text":"usually have to "},{"op":"same","text":"raise any claim of unfair dismissal within "},{"op":"removed","text":"3"},{"op":"added","text":"6"},{"op":"same","text":" months of your employment ending"},{"op":"added","text":". If your employment ended before 1 October 2026, you may need to make a claim within 3 months"},{"op":"same","text":"."}],"labels":["date","obligation","condition"]}
+    ],
+    "fromHash": "bc0a5d436327ca621d16476ab9d3e1ed55916a6af96384a47e3e2e7895ba4db1",
+    "toHash": "c36bc02d8b6efc265a7e82c27c9884b999c47099c41eb63e97e9f12e3393f169"
+  },
+  {
+    "id": "/whistleblowing@2026-04-14T12:25:19Z",
+    "path": "/whistleblowing",
+    "title": "Whistleblowing for employees",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-11T04:33:44Z",
+    "before": "2026-04-14T12:25:19Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-28T15:00:45Z",
+    "publicDateAfter": "2015-01-28T15:00:45Z",
+    "labels": ["condition","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["What is a whistleblower","Complaints that count as whistleblowing"],"lead":"You’re protected by law if you report any of the following:","after":{"kind":"list-item","text":"sexual harassment"},"diff":[{"op":"added","text":"sexual harassment"}],"labels":["condition"]},
+      {"op":"changed","context":["What is a whistleblower","Complaints that do not count as whistleblowing"],"before":{"kind":"paragraph","text":"Personal grievances (for example bullying, harassment, discrimination) are not covered by whistleblowing law, unless your particular case is in the public interest."},"after":{"kind":"paragraph","text":"Personal grievances are not covered by whistleblowing law, unless your particular case is in the public interest."},"diff":[{"op":"same","text":"Personal grievances "},{"op":"removed","text":"(for example bullying, harassment, discrimination) "},{"op":"same","text":"are not covered by whistleblowing law, unless your particular case is in the public interest."}],"labels":["wording"]}
+    ],
+    "fromHash": "5eada54efd39c3097c4c78847e483a7187de68567924b7dde214fce69e6a1d0b",
+    "toHash": "bc0a5d436327ca621d16476ab9d3e1ed55916a6af96384a47e3e2e7895ba4db1"
+  }
+]

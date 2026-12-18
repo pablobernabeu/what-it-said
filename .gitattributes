@@ -1,0 +1,6 @@
+# Every text file keeps Unix line endings, so that a checkout on any machine
+# holds the record byte for byte as it was stored.
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.ico binary

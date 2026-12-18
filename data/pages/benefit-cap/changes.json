@@ -1,0 +1,49 @@
+[
+  {
+    "id": "/benefit-cap@2026-09-09T22:56:17Z",
+    "path": "/benefit-cap",
+    "title": "Benefit cap",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-06T09:59:01Z",
+    "before": "2026-09-09T22:56:17Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-20T23:01:10Z",
+    "publicDateAfter": "2024-10-20T23:01:10Z",
+    "labels": ["link"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Benefit cap amounts"],"lead":"The amount you get through the benefit cap depends on whether:","before":{"kind":"list-item","text":"you live inside or outside Greater London","links":[{"text":"Greater London","href":"http://directory.londoncouncils.gov.uk"}]},"after":{"kind":"list-item","text":"you live inside or outside Greater London","links":[{"text":"Greater London","href":"https://www.londoncouncils.gov.uk/london-directory"}]},"diff":[{"op":"same","text":"you live inside or outside Greater London"}],"labels":["link"]}
+    ],
+    "fromHash": "670ead2d10ed2da5a580213f38fa645ef31f85445df494199ff99e7451d8bb2e",
+    "toHash": "191f208f866eed44a51c7bb4c524263cb354c2c62ee49a5f90189f995bbdf6c9"
+  },
+  {
+    "id": "/benefit-cap@2026-04-11T17:56:40Z",
+    "path": "/benefit-cap",
+    "title": "Benefit cap",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-11T14:00:36Z",
+    "before": "2026-04-11T17:56:40Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-20T23:01:10Z",
+    "publicDateAfter": "2024-10-20T23:01:10Z",
+    "labels": ["condition","amount","date","negation","link"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Benefits affected by the cap"],"lead":"The benefit cap affects:","before":{"kind":"list-item","text":"Income Support"},"diff":[{"op":"removed","text":"Income Support"}],"labels":["condition"]},
+      {"op":"changed","context":["When you're not affected"],"lead":"You’re not affected by the cap if you or your partner:","before":{"kind":"list-item","text":"get Universal Credit and you and your partner earn £846 or more a month combined, after tax and National Insurance contributions"},"after":{"kind":"list-item","text":"get Universal Credit and you and your partner earn £881 or more a month combined, after tax and National Insurance contributions"},"diff":[{"op":"same","text":"get Universal Credit and you and your partner earn "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" or more a month combined, after tax and National Insurance contributions"}],"labels":["amount"]},
+      {"op":"changed","context":["When the benefit cap affects your Universal Credit payments"],"lead":"You’ll get the grace period if all of the following are true:","before":{"kind":"list-item","text":"you’re now earning less than £846 a month"},"after":{"kind":"list-item","text":"you’re now earning less than £881 a month"},"diff":[{"op":"same","text":"you’re now earning less than "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" a month"}],"labels":["amount"]},
+      {"op":"changed","context":["When the benefit cap affects your Universal Credit payments"],"lead":"You’ll get the grace period if all of the following are true:","before":{"kind":"list-item","text":"in each of the 12 months before your earnings went down or you stopped working, you earned the same as or more than the earnings threshold (this was £793 up to 31 March 2025 and is £846 from 1 April 2025)"},"after":{"kind":"list-item","text":"in each of the 12 months before your earnings went down or you stopped working, you earned the same as or more than the earnings threshold (this was £846 up to 31 March 2026 and is £881 from 1 April 2026)"},"diff":[{"op":"same","text":"in each of the 12 months before your earnings went down or you stopped working, you earned the same as or more than the earnings threshold (this was "},{"op":"removed","text":"£793"},{"op":"added","text":"£846"},{"op":"same","text":" up to "},{"op":"removed","text":"31 March 2025"},{"op":"added","text":"31 March 2026"},{"op":"same","text":" and is "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" from "},{"op":"removed","text":"1 April 2025"},{"op":"added","text":"1 April 2026"},{"op":"same","text":")"}],"labels":["amount","date"]},
+      {"op":"changed","context":["When the benefit cap affects your Universal Credit payments"],"before":{"kind":"callout","text":"You will not be affected by the benefit cap if you or your partner get Universal Credit because you have a disability or health condition or because you care for someone with a disability or you earn £846 or more between you.","links":[{"text":"not be affected by the benefit cap","href":"/benefit-cap/when-youre-not-affected"}]},"after":{"kind":"callout","text":"You will not be affected by the benefit cap if you or your partner get Universal Credit because you have a disability or health condition or because you care for someone with a disability or you earn £881 or more between you.","links":[{"text":"not be affected by the benefit cap","href":"/benefit-cap/when-youre-not-affected"}]},"diff":[{"op":"same","text":"You will not be affected by the benefit cap if you or your partner get Universal Credit because you have a disability or health condition or because you care for someone with a disability or you earn "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" or more between you."}],"labels":["amount"]},
+      {"op":"changed","context":["When the benefit cap affects your Universal Credit payments","How the 9-month grace period works"],"before":{"kind":"paragraph","text":"If you’re already claiming Universal Credit, the grace period will start on the first day of the assessment period in which your earnings went below the earnings threshold. The threshold was £793 up to 31 March 2025 and is £846 from 1 April 2025."},"after":{"kind":"paragraph","text":"If you’re already claiming Universal Credit, the grace period will start on the first day of the assessment period in which your earnings went below the earnings threshold. The threshold was £846 up to 31 March 2026 and is £881 from 1 April 2026."},"diff":[{"op":"same","text":"If you’re already claiming Universal Credit, the grace period will start on the first day of the assessment period in which your earnings went below the earnings threshold. The threshold was "},{"op":"removed","text":"£793"},{"op":"added","text":"£846"},{"op":"same","text":" up to "},{"op":"removed","text":"31 March 2025"},{"op":"added","text":"31 March 2026"},{"op":"same","text":" and is "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" from "},{"op":"removed","text":"1 April 2025"},{"op":"added","text":"1 April 2026"},{"op":"same","text":"."}],"labels":["amount","date"]},
+      {"op":"changed","context":["When the benefit cap affects your Universal Credit payments","How the 9-month grace period works"],"lead":"If you’re making a new claim for Universal Credit, the grace period starts from either:","before":{"kind":"list-item","text":"the payday when your earnings went below the earnings threshold (this was £793 up to 31 March 2025 and is £846 from 1 April 2025)"},"after":{"kind":"list-item","text":"the payday when your earnings went below the earnings threshold (this was £846 up to 31 March 2026 and is £881 from 1 April 2026)"},"diff":[{"op":"same","text":"the payday when your earnings went below the earnings threshold (this was "},{"op":"removed","text":"£793"},{"op":"added","text":"£846"},{"op":"same","text":" up to "},{"op":"removed","text":"31 March 2025"},{"op":"added","text":"31 March 2026"},{"op":"same","text":" and is "},{"op":"removed","text":"£846"},{"op":"added","text":"£881"},{"op":"same","text":" from "},{"op":"removed","text":"1 April 2025"},{"op":"added","text":"1 April 2026"},{"op":"same","text":")"}],"labels":["amount","date"]},
+      {"op":"changed","context":["Help if you're affected by the benefit cap"],"before":{"kind":"paragraph","text":"If you need help paying your rent or a rent deposit, contact your local council as well. They can check if you’re eligible for a discretionary housing payment, which is not affected by the benefit cap.","links":[{"text":"local council","href":"/find-local-council"},{"text":"discretionary housing payment","href":"/government/publications/claiming-discretionary-housing-payments/claiming-discretionary-housing-payments"}]},"after":{"kind":"paragraph","text":"If you need help paying your rent or a rent deposit, contact your local council as well. They can check if you’re eligible for help from their ‘Crisis and Resilience Fund’ (in England) or for a ‘Discretionary Housing Payment’ (in Scotland or in Wales). These schemes are not affected by the benefit cap.","links":[{"text":"local council","href":"/find-local-council"},{"text":"Crisis and Resilience Fund","href":"/cost-living-help-local-council"},{"text":"in Scotland","href":"https://www.mygov.scot/discretionary-housing-payment"},{"text":"in Wales","href":"https://www.gov.wales/find-out-about-discretionary-housing-payments"}]},"diff":[{"op":"same","text":"If you need help paying your rent or a rent deposit, contact your local council as well. They can check if you’re eligible for "},{"op":"removed","text":"a discretionary housing payment, which is"},{"op":"added","text":"help from their ‘Crisis and Resilience Fund’ (in England) or for a ‘Discretionary Housing Payment’ (in Scotland or in Wales). These schemes are"},{"op":"same","text":" not affected by the benefit cap."}],"labels":["negation","link"]}
+    ],
+    "fromHash": "ac4ed1b484e916afa736e25cc22fe72332c64651837a38cfa149a592f39f1754",
+    "toHash": "670ead2d10ed2da5a580213f38fa645ef31f85445df494199ff99e7451d8bb2e"
+  }
+]

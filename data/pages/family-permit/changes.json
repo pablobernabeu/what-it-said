@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/family-permit@2026-05-13T00:18:16Z",
+    "path": "/family-permit",
+    "title": "Apply for an EU Settlement Scheme family permit to join family in the UK",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-13T20:01:54Z",
+    "before": "2026-05-13T00:18:16Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2014-12-31T11:06:34Z",
+    "publicDateAfter": "2014-12-31T11:06:34Z",
+    "labels": ["date","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","Applying to the EU Settlement Scheme"],"lead":"You can only apply to the EU Settlement Scheme from outside the UK if you’re eligible and either:","before":{"kind":"list-item","text":"you’re from somewhere else and you have a UK-issued biometric residence card that expired no more than 18 months ago"},"after":{"kind":"list-item","text":"you’re from somewhere else and you have a UK-issued biometric residence card that expired no more than 5 years ago"},"diff":[{"op":"same","text":"you’re from somewhere else and you have a UK-issued biometric residence card that expired no more than "},{"op":"removed","text":"18 months"},{"op":"added","text":"5 years"},{"op":"same","text":" ago"}],"labels":["date"]},
+      {"op":"changed","context":["Apply if you're joining a family member from the EU, Switzerland, Norway, Iceland or Liechtenstein","Who you can join"],"before":{"kind":"paragraph","text":"Your family member must usually have settled or pre-settled status under the EU Settlement Scheme, or have applied and they’re waiting for a decision."},"after":{"kind":"paragraph","text":"Your family member must usually have settled or pre-settled status under the EU Settlement Scheme."},"diff":[{"op":"same","text":"Your family member must usually have settled or pre-settled status under the EU Settlement Scheme"},{"op":"removed","text":", or have applied and they’re waiting for a decision"},{"op":"same","text":"."}],"labels":["wording"]}
+    ],
+    "fromHash": "55fe3b9b4c18ca21d3f60899a7a0113ae09c80542a850c120d7b53decf1a90ac",
+    "toHash": "f60dabf26c4b6da21e5615a0fcc3caa4f62dbe9d4c11c2f83aca31f5a2ec5856"
+  }
+]

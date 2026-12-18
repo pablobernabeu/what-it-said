@@ -1,0 +1,30 @@
+{
+  "path": "/reasonable-adjustments-for-disabled-workers",
+  "title": "Reasonable adjustments for workers with disabilities or health conditions",
+  "documentType": "answer",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:48:58Z",
+  "lastConfirmed": "2026-12-16T16:48:58Z",
+  "publicUpdatedAt": "2015-07-15T15:48:00Z",
+  "latestChangeNote": null,
+  "hash": "75296a2f5f4010aaec89f223a67fab1c4cbd6870f6b6e80039ed3aa97bde9a5c",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Reasonable adjustments for workers with disabilities or health conditions"},
+    {"kind":"paragraph","text":"Employers must make reasonable adjustments to make sure workers with disabilities, or physical or mental health conditions, are not substantially disadvantaged when doing their jobs."},
+    {"kind":"paragraph","text":"This applies to all workers, including trainees, apprentices, contract workers and business partners."},
+    {"kind":"callout","text":"This guide is also available in Welsh (Cymraeg).","links":[{"text":"Welsh (Cymraeg)","href":"/addasiadau-rhesymol-i-weithwyr-ag-anableddau-neu-gyflyrau-iechyd"}]},
+    {"kind":"paragraph","text":"Reasonable adjustments include:"},
+    {"kind":"list-item","text":"changing the recruitment process so a candidate can be considered for a job","links":[{"text":"changing the recruitment process","href":"/recruitment-disabled-people/reasonable-adjustments"}]},
+    {"kind":"list-item","text":"doing things another way, such as allowing someone with social anxiety disorder to have their own desk instead of hot-desking"},
+    {"kind":"list-item","text":"making physical changes to the workplace, like installing a ramp for a wheelchair user or an audio-visual fire alarm for a deaf person"},
+    {"kind":"list-item","text":"letting a disabled person work somewhere else, such as on the ground floor for a wheelchair user"},
+    {"kind":"list-item","text":"changing their equipment, for instance providing a special keyboard if they have arthritis"},
+    {"kind":"list-item","text":"allowing employees who become disabled to make a phased return to work, including flexible hours or part-time working"},
+    {"kind":"list-item","text":"offering employees training opportunities, recreation and refreshment facilities"},
+    {"kind":"heading","level":2,"text":"Get help and advice"},
+    {"kind":"paragraph","text":"You can get advice on reasonable adjustments from the Disability Employment Adviser (DEA) at your local Jobcentre Plus office.","links":[{"text":"your local Jobcentre Plus office","href":"/contact-jobcentre-plus"}]},
+    {"kind":"paragraph","text":"You can apply for Access to Work if you need extra help.","links":[{"text":"Access to Work","href":"/access-to-work"}]},
+    {"kind":"callout","text":"If you’re in Northern Ireland, find out about employment for people with disabilities or contact Access to Work (NI).","links":[{"text":"find out about employment for people with disabilities","href":"https://www.nidirect.gov.uk/articles/employment-support-information"},{"text":"Access to Work (NI)","href":"https://www.nidirect.gov.uk/articles/access-work-practical-help-work"}]},
+    {"kind":"paragraph","text":"There’s more detail about employers’ obligations and how to meet them on the Equality and Human Rights Commission website.","links":[{"text":"Equality and Human Rights Commission website","href":"https://www.equalityhumanrights.com/guidance/business/employing-people-workplace-adjustments"}]}
+  ]
+}

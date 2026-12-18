@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/healthcare-immigration-application@2026-04-10T12:03:56Z",
+    "path": "/healthcare-immigration-application",
+    "title": "Pay for UK healthcare as part of your immigration application",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-16T21:02:53Z",
+    "before": "2026-04-10T12:03:56Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-28T10:11:14Z",
+    "publicDateAfter": "2024-11-28T10:11:14Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Refunds","If you have an S1 certificate"],"before":{"kind":"paragraph","text":"Find out more about applying for a refund.","links":[{"text":"Find out more about applying for a refund","href":"/guidance/healthcare-for-eu-and-efta-nationals-living-in-the-uk#when-your-healthcare-costs-in-the-uk-are-covered-by-an-eu-country"}]},"after":{"kind":"paragraph","text":"Read the healthcare costs section of the EU citizens healthcare guidance to find out more about applying for a refund.","links":[{"text":"Read the healthcare costs section of the EU citizens healthcare guidance to find out more about applying for a refund","href":"/guidance/healthcare-for-eu-and-efta-nationals-living-in-the-uk"}]},"diff":[{"op":"removed","text":"Find"},{"op":"added","text":"Read the healthcare costs section of the EU citizens healthcare guidance to find"},{"op":"same","text":" out more about applying for a refund."}],"labels":["link","wording"]}
+    ],
+    "fromHash": "2bc39c75dc822b87098ee79b886d94ab82e4502d2ef648c1e5a43bad74466970",
+    "toHash": "d3035b105a9eede10586ebf027dbd2412d68547646542ff2b1bf7d529dc37208"
+  }
+]

@@ -1,0 +1,16 @@
+{
+ "base_path": "/working-tax-credit",
+ "title": null,
+ "document_type": "redirect",
+ "schema_name": "redirect",
+ "public_updated_at": "2025-04-07T08:33:06+01:00",
+ "redirects": [
+  {
+   "path": "/working-tax-credit",
+   "type": "prefix",
+   "destination": "/tax-credits-have-ended",
+   "segments_mode": "ignore"
+  }
+ ],
+ "details": {}
+}

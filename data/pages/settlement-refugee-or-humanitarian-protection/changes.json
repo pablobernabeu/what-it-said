@@ -1,0 +1,72 @@
+[
+  {
+    "id": "/settlement-refugee-or-humanitarian-protection@2026-12-16T16:48:37Z",
+    "path": "/settlement-refugee-or-humanitarian-protection",
+    "title": "Indefinite leave to remain (permission to stay as a refugee, humanitarian protection, discretionary or section 67 leave)",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-11T19:07:43Z",
+    "before": "2026-12-16T16:48:37Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-30T14:15:45Z",
+    "publicDateAfter": "2025-01-30T14:15:45Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Apply","Proving your identity"],"lead":"You’ll either:","before":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app to scan your identity document - you’ll also create or sign in to your UK Visas and Immigration (UKVI) account"},"after":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app - you’ll also create or sign in to your UK Visas and Immigration (UKVI) account"},"diff":[{"op":"same","text":"use the ‘UK Immigration: ID Check’ app "},{"op":"removed","text":"to scan your identity document "},{"op":"same","text":"- you’ll also create or sign in to your UK Visas and Immigration (UKVI) account"}],"labels":["wording"]}
+    ],
+    "fromHash": "580394193b23601dd7c2c68388eb8bc385d71b604449aa5747fd467450016b30",
+    "toHash": "2523de77085d53318cce096630f84e9204164d5b9a7d4bb12ae6a164f7d540d0"
+  },
+  {
+    "id": "/settlement-refugee-or-humanitarian-protection@2026-07-20T04:04:40Z",
+    "path": "/settlement-refugee-or-humanitarian-protection",
+    "title": "Indefinite leave to remain (permission to stay as a refugee, humanitarian protection, discretionary or section 67 leave)",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-06-08T20:35:39Z",
+    "before": "2026-07-20T04:04:40Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-30T14:15:45Z",
+    "publicDateAfter": "2025-01-30T14:15:45Z",
+    "labels": ["date","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Overview","Getting a decision"],"before":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months."},"diff":[{"op":"removed","text":"You’ll usually get a decision within 6 months."}],"labels":["date","obligation"]},
+      {"op":"added","context":["Overview","Getting a decision"],"after":{"kind":"paragraph","text":"You’ll be told whether your application has been successful within 6 months of when you either:"},"diff":[{"op":"added","text":"You’ll be told whether your application has been successful within 6 months of when you either:"}],"labels":["date"]},
+      {"op":"added","context":["Overview","Getting a decision"],"lead":"You’ll be told whether your application has been successful within 6 months of when you either:","after":{"kind":"list-item","text":"submit your application - if you’re told to use the ‘UK Immigration ID Check’ app"},"diff":[{"op":"added","text":"submit your application - if you’re told to use the ‘UK Immigration ID Check’ app"}],"labels":["obligation","condition"]},
+      {"op":"added","context":["Overview","Getting a decision"],"lead":"You’ll be told whether your application has been successful within 6 months of when you either:","after":{"kind":"list-item","text":"have your fingerprints and photo taken - if you’re told to go to a UKVCAS service point"},"diff":[{"op":"added","text":"have your fingerprints and photo taken - if you’re told to go to a UKVCAS service point"}],"labels":["condition"]},
+      {"op":"removed","context":["Apply"],"before":{"kind":"paragraph","text":"You’ll usually get a decision within 6 months."},"diff":[{"op":"removed","text":"You’ll usually get a decision within 6 months."}],"labels":["date","obligation"]},
+      {"op":"added","context":["Apply"],"after":{"kind":"paragraph","text":"You’ll be told whether your application has been successful within 6 months of when you either:"},"diff":[{"op":"added","text":"You’ll be told whether your application has been successful within 6 months of when you either:"}],"labels":["date"]},
+      {"op":"added","context":["Apply"],"lead":"You’ll be told whether your application has been successful within 6 months of when you either:","after":{"kind":"list-item","text":"submitted your application - if you used the ‘UK Immigration ID Check’ app"},"diff":[{"op":"added","text":"submitted your application - if you used the ‘UK Immigration ID Check’ app"}],"labels":["condition"]},
+      {"op":"added","context":["Apply"],"lead":"You’ll be told whether your application has been successful within 6 months of when you either:","after":{"kind":"list-item","text":"had your fingerprints and photo taken - if you went to a UKVCAS service centre"},"diff":[{"op":"added","text":"had your fingerprints and photo taken - if you went to a UKVCAS service centre"}],"labels":["condition"]}
+    ],
+    "fromHash": "284afce323b1ccdf6a3ba4bf83420c4b8472d6e65d8f7d3c65381f778884ae96",
+    "toHash": "580394193b23601dd7c2c68388eb8bc385d71b604449aa5747fd467450016b30"
+  },
+  {
+    "id": "/settlement-refugee-or-humanitarian-protection@2026-04-12T19:35:38Z",
+    "path": "/settlement-refugee-or-humanitarian-protection",
+    "title": "Indefinite leave to remain (permission to stay as a refugee, humanitarian protection, discretionary or section 67 leave)",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-11T10:55:45Z",
+    "before": "2026-04-12T19:35:38Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-30T14:15:45Z",
+    "publicDateAfter": "2025-01-30T14:15:45Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","Fees"],"before":{"kind":"paragraph","text":"If you have discretionary leave it costs £3,029 for you and each other person you include in your application. You’ll each need to have your biometric information (fingerprints and a photo) taken - there’s no fee for this."},"after":{"kind":"paragraph","text":"If you have discretionary leave it costs £3,226 for you and each other person you include in your application. You’ll each need to have your biometric information (fingerprints and a photo) taken - there’s no fee for this."},"diff":[{"op":"same","text":"If you have discretionary leave it costs "},{"op":"removed","text":"£3,029"},{"op":"added","text":"£3,226"},{"op":"same","text":" for you and each other person you include in your application. You’ll each need to have your biometric information (fingerprints and a photo) taken - there’s no fee for this."}],"labels":["amount"]},
+      {"op":"changed","context":["Family applying as dependants","How much it costs"],"before":{"kind":"paragraph","text":"If you have discretionary leave, it will cost £3,029 for each person included in your application."},"after":{"kind":"paragraph","text":"If you have discretionary leave, it will cost £3,226 for each person included in your application."},"diff":[{"op":"same","text":"If you have discretionary leave, it will cost "},{"op":"removed","text":"£3,029"},{"op":"added","text":"£3,226"},{"op":"same","text":" for each person included in your application."}],"labels":["amount"]},
+      {"op":"changed","context":["Family applying as dependants","How much it costs"],"before":{"kind":"paragraph","text":"They’ll need to pay an application fee of £3,029."},"after":{"kind":"paragraph","text":"They’ll need to pay an application fee of £3,226."},"diff":[{"op":"same","text":"They’ll need to pay an application fee of "},{"op":"removed","text":"£3,029"},{"op":"added","text":"£3,226"},{"op":"same","text":"."}],"labels":["amount"]},
+      {"op":"changed","context":["Apply","If you have discretionary leave"],"before":{"kind":"paragraph","text":"It costs £3,029 for each person applying."},"after":{"kind":"paragraph","text":"It costs £3,226 for each person applying."},"diff":[{"op":"same","text":"It costs "},{"op":"removed","text":"£3,029"},{"op":"added","text":"£3,226"},{"op":"same","text":" for each person applying."}],"labels":["amount"]}
+    ],
+    "fromHash": "75967cb5da576e21ca43efee4ca339e04d6730c58775ad91bd4bbff3268a8ef1",
+    "toHash": "284afce323b1ccdf6a3ba4bf83420c4b8472d6e65d8f7d3c65381f778884ae96"
+  }
+]

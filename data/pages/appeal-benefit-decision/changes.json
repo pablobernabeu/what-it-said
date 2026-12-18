@@ -1,0 +1,68 @@
+[
+  {
+    "id": "/appeal-benefit-decision@2026-07-17T20:04:08Z",
+    "path": "/appeal-benefit-decision",
+    "title": "Appeal a benefit decision",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-22T23:13:03Z",
+    "before": "2026-07-17T20:04:08Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T14:28:51Z",
+    "publicDateAfter": "2024-11-08T14:28:51Z",
+    "labels": ["condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["After you submit your appeal","How long it takes"],"before":{"kind":"paragraph","text":"It usually takes up to 6 months for an appeal to be heard by the tribunal."},"after":{"kind":"paragraph","text":"It usually takes at least 6 months for an appeal to be heard by the tribunal."},"diff":[{"op":"same","text":"It usually takes "},{"op":"removed","text":"up to"},{"op":"added","text":"at least"},{"op":"same","text":" 6 months for an appeal to be heard by the tribunal."}],"labels":["condition"]}
+    ],
+    "fromHash": "71f2b372d212b75787bed8572c1fcdcc31e4d889b3baa321e7316567c4df396c",
+    "toHash": "b49daf45440682b2784bc76bb370bed74745182972c05ac1777014aba9d99d03"
+  },
+  {
+    "id": "/appeal-benefit-decision@2026-03-13T21:34:56Z",
+    "path": "/appeal-benefit-decision",
+    "title": "Appeal a benefit decision",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-19T01:18:04Z",
+    "before": "2026-03-13T21:34:56Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T14:28:51Z",
+    "publicDateAfter": "2024-11-08T14:28:51Z",
+    "labels": ["obligation","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Overview"],"after":{"kind":"paragraph","text":"You can also appeal a decision about Child Maintenance (also known as ‘Child Support’)."},"diff":[{"op":"added","text":"You can also appeal a decision about Child Maintenance (also known as ‘Child Support’)."}],"labels":["obligation"]},
+      {"op":"changed","context":["Overview","Before you appeal"],"before":{"kind":"paragraph","text":"Before you can appeal, you usually need to ask for the decision about your benefits to be looked at again. This is called ‘mandatory reconsideration’.","links":[{"text":"ask for the decision about your benefits to be looked at again","href":"/mandatory-reconsideration"}]},"after":{"kind":"paragraph","text":"Before you can appeal, you usually need to ask for the decision about your benefits or Child Maintenance to be looked at again. This is called ‘mandatory reconsideration’.","links":[{"text":"ask for the decision about your benefits or Child Maintenance to be looked at again","href":"/mandatory-reconsideration"}]},"diff":[{"op":"same","text":"Before you can appeal, you usually need to ask for the decision about your benefits "},{"op":"added","text":"or Child Maintenance "},{"op":"same","text":"to be looked at again. This is called ‘mandatory reconsideration’."}],"labels":["wording"]},
+      {"op":"added","context":["Submit your appeal"],"after":{"kind":"paragraph","text":"You can also appeal a decision about Child Maintenance (also known as ‘Child Support’)."},"diff":[{"op":"added","text":"You can also appeal a decision about Child Maintenance (also known as ‘Child Support’)."}],"labels":["obligation"]},
+      {"op":"changed","context":["Submit your appeal","Before you appeal"],"before":{"kind":"paragraph","text":"Before you can appeal, you usually need to ask for the decision about your benefits to be looked at again. This is called ‘mandatory reconsideration’.","links":[{"text":"ask for the decision about your benefits to be looked at again","href":"/mandatory-reconsideration"}]},"after":{"kind":"paragraph","text":"Before you can appeal, you usually need to ask for the decision about your benefits or Child Maintenance to be looked at again. This is called ‘mandatory reconsideration’.","links":[{"text":"ask for the decision about your benefits or Child Maintenance to be looked at again","href":"/mandatory-reconsideration"}]},"diff":[{"op":"same","text":"Before you can appeal, you usually need to ask for the decision about your benefits "},{"op":"added","text":"or Child Maintenance "},{"op":"same","text":"to be looked at again. This is called ‘mandatory reconsideration’."}],"labels":["wording"]}
+    ],
+    "fromHash": "0265f961924e0fb41c5da00b79744d7356163fc59894dc6a336edae2e2f02a04",
+    "toHash": "71f2b372d212b75787bed8572c1fcdcc31e4d889b3baa321e7316567c4df396c"
+  },
+  {
+    "id": "/appeal-benefit-decision@2026-01-23T20:17:44Z",
+    "path": "/appeal-benefit-decision",
+    "title": "Appeal a benefit decision",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-16T00:03:47Z",
+    "before": "2026-01-23T20:17:44Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T14:28:51Z",
+    "publicDateAfter": "2024-11-08T14:28:51Z",
+    "labels": ["amount","wording","date","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What happens at the hearing","Claiming expenses"],"lead":"You may be able to claim for reasonable expenses for going to the tribunal, for example:","before":{"kind":"list-item","text":"travel expenses of 12p per mile if you drive, plus 2p per mile for up to 2 passengers"},"after":{"kind":"list-item","text":"travel expenses of 45p per mile if you drive, plus 5p per mile for up to 2 passengers"},"diff":[{"op":"same","text":"travel expenses of "},{"op":"removed","text":"12p"},{"op":"added","text":"45p"},{"op":"same","text":" per mile if you drive, plus "},{"op":"removed","text":"2p"},{"op":"added","text":"5p"},{"op":"same","text":" per mile for up to 2 passengers"}],"labels":["amount"]},
+      {"op":"changed","context":["What happens at the hearing","Claiming expenses"],"lead":"You may be able to claim for reasonable expenses for going to the tribunal, for example:","before":{"kind":"list-item","text":"loss of earnings - £38.96 if you’re away from work for up to 4 hours or £75.59 for 4 hours or more"},"after":{"kind":"list-item","text":"loss of earnings - £43.10 if you’re away from work for up to 4 hours or £83.83 for 4 hours or more"},"diff":[{"op":"same","text":"loss of earnings - "},{"op":"removed","text":"£38.96"},{"op":"added","text":"£43.10"},{"op":"same","text":" if you’re away from work for up to 4 hours or "},{"op":"removed","text":"£75.59"},{"op":"added","text":"£83.83"},{"op":"same","text":" for 4 hours or more"}],"labels":["amount"]},
+      {"op":"changed","context":["What happens at the hearing","Claiming expenses"],"before":{"kind":"paragraph","text":"You’ll need to include proof, for example:"},"after":{"kind":"paragraph","text":"You’ll need to provide your bank account details and include proof of the expenses, for example:"},"diff":[{"op":"same","text":"You’ll need to "},{"op":"added","text":"provide your bank account details and "},{"op":"same","text":"include proof"},{"op":"added","text":" of the expenses"},{"op":"same","text":", for example:"}],"labels":["wording"]},
+      {"op":"added","context":["What happens at the hearing","Claiming expenses"],"after":{"kind":"paragraph","text":"Expenses are paid as soon as possible after the hearing."},"diff":[{"op":"added","text":"Expenses are paid as soon as possible after the hearing."}],"labels":["date","condition"]}
+    ],
+    "fromHash": "d14bd68190e892c2d578458e12b71a02047d95eb3b7cbbfe935878411e1e58e6",
+    "toHash": "0265f961924e0fb41c5da00b79744d7356163fc59894dc6a336edae2e2f02a04"
+  }
+]

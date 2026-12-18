@@ -1,0 +1,38 @@
+{
+  "path": "/student-jobs-paying-tax",
+  "title": "Student jobs: paying tax",
+  "documentType": "answer",
+  "source": "common-crawl",
+  "seen": "2025-10-09T18:22:11Z",
+  "lastConfirmed": "2026-11-16T16:02:52Z",
+  "publicUpdatedAt": "2015-08-21T09:45:11Z",
+  "latestChangeNote": null,
+  "sentOutAt": "2025-09-11T16:09:31Z",
+  "warc": [
+    {"time":"2025-10-09T18:22:11Z","path":"/student-jobs-paying-tax","crawl":"CC-MAIN-2025-43","file":"crawl-data/CC-MAIN-2025-43/segments/1759648358466.81/warc/CC-MAIN-20251009162709-20251009192709-00123.warc.gz","offset":770712966,"length":15665},
+    {"time":"2026-11-16T16:02:52Z","path":"/student-jobs-paying-tax","crawl":"CC-MAIN-2026-47","file":"crawl-data/CC-MAIN-2026-47/segments/1793958569194.26/warc/CC-MAIN-20261116152556-20261116182556-00123.warc.gz","offset":678679916,"length":15373}
+  ],
+  "hash": "45df0ee459401f8665b4258720f8221c968f2f4d025d778690f369399ac1044c",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Student jobs: paying tax"},
+    {"kind":"paragraph","text":"If you have a job when you’re a student you may need to pay Income Tax and National Insurance."},
+    {"kind":"heading","level":2,"text":"Tax and National Insurance"},
+    {"kind":"paragraph","text":"You have to pay:"},
+    {"kind":"list-item","text":"Income Tax if you earn more than £1,048 a month on average - this is your Personal Allowance","links":[{"text":"Income Tax","href":"/income-tax"},{"text":"Personal Allowance","href":"/income-tax-rates"}]},
+    {"kind":"list-item","text":"National Insurance if you earn more than £242 a week","links":[{"text":"National Insurance","href":"/national-insurance"}]},
+    {"kind":"paragraph","text":"Your employer will usually deduct Income Tax and National Insurance from your wages through Pay As You Earn (PAYE)."},
+    {"kind":"heading","level":3,"text":"If you’ve paid too much tax"},
+    {"kind":"paragraph","text":"If you’ve paid tax and stop working part way through the tax year you may be able to claim a refund.","links":[{"text":"claim a refund","href":"/claim-tax-refund"}]},
+    {"kind":"paragraph","text":"Use HMRC’s tax checker to find out if you might have paid too much tax, or contact HMRC.","links":[{"text":"tax checker","href":"/check-income-tax"},{"text":"contact HMRC","href":"/contact/hm-revenue-customs/income-tax-enquiries-for-individuals-pensioners-and-employees"}]},
+    {"kind":"heading","level":2,"text":"Holiday jobs abroad"},
+    {"kind":"paragraph","text":"If you normally live and study in the UK but work abroad during the holidays you’ll need to pay:"},
+    {"kind":"list-item","text":"UK tax on anything you earn above your Personal Allowance","links":[{"text":"Personal Allowance","href":"/income-tax-rates"}]},
+    {"kind":"list-item","text":"National Insurance if you work for a UK employer","links":[{"text":"National Insurance","href":"/national-insurance"}]},
+    {"kind":"paragraph","text":"If you work for a foreign employer you do not need to pay National Insurance in the UK, but you might have to pay contributions in the country you’re working in."},
+    {"kind":"heading","level":2,"text":"If you’re self-employed"},
+    {"kind":"paragraph","text":"If you work for yourself you need to fill in a Self Assessment tax return each tax year, with details of your income and expenses. HMRC will then work out how much tax you need to pay.","links":[{"text":"Self Assessment tax return","href":"/self-assessment-tax-returns"}]},
+    {"kind":"heading","level":2,"text":"Foreign students working in the UK"},
+    {"kind":"paragraph","text":"Some double-taxation agreements mean you do not pay UK tax on your income if you work while you’re a student.","links":[{"text":"double-taxation agreements","href":"/government/collections/tax-treaties"}]},
+    {"kind":"paragraph","text":"If your country does not have an agreement like this, you have to pay tax in the same way as others who come to live in the UK.","links":[{"text":"come to live in the UK","href":"/tax-come-to-uk"}]}
+  ]
+}

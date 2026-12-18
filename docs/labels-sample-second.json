@@ -1,0 +1,3343 @@
+{
+  "reader": "Claude Opus 5.5 (claude-opus-5-5), a language model",
+  "effort": "xhigh",
+  "note": "The labels in reader and readerImportant were given by a language model, Claude Opus 5.5, which had also written the rules. It read each passage and wrote its labels down before it was shown what the rules said. No person has checked these labels yet.",
+  "question": "readerImportant answers: does the change of this passage alter what somebody must do, pay or receive, or by when? readerNote, where present, is what the reader wrote down about the passage at the time.",
+  "method": "Drawn at random on 16 December 2026 from the changed passages of the record. The passages of the first sample and the changes of /pip and /council-tax, which had been read while the rules were written, were left out. Some faults were corrected with this sample afterwards.",
+  "drawn": "2026-12-16",
+  "population": 5917,
+  "passages": [
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#35",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Before you make a claim",
+        "Going through early conciliation with Acas"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If there’s more than one respondent, Acas will send you a certificate for each respondent."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If there’s more than one respondent, Acas will send you a certificate for each respondent."
+        }
+      ]
+    },
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#172",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Get support and legal advice"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you’re in England or Wales"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re in England or Wales"
+        }
+      ]
+    },
+    {
+      "id": "/winter-fuel-payment@2026-08-13T02:36:01Z#11",
+      "reader": [
+        "date",
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Opt out of the Winter Fuel Payment",
+        "How to opt out"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "use the Manage your State Pension service before 11:59pm on 20 September 2026 (if you get a State Pension)",
+        "links": [
+          {
+            "text": "Manage your State Pension service",
+            "href": "https://www.manage-state-pension.service.gov.uk/start"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "use the Manage your State Pension service before 11:59pm on 20 September 2026 (if you get a State Pension)"
+        }
+      ]
+    },
+    {
+      "id": "/pay-self-assessment-tax-bill@2026-08-09T01:59:15Z#6",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "By cheque through the post",
+        "What to include"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Include the payslip HMRC sent you (if you still get paper statements). Do not fold the payslip or cheque or fasten them together."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If HMRC sent you a payslip, include it with your cheque. Do not fold the payslip or cheque or fasten them together."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Include the payslip"
+        },
+        {
+          "op": "added",
+          "text": "If"
+        },
+        {
+          "op": "same",
+          "text": " HMRC sent you "
+        },
+        {
+          "op": "removed",
+          "text": "(if you still get paper statements)"
+        },
+        {
+          "op": "added",
+          "text": "a payslip, include it with your cheque"
+        },
+        {
+          "op": "same",
+          "text": ". Do not fold the payslip or cheque or fasten them together."
+        }
+      ]
+    },
+    {
+      "id": "/legal-aid@2026-11-18T22:06:34Z#170",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Legal problems abroad"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "You do not need to apply for legal aid if you’re having problems with your passport. Contact HM Passport Office instead.",
+        "links": [
+          {
+            "text": "Contact HM Passport Office",
+            "href": "/passport-advice-line"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You do not need to apply for legal aid if you’re having problems with your passport. Contact HM Passport Office instead."
+        }
+      ]
+    },
+    {
+      "id": "/settled-status-eu-citizens-families@2026-01-19T19:57:33Z#4",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "After you've applied"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Viewing and proving your status online"
+      },
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Viewing your eVisa and proving your immigration status"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Viewing "
+        },
+        {
+          "op": "added",
+          "text": "your eVisa "
+        },
+        {
+          "op": "same",
+          "text": "and proving your "
+        },
+        {
+          "op": "added",
+          "text": "immigration "
+        },
+        {
+          "op": "same",
+          "text": "status"
+        },
+        {
+          "op": "removed",
+          "text": " online"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting@2026-04-14T19:35:32Z#22",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Tenancy types",
+        "Assured shorthold tenancies (ASTs)"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "the property is a holiday let"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "the property is a holiday let"
+        }
+      ]
+    },
+    {
+      "id": "/claim-asylum@2026-04-12T23:33:56Z#28",
+      "reader": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Get a decision",
+        "Unaccompanied children"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’re granted refugee status or humanitarian protection as an unaccompanied child under 18, you’ll have permission to stay in the UK for a minimum of 5 years."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re granted refugee status or humanitarian protection as an unaccompanied child under 18, you’ll have permission to stay in the UK for a minimum of 5 years."
+        }
+      ]
+    },
+    {
+      "id": "/uk-visa-sponsorship-employers@2026-04-11T08:38:31Z#14",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Immigration skills charge",
+        "When you do not need to pay"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You also might not have to pay the charge if you’re sponsoring a worker who was assigned a certificate before 6 April 2017 - there’s more information in the immigration skills charge guidance for sponsors.",
+        "links": [
+          {
+            "text": "immigration skills charge guidance for sponsors",
+            "href": "/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker-general-information-accessible-version#When-you-dont-have-to-pay"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You also might not have to pay the charge if you’re sponsoring a worker who was assigned a certificate before 6 April 2017. Read the immigration skills charge section in the guidance for sponsors.",
+        "links": [
+          {
+            "text": "Read the immigration skills charge section in the guidance for sponsors",
+            "href": "/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You also might not have to pay the charge if you’re sponsoring a worker who was assigned a certificate before 6 April 2017"
+        },
+        {
+          "op": "removed",
+          "text": " - there’s more information in"
+        },
+        {
+          "op": "added",
+          "text": ". Read"
+        },
+        {
+          "op": "same",
+          "text": " the immigration skills charge"
+        },
+        {
+          "op": "added",
+          "text": " section in the"
+        },
+        {
+          "op": "same",
+          "text": " guidance for sponsors."
+        }
+      ]
+    },
+    {
+      "id": "/looking-after-children-divorce@2026-11-15T01:14:05Z#36",
+      "reader": [
+        "obligation",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "negation"
+      ],
+      "op": "added",
+      "context": [
+        "Make a child arrangements plan",
+        "Make your plan"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Any plan you create using this service is not legally binding. The other parent does not have to do what it says and either of you can suggest changes to it at any time."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Any plan you create using this service is not legally binding. The other parent does not have to do what it says and either of you can suggest changes to it at any time."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-08-13T12:39:12Z#10",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Who must send a tax return",
+        "Choosing to send a return"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "claim Income Tax relief on maintenance payments",
+        "links": [
+          {
+            "text": "Income Tax relief on maintenance payments",
+            "href": "/income-tax-relief-maintenance-payments"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "claim Income Tax relief on maintenance payments"
+        }
+      ]
+    },
+    {
+      "id": "/overseas-domestic-worker-visa@2026-01-13T19:20:27Z#11",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "If you have a degree from an institution outside the UK"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you have a degree from an institution outside the UK"
+        }
+      ]
+    },
+    {
+      "id": "/make-court-claim-for-money@2026-11-08T15:35:09Z#33",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Interest on money claims",
+        "If you need to calculate the interest"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "If you’re a business making a claim against another business, there’s a different way to charge interest on a late commercial payment.",
+        "links": [
+          {
+            "text": "interest on a late commercial payment",
+            "href": "/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re a business making a claim against another business, there’s a different way to charge interest on a late commercial payment."
+        }
+      ]
+    },
+    {
+      "id": "/advanced-learner-loan@2025-12-06T15:15:44Z#1",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "How to apply"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "Apply online - you’ll need to register first. You can apply by post if you cannot apply online.",
+        "links": [
+          {
+            "text": "Apply online",
+            "href": "https://www.student-finance.service.gov.uk/customer/home"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "Apply online for student finance - you’ll need to register first. You can apply by post if you cannot apply online.",
+        "links": [
+          {
+            "text": "Apply online for student finance",
+            "href": "https://www.student-finance.service.gov.uk/customer/home"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Apply online "
+        },
+        {
+          "op": "added",
+          "text": "for student finance "
+        },
+        {
+          "op": "same",
+          "text": "- you’ll need to register first. You can apply by post if you cannot apply online."
+        }
+      ]
+    },
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#26",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Check if you can make a claim",
+        "When you can make a claim"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "you’ve been unfairly dismissed",
+        "links": [
+          {
+            "text": "you’ve been unfairly dismissed",
+            "href": "/dismissal/unfair-and-constructive-dismissal"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "you’ve been unfairly dismissed"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting@2026-04-14T19:35:32Z#45",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "Rent arrears"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Getting notice of an eviction for rent arrears"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Getting notice of an eviction for rent arrears"
+        }
+      ]
+    },
+    {
+      "id": "/tax-codes@2026-11-18T11:09:04Z#73",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "How to update your tax code",
+        "If you think your tax code is wrong"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "add company benefits"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "add company benefits"
+        }
+      ]
+    },
+    {
+      "id": "/after-a-death@2025-12-05T12:37:53Z#21",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "removed",
+      "context": [
+        "What to do if a child or baby dies",
+        "Tax credits"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If the child died before you claimed tax credits, you can still claim (unless the child was stillborn). Call HMRC to claim.",
+        "links": [
+          {
+            "text": "Call HMRC",
+            "href": "/contact-the-tax-credit-office"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If the child died before you claimed tax credits, you can still claim (unless the child was stillborn). Call HMRC to claim."
+        }
+      ]
+    },
+    {
+      "id": "/after-a-death@2026-11-11T13:18:07Z#15",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Tell Us Once",
+        "Dealing with your own benefits"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’re receiving benefits or entitlements that are linked to the person who died you must contact the office that pays you separately. They’ll tell you how your payments might be affected and if you need to make a new claim.",
+        "links": [
+          {
+            "text": "you must contact the office that pays you",
+            "href": "/report-benefits-change-circumstances"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re receiving benefits or entitlements that are linked to the person who died you must contact the office that pays you separately. They’ll tell you how your payments might be affected and if you need to make a new claim."
+        }
+      ]
+    },
+    {
+      "id": "/workplace-pensions@2026-10-16T07:04:42Z#2",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "What you, your employer and the government pay",
+        "If you’ve been automatically enrolled"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "statutory paternity pay"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "statutory paternity pay"
+        }
+      ]
+    },
+    {
+      "id": "/difficulties-paying-hmrc@2026-02-08T18:27:23Z#43",
+      "reader": [
+        "obligation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Setting up a payment plan",
+        "If you cannot set up a payment plan online"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Contact HMRC to set up a payment plan.",
+        "links": [
+          {
+            "text": "Contact HMRC",
+            "href": "/find-hmrc-contacts/payment-problems-enquiries"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Contact HMRC to set up a payment plan."
+        }
+      ]
+    },
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#99",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "removed",
+      "context": [
+        "Make a claim"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you have a disability or health condition that could affect you taking part in a hearing, you can let the tribunal know you’ll need reasonable adjustments. Tell the tribunal if you need adjustments when you make your claim or at any time during the claim process.",
+        "links": [
+          {
+            "text": "reasonable adjustments",
+            "href": "/government/organisations/hm-courts-and-tribunals-service/about/equality-and-diversity"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you have a disability or health condition that could affect you taking part in a hearing, you can let the tribunal know you’ll need reasonable adjustments. Tell the tribunal if you need adjustments when you make your claim or at any time during the claim process."
+        }
+      ]
+    },
+    {
+      "id": "/renting-out-a-property@2026-11-11T00:16:27Z#32",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Making repairs",
+        "What happens if repairs are not done properly"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you do not make repairs to remove hazards, your tenants can ask the council to inspect the property under the Housing Health and Safety Rating System (HHSRS) and to take any action that is necessary."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If you do not make repairs to remove hazards, your tenant can ask the council to inspect the property under the Housing Health and Safety Rating System (HHSRS) and to take any action that is necessary."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If you do not make repairs to remove hazards, your "
+        },
+        {
+          "op": "removed",
+          "text": "tenants"
+        },
+        {
+          "op": "added",
+          "text": "tenant"
+        },
+        {
+          "op": "same",
+          "text": " can ask the council to inspect the property under the Housing Health and Safety Rating System (HHSRS) and to take any action that is necessary."
+        }
+      ]
+    },
+    {
+      "id": "/tax-free-childcare@2026-01-18T06:39:43Z#36",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Check if you're eligible"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "if you’re working"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "if you’re working"
+        }
+      ]
+    },
+    {
+      "id": "/universal-credit@2025-12-11T21:10:06Z#31",
+      "reader": [
+        "contact"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "contact"
+      ],
+      "op": "added",
+      "context": [
+        "Contact Universal Credit",
+        "Helpline opening times over Christmas and New Year"
+      ],
+      "after": {
+        "kind": "table-row",
+        "text": "Thursday 1 January 2026 | Closed"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Thursday 1 January 2026 | Closed"
+        }
+      ]
+    },
+    {
+      "id": "/evisa@2026-02-09T12:22:57Z#50",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "Travel with your eVisa"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you have a physical immigration document"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you have a physical immigration document"
+        }
+      ]
+    },
+    {
+      "id": "/capital-gains-tax@2026-04-11T14:57:23Z#1",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview"
+      ],
+      "before": {
+        "kind": "callout",
+        "text": "If you sold a UK residential property on or after 6 April 2020 and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account.",
+        "links": [
+          {
+            "text": "report and pay using a Capital Gains Tax on UK property account",
+            "href": "/report-and-pay-your-capital-gains-tax/if-you-sold-a-property-in-the-uk-on-or-after-6-april-2020"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If you sold a UK residential property and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account.",
+        "links": [
+          {
+            "text": "report and pay using a Capital Gains Tax on UK property account",
+            "href": "/report-and-pay-your-capital-gains-tax/if-you-sold-a-property-in-the-uk-on-or-after-6-april-2020"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If you sold a UK residential property "
+        },
+        {
+          "op": "removed",
+          "text": "on or after 6 April 2020 "
+        },
+        {
+          "op": "same",
+          "text": "and you have tax on gains to pay, you can report and pay using a Capital Gains Tax on UK property account."
+        }
+      ]
+    },
+    {
+      "id": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa@2026-11-06T23:26:55Z#1",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Fees and how long it takes"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "It costs £3,029 for each person applying. You can include your partner and children on the same application form, if they’re eligible.",
+        "links": [
+          {
+            "text": "partner and children",
+            "href": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa/family-members"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "It costs £3,226 for each person applying. You can include your partner and children on the same application form, if they’re eligible.",
+        "links": [
+          {
+            "text": "partner and children",
+            "href": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa/family-members"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "It costs "
+        },
+        {
+          "op": "removed",
+          "text": "£3,029"
+        },
+        {
+          "op": "added",
+          "text": "£3,226"
+        },
+        {
+          "op": "same",
+          "text": " for each person applying. You can include your partner and children on the same application form, if they’re eligible."
+        }
+      ]
+    },
+    {
+      "id": "/make-court-claim-for-money@2026-11-08T15:35:09Z#80",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Resolve your claim through mediation",
+        "Mediation organised by the court"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you’ve been offered mediation, both sides need to agree to it. If both sides agree, you’ll get a date and time for your telephone appointment."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you’ve been offered mediation, both sides need to agree to it. If both sides agree, you’ll get a date and time for your telephone appointment."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-10-09T09:07:35Z#50",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "Documents you’ll need"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "the type of placement"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "the type of placement"
+        }
+      ]
+    },
+    {
+      "id": "/after-a-death@2026-02-17T11:32:34Z#3",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "What to do if someone dies abroad",
+        "Reporting the death"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "The register office may ask you to get the foreign death certificate verified before you can use Tell Us Once. Contact the relevant foreign embassy or high commission in the UK to get the death certificate verified."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "The register office may ask you to get the foreign death certificate verified before you can use Tell Us Once. Contact the relevant foreign embassy or high commission in the UK to get the death certificate verified."
+        }
+      ]
+    },
+    {
+      "id": "/guidance/rates-and-thresholds-for-employers-2026-to-2027@2026-11-11T23:14:37Z#29",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [],
+      "before": {
+        "kind": "heading",
+        "level": 3,
+        "text": "Advisory electricity rate for fully electric cars from 1 March 2026"
+      },
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "Advisory electricity rate for fully electric cars from 1 September 2026"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Advisory electricity rate for fully electric cars from "
+        },
+        {
+          "op": "removed",
+          "text": "1 March 2026"
+        },
+        {
+          "op": "added",
+          "text": "1 September 2026"
+        }
+      ]
+    },
+    {
+      "id": "/evicting-tenants@2026-05-11T16:32:11Z#112",
+      "reader": [
+        "date",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "added",
+      "context": [
+        "Giving notice to evict tenants",
+        "If you gave your tenant a section 21 notice"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "After 31 July 2026 you will not usually be able to use a section 21 notice to start an eviction process. This will apply even if you gave your tenant notice less than 6 months ago."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "After 31 July 2026 you will not usually be able to use a section 21 notice to start an eviction process. This will apply even if you gave your tenant notice less than 6 months ago."
+        }
+      ]
+    },
+    {
+      "id": "/tax-codes@2026-11-18T11:09:04Z#85",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "How to update your tax code",
+        "After you update your details"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "HMRC will tell you if they change your tax code."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "HMRC will tell you if they change your tax code."
+        }
+      ]
+    },
+    {
+      "id": "/capital-gains-tax@2026-12-16T16:49:05Z#4",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "If you make a loss"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "When to report your loss"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "When to report your loss"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2025-10-17T17:04:20Z#7",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Your partner and children",
+        "Proving their identity"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If they do need an appointment:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If they do need an appointment:"
+        }
+      ]
+    },
+    {
+      "id": "/evisa@2026-11-16T07:21:41Z#3",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Set up a UKVI account to access your eVisa",
+        "Access your eVisa"
+      ],
+      "before": {
+        "kind": "callout",
+        "text": "You cannot access your eVisa until you’ve linked it to your UKVI account. You can link your UKVI account to your eVisa if you did not do it when you created your account.",
+        "links": [
+          {
+            "text": "link your UKVI account to your eVisa",
+            "href": "https://apply-to-visit-or-stay-in-the-uk.homeoffice.gov.uk/dashboard/"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You cannot access your eVisa until you have completed these steps. You can link your UKVI account to your eVisa if you did not do it when you created your account.",
+        "links": [
+          {
+            "text": "link your UKVI account to your eVisa",
+            "href": "https://apply-to-visit-or-stay-in-the-uk.homeoffice.gov.uk/dashboard/"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You cannot access your eVisa until "
+        },
+        {
+          "op": "removed",
+          "text": "you’ve linked it to your UKVI account"
+        },
+        {
+          "op": "added",
+          "text": "you have completed these steps"
+        },
+        {
+          "op": "same",
+          "text": ". You can link your UKVI account to your eVisa if you did not do it when you created your account."
+        }
+      ]
+    },
+    {
+      "id": "/uk-visa-sponsorship-employers@2026-01-13T09:50:43Z#2",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Immigration skills charge",
+        "How much it costs"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Each additional 6 months | £182 | £500"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "Each additional 6 months | £240 | £660"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Each additional 6 months | "
+        },
+        {
+          "op": "removed",
+          "text": "£182"
+        },
+        {
+          "op": "added",
+          "text": "£240"
+        },
+        {
+          "op": "same",
+          "text": " | "
+        },
+        {
+          "op": "removed",
+          "text": "£500"
+        },
+        {
+          "op": "added",
+          "text": "£660"
+        }
+      ]
+    },
+    {
+      "id": "/help-with-childcare-costs@2026-07-13T09:01:56Z#16",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "15 hours free childcare (Early Learning for 2 year olds)",
+        "Other help you may be able to get"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you are not eligible for this support, you may be able to get:"
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If you or your child are not eligible for Early Learning for 2 year olds, you may be able to get:"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If you "
+        },
+        {
+          "op": "added",
+          "text": "or your child "
+        },
+        {
+          "op": "same",
+          "text": "are not eligible for "
+        },
+        {
+          "op": "removed",
+          "text": "this support"
+        },
+        {
+          "op": "added",
+          "text": "Early Learning for 2 year olds"
+        },
+        {
+          "op": "same",
+          "text": ", you may be able to get:"
+        }
+      ]
+    },
+    {
+      "id": "/tax-codes@2026-11-18T11:09:04Z#76",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "How to update your tax code",
+        "If you think your tax code is wrong"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "update your estimated taxable income"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "update your estimated taxable income"
+        }
+      ]
+    },
+    {
+      "id": "/renting-out-a-property@2026-11-11T00:16:27Z#91",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Changing a regulated tenancy (fair rent)",
+        "When you can increase rent"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You can only increase the rent up to the maximum set by the Valuation Office Agency (VOA) - check the register of fair rents to find out what it is.",
+        "links": [
+          {
+            "text": "check the register of fair rents",
+            "href": "/check-register-rents"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You can only increase the rent up to the maximum set by the Valuation Office (VO) - check the register of fair rents to find out what it is.",
+        "links": [
+          {
+            "text": "check the register of fair rents",
+            "href": "/check-register-rents"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You can only increase the rent up to the maximum set by the Valuation Office "
+        },
+        {
+          "op": "removed",
+          "text": "Agency (VOA"
+        },
+        {
+          "op": "added",
+          "text": "(VO"
+        },
+        {
+          "op": "same",
+          "text": ") - check the register of fair rents to find out what it is."
+        }
+      ]
+    },
+    {
+      "id": "/tax-free-childcare@2026-06-13T08:31:31Z#3",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Apply for Tax-Free Childcare",
+        "After you’ve applied"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "immediately after applying"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "immediately after applying"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting@2026-05-08T15:33:34Z#15",
+      "reader": [
+        "date",
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "Tenancy types",
+        "Assured tenancies"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Tenancies starting between 15 January 1989 and 27 February 1997 may be assured. You’ll have increased protection from eviction with this type of agreement."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Tenancies starting between 15 January 1989 and 27 February 1997 may be assured. You’ll have increased protection from eviction with this type of agreement."
+        }
+      ]
+    },
+    {
+      "id": "/apply-tax-free-interest-on-savings@2026-10-07T23:16:42Z#107",
+      "reader": [
+        "condition",
+        "negation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition",
+        "negation",
+        "link"
+      ],
+      "op": "removed",
+      "context": [
+        "Previous tax years",
+        "How to claim"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you do not send a Self Assessment tax return, find out how to claim a refund.",
+        "links": [
+          {
+            "text": "find out how to claim a refund",
+            "href": "/government/publications/income-tax-claim-for-repayment-of-tax-deducted-from-savings-and-investments-r40"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you do not send a Self Assessment tax return, find out how to claim a refund."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-04-12T06:34:10Z#7",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Visit for medical reasons",
+        "If your treatment will last longer than 6 months"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "There is no limit on how many times you can extend your stay. It costs £1,100 each time you do."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "There is no limit on how many times you can extend your stay. It costs £1,172 each time you do."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "There is no limit on how many times you can extend your stay. It costs "
+        },
+        {
+          "op": "removed",
+          "text": "£1,100"
+        },
+        {
+          "op": "added",
+          "text": "£1,172"
+        },
+        {
+          "op": "same",
+          "text": " each time you do."
+        }
+      ]
+    },
+    {
+      "id": "/tax-codes@2026-11-18T11:09:04Z#135",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Emergency tax codes",
+        "If you’ve started a new job"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’ve paid too much tax, you can get a tax refund.",
+        "links": [
+          {
+            "text": "get a tax refund",
+            "href": "/tax-codes/if-youve-paid-too-much-or-too-little-tax"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’ve paid too much tax, you can get a tax refund."
+        }
+      ]
+    },
+    {
+      "id": "/difficulties-paying-hmrc@2026-02-08T18:27:23Z#44",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Setting up a payment plan",
+        "If your company is in tax debt"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "HMRC will ask you to propose how you’ll pay your tax bill as quickly as you can. They will ask questions about your proposal to make sure it is realistic and affordable for you."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "HMRC will ask you how you’ll pay your tax bill as quickly as you can. They will ask questions about your proposal to make sure it is realistic and affordable for you."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "HMRC will ask you "
+        },
+        {
+          "op": "removed",
+          "text": "to propose "
+        },
+        {
+          "op": "same",
+          "text": "how you’ll pay your tax bill as quickly as you can. They will ask questions about your proposal to make sure it is realistic and affordable for you."
+        }
+      ]
+    },
+    {
+      "id": "/tax-free-childcare@2026-11-09T15:49:47Z#1",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "changed",
+      "context": [
+        "Check if you're eligible",
+        "If you’re not eligible for Tax-Free Childcare"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You may be able to get other help towards childcare costs."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If you live in England, you may be able to get other help towards childcare costs."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "You"
+        },
+        {
+          "op": "added",
+          "text": "If you live in England, you"
+        },
+        {
+          "op": "same",
+          "text": " may be able to get other help towards childcare costs."
+        }
+      ]
+    },
+    {
+      "id": "/looking-after-children-divorce@2026-11-15T01:14:05Z#40",
+      "reader": [
+        "obligation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Make a child arrangements plan",
+        "Make your plan"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can also download and fill in the child arrangements plan template (PDF, 0.5MB).",
+        "links": [
+          {
+            "text": "download and fill in the child arrangements plan template (PDF, 0.5MB)",
+            "href": "https://propose-child-arrangements-plan.service.gov.uk/download-paper-form"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can also download and fill in the child arrangements plan template (PDF, 0.5MB)."
+        }
+      ]
+    },
+    {
+      "id": "/tax-free-childcare@2026-01-18T06:39:43Z#118",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Apply for Tax-Free Childcare",
+        "If you’re a company director"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll need to show you meet the minimum income requirements to be eligible. HMRC will try to check this using your PAYE records.",
+        "links": [
+          {
+            "text": "minimum income requirements",
+            "href": "/tax-free-childcare/check-if-youre-eligible"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You’ll need to show you meet the minimum income requirements to be eligible. HMRC will try to check this using your PAYE records."
+        }
+      ]
+    },
+    {
+      "id": "/make-court-claim-for-money@2026-11-08T15:35:09Z#45",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "changed",
+      "context": [
+        "Fees",
+        "If you do not know the claim amount"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You’ll need to estimate the amount you’re claiming and pay the fee for that amount."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’re estimating the amount you’re claiming, you’ll need to pay the fee for that amount."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "You’ll need to estimate"
+        },
+        {
+          "op": "added",
+          "text": "If you’re estimating"
+        },
+        {
+          "op": "same",
+          "text": " the amount you’re claiming"
+        },
+        {
+          "op": "removed",
+          "text": " and"
+        },
+        {
+          "op": "added",
+          "text": ", you’ll need to"
+        },
+        {
+          "op": "same",
+          "text": " pay the fee for that amount."
+        }
+      ]
+    },
+    {
+      "id": "/looking-after-children-divorce@2026-11-15T01:14:05Z#17",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [],
+      "before": {
+        "kind": "part",
+        "text": "If you agree on child arrangements"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you agree on child arrangements"
+        }
+      ]
+    },
+    {
+      "id": "/student-finance@2026-01-19T15:43:26Z#49",
+      "reader": [
+        "amount",
+        "date",
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Part-time students",
+        "Tuition Fee Loan"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can get up to £7,335 for the academic year 2026 to 2027."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can get up to £7,335 for the academic year 2026 to 2027."
+        }
+      ]
+    },
+    {
+      "id": "/free-childcare-if-working@2026-07-20T18:50:14Z#2",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "After you’ve applied"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You’ll usually find out if you’re eligible immediately after applying, but it can sometimes take up to 7 days."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll usually find out if you’re eligible:"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You’ll usually find out if you’re eligible"
+        },
+        {
+          "op": "removed",
+          "text": " immediately after applying, but it can sometimes take up to 7 days."
+        },
+        {
+          "op": "added",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "id": "/apply-tax-free-interest-on-savings@2026-10-07T23:16:42Z#1",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [],
+      "before": {
+        "kind": "part",
+        "text": "How much tax you pay"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "How much tax you pay"
+        }
+      ]
+    },
+    {
+      "id": "/capital-gains-tax@2026-10-06T01:39:15Z#3",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Work out if you need to pay",
+        "Work out your total taxable gains"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "Work out the gain for each asset (or your share of an asset if it’s jointly owned). Do this for the personal possessions, shares or investments , UK property or business assets you’ve disposed of in the tax year.",
+        "links": [
+          {
+            "text": "personal possessions",
+            "href": "/capital-gains-tax-personal-possessions/work-out-your-gain"
+          },
+          {
+            "text": "shares or investments",
+            "href": "/tax-sell-shares/work-out-your-gain"
+          },
+          {
+            "text": "UK property",
+            "href": "/tax-sell-property/work-out-your-gain"
+          },
+          {
+            "text": "business assets",
+            "href": "/capital-gains-tax-businesses/work-out-your-gain"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "Work out the gain for each asset (or your share of an asset if it’s jointly owned). Do this for the personal possessions, shares or investments , UK property, business assets or cryptoassets you’ve disposed of in the tax year.",
+        "links": [
+          {
+            "text": "personal possessions",
+            "href": "/capital-gains-tax-personal-possessions/work-out-your-gain"
+          },
+          {
+            "text": "shares or investments",
+            "href": "/tax-sell-shares/work-out-your-gain"
+          },
+          {
+            "text": "UK property",
+            "href": "/tax-sell-property/work-out-your-gain"
+          },
+          {
+            "text": "business assets",
+            "href": "/capital-gains-tax-businesses/work-out-your-gain"
+          },
+          {
+            "text": "cryptoassets",
+            "href": "/guidance/check-if-you-need-to-pay-tax-when-you-sell-cryptoassets"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Work out the gain for each asset (or your share of an asset if it’s jointly owned). Do this for the personal possessions, shares or investments , UK property"
+        },
+        {
+          "op": "removed",
+          "text": " or"
+        },
+        {
+          "op": "added",
+          "text": ","
+        },
+        {
+          "op": "same",
+          "text": " business assets"
+        },
+        {
+          "op": "added",
+          "text": " or cryptoassets"
+        },
+        {
+          "op": "same",
+          "text": " you’ve disposed of in the tax year."
+        }
+      ]
+    },
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#69",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Check if you can make a claim",
+        "If you’re claiming for unfair dismissal"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’re awarded interim relief, you could be given:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re awarded interim relief, you could be given:"
+        }
+      ]
+    },
+    {
+      "id": "/universal-credit@2026-01-25T00:51:38Z#6",
+      "reader": [
+        "contact"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "contact"
+      ],
+      "op": "removed",
+      "context": [
+        "Contact Universal Credit",
+        "Helpline opening times over Christmas and New Year"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Monday 22 December 2025 | Open 8am to 6pm"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Monday 22 December 2025 | Open 8am to 6pm"
+        }
+      ]
+    },
+    {
+      "id": "/after-a-death@2026-04-11T14:09:47Z#2",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Register the death"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "After someone dies, a medical examiner will check the cause of death to make sure it’s accurate."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "A medical examiner will then check the cause of death to make sure it’s accurate."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "After someone dies, a"
+        },
+        {
+          "op": "added",
+          "text": "A"
+        },
+        {
+          "op": "same",
+          "text": " medical examiner will"
+        },
+        {
+          "op": "added",
+          "text": " then"
+        },
+        {
+          "op": "same",
+          "text": " check the cause of death to make sure it’s accurate."
+        }
+      ]
+    },
+    {
+      "id": "/uk-visa-sponsorship-employers@2025-11-07T23:49:26Z#15",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Sponsorship management roles"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You need to appoint people within your business to manage the sponsorship process when you apply for a licence."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You need to appoint people (known as ‘key personnel’) within your business to manage the sponsorship process when you apply for a licence."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You need to appoint people "
+        },
+        {
+          "op": "added",
+          "text": "(known as ‘key personnel’) "
+        },
+        {
+          "op": "same",
+          "text": "within your business to manage the sponsorship process when you apply for a licence."
+        }
+      ]
+    },
+    {
+      "id": "/help-with-childcare-costs@2026-10-12T12:43:18Z#34",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Universal Credit and childcare costs",
+        "How to claim"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "Universal Credit then pays some of the money back in your normal payment."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Universal Credit then pays some of the money back in your normal payment."
+        }
+      ]
+    },
+    {
+      "id": "/private-renting@2026-04-14T19:35:32Z#79",
+      "reader": [
+        "date",
+        "obligation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Deposits"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "On 1 May 2026, all assured shorthold tenancies will become assured periodic tenancies (APTs). There’s different guidance on deposits and being asked to pay rent in advance for assured periodic tenancies.",
+        "links": [
+          {
+            "text": "different guidance on deposits and being asked to pay rent in advance",
+            "href": "/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "On 1 May 2026, all assured shorthold tenancies will become assured periodic tenancies (APTs). There’s different guidance on deposits and being asked to pay rent in advance for assured periodic tenancies."
+        }
+      ]
+    },
+    {
+      "id": "/private-renting-evictions@2026-11-18T06:15:03Z#15",
+      "reader": [
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Accelerated possession",
+        "When your landlord can use accelerated possession"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Your landlord can apply for an accelerated possession order if they gave you a valid possession notice before 1 May 2026. The notice must still have been valid at 11:59pm on 30 April 2026, and they must have given you either:"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Your landlord can apply for an accelerated possession order if they gave you a valid possession notice before 1 May 2026. The notice must still have been valid at 11:59pm on 30 April 2026, and they must have given you either:"
+        }
+      ]
+    },
+    {
+      "id": "/child-benefit-tax-charge@2026-02-11T19:47:32Z#38",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "Overview",
+        "If you’re already getting Child Benefit payments"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You can choose to either:"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "You can choose to either:"
+        }
+      ]
+    },
+    {
+      "id": "/renting-out-a-property@2026-11-11T00:16:27Z#30",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Making repairs",
+        "When you can enter the property"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If your property is seriously damaged by a fire, flood or other similar incident, you do not have to rebuild or renovate it. However, if you do, you cannot charge your tenants for any repairs made."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If your property is seriously damaged by a fire, flood or other similar incident, you do not have to rebuild or renovate it. However, if you do, you cannot charge your tenant for any repairs made."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If your property is seriously damaged by a fire, flood or other similar incident, you do not have to rebuild or renovate it. However, if you do, you cannot charge your "
+        },
+        {
+          "op": "removed",
+          "text": "tenants"
+        },
+        {
+          "op": "added",
+          "text": "tenant"
+        },
+        {
+          "op": "same",
+          "text": " for any repairs made."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2025-11-14T15:14:16Z#16",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English",
+        "If you have a UK school qualification"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "an A level"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "an A level"
+        }
+      ]
+    },
+    {
+      "id": "/winter-fuel-payment@2026-12-16T16:48:16Z#7",
+      "reader": [
+        "contact"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "contact"
+      ],
+      "op": "added",
+      "context": [
+        "Check if you need to claim",
+        "Winter Fuel Payment Centre opening times over Christmas and New Year"
+      ],
+      "after": {
+        "kind": "table-row",
+        "text": "Friday 25 December 2026 | Closed"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Friday 25 December 2026 | Closed"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting@2026-04-14T19:35:32Z#93",
+      "reader": [
+        "link"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Renting as a university student",
+        "If you’re living in halls or private halls"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can check if your landlord has signed up on the National Code website.",
+        "links": [
+          {
+            "text": "National Code website",
+            "href": "https://www.nationalcode.org/Pages/Category/which-developments-are-in-the-code"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can check if your landlord has signed up on the National Code website."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-10-14T17:09:10Z#6",
+      "reader": [
+        "obligation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Apply for a Standard Visitor visa",
+        "If your application is successful"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "create a UKVI account",
+        "links": [
+          {
+            "text": "create a UKVI account",
+            "href": "/evisa/set-up-ukvi-account"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "create a UKVI account"
+        }
+      ]
+    },
+    {
+      "id": "/graduate-visa@2026-11-08T09:00:55Z#1",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "How much it costs",
+        "Healthcare surcharge"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "18 months - it will cost £1,152.50"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "18 months - it will cost £1,552.50"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "18 months - it will cost "
+        },
+        {
+          "op": "removed",
+          "text": "£1,152.50"
+        },
+        {
+          "op": "added",
+          "text": "£1,552.50"
+        }
+      ]
+    },
+    {
+      "id": "/uk-visa-sponsorship-employers@2026-04-11T08:38:31Z#9",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply for your licence",
+        "Licence fees"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Worker and Temporary Worker | £574 | £ 1,579"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "Worker and Temporary Worker | £611 | £ 1,682"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Worker and Temporary Worker | "
+        },
+        {
+          "op": "removed",
+          "text": "£574"
+        },
+        {
+          "op": "added",
+          "text": "£611"
+        },
+        {
+          "op": "same",
+          "text": " | £ "
+        },
+        {
+          "op": "removed",
+          "text": "1,579"
+        },
+        {
+          "op": "added",
+          "text": "1,682"
+        }
+      ]
+    },
+    {
+      "id": "/settled-status-eu-citizens-families@2026-02-13T14:17:33Z#4",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "removed",
+      "context": [
+        "After you've applied",
+        "Returning to the UK"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you’re a national of a country requiring UK entry clearance, you’ll need to show proof of your immigration status to your airline or transport provider.",
+        "links": [
+          {
+            "text": "national of a country requiring UK entry clearance",
+            "href": "/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you’re a national of a country requiring UK entry clearance, you’ll need to show proof of your immigration status to your airline or transport provider."
+        }
+      ]
+    },
+    {
+      "id": "/employment-tribunals@2026-11-07T01:27:27Z#95",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "What to expect",
+        "How long a tribunal takes"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "how many hearings are needed"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "how many hearings are needed"
+        }
+      ]
+    },
+    {
+      "id": "/evicting-tenants@2026-05-11T16:32:11Z#162",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Accelerated possession orders",
+        "What happens next"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If your tenant does not leave, you can apply to the court for a warrant of possession. This will allow the court bailiffs to evict your tenant.",
+        "links": [
+          {
+            "text": "a warrant of possession",
+            "href": "/evicting-tenants/if-tenants-do-not-follow-a-possession-order"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If your tenant does not leave, you can apply to the court for a warrant of possession. This will allow the court bailiffs to evict your tenant."
+        }
+      ]
+    },
+    {
+      "id": "/whistleblowing@2026-11-19T00:45:57Z#1",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "What is a whistleblower",
+        "Complaints that count as whistleblowing"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "sexual harassment"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "sexual harassment"
+        }
+      ]
+    },
+    {
+      "id": "/tax-free-childcare@2026-01-18T06:39:43Z#62",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "If you’re not currently working"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Date of starting work | When to apply"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Date of starting work | When to apply"
+        }
+      ]
+    },
+    {
+      "id": "/overseas-domestic-worker-visa@2025-11-08T00:39:56Z#3",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply from outside the UK"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You’ll need to have your fingerprints and and photo (biometric information) taken at a visa application centre as part of your application.",
+        "links": [
+          {
+            "text": "visa application centre",
+            "href": "/find-a-visa-application-centre"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll need to have your fingerprints and photo (biometric information) taken at a visa application centre as part of your application.",
+        "links": [
+          {
+            "text": "visa application centre",
+            "href": "/find-a-visa-application-centre"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You’ll need to have your fingerprints and "
+        },
+        {
+          "op": "removed",
+          "text": "and "
+        },
+        {
+          "op": "same",
+          "text": "photo (biometric information) taken at a visa application centre as part of your application."
+        }
+      ]
+    },
+    {
+      "id": "/housing-benefit@2026-04-18T04:56:49Z#1",
+      "reader": [
+        "condition",
+        "negation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition",
+        "negation",
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Other help with housing costs",
+        "Extra help to pay the rent"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You might be able to get extra money from your local council if your Housing Benefit does not cover all your rent. This is called a ‘Discretionary Housing Payment’.",
+        "links": [
+          {
+            "text": "Discretionary Housing Payment",
+            "href": "/government/publications/claiming-discretionary-housing-payments"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You might be able to get extra money from your local council to help with your rent and other housing costs."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You might be able to get extra money from your local council "
+        },
+        {
+          "op": "removed",
+          "text": "if your Housing Benefit does not cover all"
+        },
+        {
+          "op": "added",
+          "text": "to help with"
+        },
+        {
+          "op": "same",
+          "text": " your rent"
+        },
+        {
+          "op": "removed",
+          "text": ". This is called a ‘Discretionary Housing Payment’"
+        },
+        {
+          "op": "added",
+          "text": " and other housing costs"
+        },
+        {
+          "op": "same",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "/evisa@2026-02-09T12:22:57Z#11",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "Travel with your eVisa"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Before you travel to or from the UK"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Before you travel to or from the UK"
+        }
+      ]
+    },
+    {
+      "id": "/cold-weather-payment@2026-04-22T05:10:51Z#3",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Eligibility"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "income-based Jobseeker’s Allowance (JSA)"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "income-based Jobseeker’s Allowance (JSA)"
+        }
+      ]
+    },
+    {
+      "id": "/register-for-vat@2026-11-14T00:40:30Z#5",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Transfer your VAT registration",
+        "If you’ve changed the legal status of your business"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll need to update your business tax account if you’ve changed the legal status of your business."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You’ll need to update your business tax account if you’ve changed the legal status of your business."
+        }
+      ]
+    },
+    {
+      "id": "/looking-after-children-divorce@2026-11-15T01:14:05Z#90",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Get help and support",
+        "Get emotional help and support"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can contact:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can contact:"
+        }
+      ]
+    },
+    {
+      "id": "/guidance/rates-and-thresholds-for-employers-2026-to-2027@2026-12-16T16:49:01Z#6",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Company cars: advisory fuel rates"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "1601cc to 2000cc | 16 pence"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "1601cc to 2000cc | 18 pence"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "1601cc to 2000cc | "
+        },
+        {
+          "op": "removed",
+          "text": "16"
+        },
+        {
+          "op": "added",
+          "text": "18"
+        },
+        {
+          "op": "same",
+          "text": " pence"
+        }
+      ]
+    },
+    {
+      "id": "/evicting-tenants@2026-05-11T16:32:11Z#74",
+      "reader": [
+        "link"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Giving notice to evict tenants",
+        "Grounds for possession"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Read the grounds for possession guidance which lists all the grounds and notice periods you’ll need to give your tenant.",
+        "links": [
+          {
+            "text": "Read the grounds for possession guidance",
+            "href": "/government/publications/grounds-for-possession-guidance-for-landlords-and-letting-agents"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Read the grounds for possession guidance which lists all the grounds and notice periods you’ll need to give your tenant."
+        }
+      ]
+    },
+    {
+      "id": "/become-deputy@2026-07-18T12:57:19Z#2",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Apply to be a property and financial affairs deputy",
+        "If you need help applying online"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Who you contact depends on the type of help you need."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Who you contact depends on the type of help you need."
+        }
+      ]
+    },
+    {
+      "id": "/legal-aid@2026-11-18T22:06:34Z#164",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Legal problems abroad"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "Spain"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "/evicting-tenants@2026-05-11T16:32:11Z#133",
+      "reader": [
+        "amount",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "removed",
+      "context": [
+        "Standard possession orders",
+        "How to submit an N244 form"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "It will cost £313 if you want the court to give your tenants notice of your application or £123 if not - for example, if the case is urgent."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "It will cost £313 if you want the court to give your tenants notice of your application or £123 if not - for example, if the case is urgent."
+        }
+      ]
+    },
+    {
+      "id": "/evicting-tenants@2026-05-11T16:32:11Z#149",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "Accelerated possession orders"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "If you made a possession claim before 3 August 2020"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you made a possession claim before 3 August 2020"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting-evictions@2026-11-18T06:15:03Z#4",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Rules your landlord must follow",
+        "Rules for assured periodic tenancies (APTs)"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Your landlord can only evict you for certain reasons, for example:"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Your landlord can only evict you for certain reasons, for example:"
+        }
+      ]
+    },
+    {
+      "id": "/health-conditions-disability-universal-credit@2026-12-16T16:48:08Z#28",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "If you get the severe disability premium"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you get the disabled child premium"
+      },
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you got the disabled child premium"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If you "
+        },
+        {
+          "op": "removed",
+          "text": "get"
+        },
+        {
+          "op": "added",
+          "text": "got"
+        },
+        {
+          "op": "same",
+          "text": " the disabled child premium"
+        }
+      ]
+    },
+    {
+      "id": "/child-benefit-16-19@2025-12-04T20:48:54Z#12",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Approved education"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Approved education"
+        }
+      ]
+    },
+    {
+      "id": "/the-warm-home-discount-scheme@2026-08-14T15:27:24Z#66",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Energy suppliers"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "Co-op Energy - see Octopus Energy"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Co-op Energy - see Octopus Energy"
+        }
+      ]
+    },
+    {
+      "id": "/national-minimum-wage-rates@2026-04-18T10:15:42Z#8",
+      "reader": [
+        "amount",
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date"
+      ],
+      "op": "removed",
+      "context": [
+        "Rates before 1 April 2021"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "April 2018 to March 2019 | £7.83 | £7.38 | £5.90 | £4.20 | £3.70"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "April 2018 to March 2019 | £7.83 | £7.38 | £5.90 | £4.20 | £3.70"
+        }
+      ]
+    },
+    {
+      "id": "/private-renting-evictions@2026-11-18T06:15:03Z#59",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "added",
+      "context": [
+        "If you're given notice to leave the property",
+        "If you’re a university student"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Assured periodic tenancies cannot have an end date, even if you’re a student."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Assured periodic tenancies cannot have an end date, even if you’re a student."
+        }
+      ]
+    },
+    {
+      "id": "/claim-asylum@2026-05-18T00:19:04Z#25",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Asylum interview",
+        "Who else can be in the interview"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You must tell the Home Office before your interview if you are planning to bring a friend."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You must tell the Home Office before your interview if you are planning to bring a friend."
+        }
+      ]
+    },
+    {
+      "id": "/winter-fuel-payment@2026-12-16T16:48:16Z#20",
+      "reader": [
+        "contact"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "contact"
+      ],
+      "op": "added",
+      "context": [
+        "Report a change",
+        "Winter Fuel Payment Centre opening times over Christmas and New Year"
+      ],
+      "after": {
+        "kind": "table-row",
+        "text": "Friday 25 December 2026 | Closed"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Friday 25 December 2026 | Closed"
+        }
+      ]
+    },
+    {
+      "id": "/apply-tax-free-interest-on-savings@2026-10-07T23:16:42Z#61",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "How you pay tax on savings interest",
+        "If your savings interest is £10,000 or less"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "After the end of the tax year, your bank or building society tells HMRC how much interest you earned."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "After the end of the tax year, your bank or building society tells HMRC how much interest you earned."
+        }
+      ]
+    },
+    {
+      "id": "/tax-codes@2026-11-18T11:09:04Z#87",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "How to update your tax code",
+        "After you update your details"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Your next payslip should show:"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Your next payslip should show:"
+        }
+      ]
+    },
+    {
+      "id": "/repaying-your-student-loan@2026-04-14T08:39:26Z#28",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "How much you repay",
+        "After you finish or leave your course"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "£51,245 or more | 6.2%"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "£52,885 or more | 6.2%"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "£51,245"
+        },
+        {
+          "op": "added",
+          "text": "£52,885"
+        },
+        {
+          "op": "same",
+          "text": " or more | 6.2%"
+        }
+      ]
+    },
+    {
+      "id": "/support-for-mortgage-interest@2026-10-05T17:26:57Z#15",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Repaying your loan"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "If you die before you’ve paid off your SMI loan"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you die before you’ve paid off your SMI loan"
+        }
+      ]
+    }
+  ]
+}

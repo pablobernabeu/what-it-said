@@ -1,0 +1,29 @@
+[
+  {
+    "id": "/individual-savings-accounts@2026-04-15T03:02:19Z",
+    "path": "/individual-savings-accounts",
+    "title": "Individual Savings Accounts (ISAs)",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-16T11:08:53Z",
+    "before": "2026-04-15T03:02:19Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-08T15:23:26Z",
+    "publicDateAfter": "2025-01-08T15:23:26Z",
+    "labels": ["date","amount","obligation","condition","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"callout","text":"In the 2025 to 2026 tax year, the maximum you can save in ISAs is £20,000"},"after":{"kind":"callout","text":"In the 2026 to 2027 tax year, the maximum you can save in ISAs is £20,000"},"diff":[{"op":"same","text":"In the "},{"op":"removed","text":"2025 to 2026"},{"op":"added","text":"2026 to 2027"},{"op":"same","text":" tax year, the maximum you can save in ISAs is £20,000"}],"labels":["date"]},
+      {"op":"removed","context":["Overview","Who can open an ISA"],"before":{"kind":"callout","text":"If you were born between 6 April 2006 and 5 April 2008, you can open one cash ISA before you turn 18."},"diff":[{"op":"removed","text":"If you were born between 6 April 2006 and 5 April 2008, you can open one cash ISA before you turn 18."}],"labels":["amount","date","obligation","condition"]},
+      {"op":"changed","context":["How ISAs work","Putting money into an ISA"],"before":{"kind":"paragraph","text":"You can only pay into one Lifetime ISA in a tax year. The maximum you can pay in is £4,000."},"after":{"kind":"paragraph","text":"You can only pay into one Lifetime ISA in a tax year. The maximum you can pay in is £4,000 in a tax year."},"diff":[{"op":"same","text":"You can only pay into one Lifetime ISA in a tax year. The maximum you can pay in is £4,000"},{"op":"added","text":" in a tax year"},{"op":"same","text":"."}],"labels":["date"]},
+      {"op":"added","context":["How ISAs work","What you can include in your ISAs"],"lead":"Stocks and shares ISAs can include:","after":{"kind":"list-item","text":"long-term asset funds"},"diff":[{"op":"added","text":"long-term asset funds"}],"labels":["condition"]},
+      {"op":"added","context":["How ISAs work","What you can include in your ISAs"],"after":{"kind":"paragraph","text":"Cryptoasset exchange traded notes cannot be held in a stocks and shares ISA, unless they were held there before 6 April 2026. They’ll need to be held in an innovative finance ISA."},"diff":[{"op":"added","text":"Cryptoasset exchange traded notes cannot be held in a stocks and shares ISA, unless they were held there before 6 April 2026. They’ll need to be held in an innovative finance ISA."}],"labels":["date","obligation","condition","negation"]},
+      {"op":"added","context":["How ISAs work","What you can include in your ISAs"],"lead":"Innovative finance ISAs include:","after":{"kind":"list-item","text":"cryptoasset exchange traded notes"},"diff":[{"op":"added","text":"cryptoasset exchange traded notes"}],"labels":["condition"]},
+      {"op":"added","context":["How ISAs work","What you can include in your ISAs"],"after":{"kind":"paragraph","text":"Long-term asset funds cannot be held in an innovative finance ISA, unless they were held there before 6 April 2026. They’ll need to be held in a stocks and shares ISA."},"diff":[{"op":"added","text":"Long-term asset funds cannot be held in an innovative finance ISA, unless they were held there before 6 April 2026. They’ll need to be held in a stocks and shares ISA."}],"labels":["date","obligation","condition","negation"]},
+      {"op":"changed","context":["Withdrawing your money"],"before":{"kind":"callout","text":"Your allowance is £20,000 and you put £10,000 into an ISA during the 2025 to 2026 tax year. You then take out £3,000."},"after":{"kind":"callout","text":"Your allowance is £20,000 and you put £10,000 into an ISA during the 2026 to 2027 tax year. You then take out £3,000."},"diff":[{"op":"same","text":"Your allowance is £20,000 and you put £10,000 into an ISA during the "},{"op":"removed","text":"2025 to 2026"},{"op":"added","text":"2026 to 2027"},{"op":"same","text":" tax year. You then take out £3,000."}],"labels":["date"]}
+    ],
+    "fromHash": "d7c33122533da38a3cd8f2eb89b61203724e9d20c7b5ede3e6cfe3a3f4f210a6",
+    "toHash": "6b6b89ef353554e4ee80d1da4eae0e1120ba0a39f9310f5fe997519b5f3220c3"
+  }
+]

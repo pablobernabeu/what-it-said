@@ -1,0 +1,67 @@
+[
+  {
+    "id": "/tax-relief-for-employees@2026-07-15T19:57:33Z",
+    "path": "/tax-relief-for-employees",
+    "title": "Claim tax relief for your job expenses",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-06-08T00:45:26Z",
+    "before": "2026-07-15T19:57:33Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-14T06:59:59Z",
+    "publicDateAfter": "2024-10-14T06:59:59Z",
+    "labels": ["date","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Vehicles you use for work","How to claim"],"before":{"kind":"callout","text":"The service is being updated with the new mileage rates for cars and vans effective from 6 April 2026. You should not use the service to make a claim for cars and vans until it has been updated."},"diff":[{"op":"removed","text":"The service is being updated with the new mileage rates for cars and vans effective from 6 April 2026. You should not use the service to make a claim for cars and vans until it has been updated."}],"labels":["date","obligation","negation"]}
+    ],
+    "fromHash": "5090cde94b5910bb45f1878bf061a1caa2049a6d183cff80521e3932e2b1e079",
+    "toHash": "e042db0d49ee865f4e287fbd16ddae95e75706f4e02989ec6c495860a9fbff15"
+  },
+  {
+    "id": "/tax-relief-for-employees@2026-06-08T00:45:26Z",
+    "path": "/tax-relief-for-employees",
+    "title": "Claim tax relief for your job expenses",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-21T01:01:36Z",
+    "before": "2026-06-08T00:45:26Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-14T06:59:59Z",
+    "publicDateAfter": "2024-10-14T06:59:59Z",
+    "labels": ["amount","date","condition","wording","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Vehicles you use for work","Approved mileage rates"],"before":{"kind":"table-row","text":" | First 10,000 business miles in the tax year | Each business mile over 10,000 in the tax year"},"diff":[{"op":"removed","text":" | First 10,000 business miles in the tax year | Each business mile over 10,000 in the tax year"}],"labels":["amount"]},
+      {"op":"added","context":["Vehicles you use for work","Approved mileage rates"],"after":{"kind":"table-row","text":"Vehicle | Flat rate per business mile for the 2026 to 2027 tax year | Flat rate per business mile before 6 April 2026"},"diff":[{"op":"added","text":"Vehicle | Flat rate per business mile for the 2026 to 2027 tax year | Flat rate per business mile before 6 April 2026"}],"labels":["date","condition"]},
+      {"op":"changed","context":["Vehicles you use for work","Approved mileage rates"],"before":{"kind":"table-row","text":"Cars and vans | 45p | 25p"},"after":{"kind":"table-row","text":"Cars and goods vehicles first 10,000 miles | 55p | 45p"},"diff":[{"op":"same","text":"Cars and "},{"op":"removed","text":"vans "},{"op":"added","text":"goods vehicles first 10,000 miles "},{"op":"same","text":"| "},{"op":"removed","text":"45p"},{"op":"added","text":"55p"},{"op":"same","text":" | "},{"op":"removed","text":"25p"},{"op":"added","text":"45p"}],"labels":["amount"]},
+      {"op":"added","context":["Vehicles you use for work","Approved mileage rates"],"after":{"kind":"table-row","text":"Cars and goods vehicles after 10,000 miles | 25p | 25p"},"diff":[{"op":"added","text":"Cars and goods vehicles after 10,000 miles | 25p | 25p"}],"labels":["amount","condition"]},
+      {"op":"changed","context":["Vehicles you use for work","How to claim"],"before":{"kind":"paragraph","text":"When you claim, you must send HM Revenue and Customs (HMRC) copies of your mileage logs. These logs must include::"},"after":{"kind":"paragraph","text":"When you claim, you must send HM Revenue and Customs (HMRC) copies of your mileage logs. These logs must include:"},"diff":[{"op":"same","text":"When you claim, you must send HM Revenue and Customs (HMRC) copies of your mileage logs. These logs must include:"},{"op":"removed","text":":"}],"labels":["wording"]},
+      {"op":"added","context":["Vehicles you use for work","How to claim"],"after":{"kind":"callout","text":"The service is being updated with the new mileage rates for cars and vans effective from 6 April 2026. You should not use the service to make a claim for cars and vans until it has been updated."},"diff":[{"op":"added","text":"The service is being updated with the new mileage rates for cars and vans effective from 6 April 2026. You should not use the service to make a claim for cars and vans until it has been updated."}],"labels":["date","obligation","negation"]}
+    ],
+    "fromHash": "61184278bed04bdb96db2ae7a4bb0c5c97d74c3fff1c3c4735f1dc1a079a5f3e",
+    "toHash": "5090cde94b5910bb45f1878bf061a1caa2049a6d183cff80521e3932e2b1e079"
+  },
+  {
+    "id": "/tax-relief-for-employees@2026-04-11T14:36:44Z",
+    "path": "/tax-relief-for-employees",
+    "title": "Claim tax relief for your job expenses",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-06T15:23:24Z",
+    "before": "2026-04-11T14:36:44Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-14T06:59:59Z",
+    "publicDateAfter": "2024-10-14T06:59:59Z",
+    "labels": ["amount","date","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Working from home"],"after":{"kind":"callout","text":"From the tax year 6 April 2026 to 5 April 2027, you will not be able to claim tax relief for working from home. You can still claim for the 4 previous tax years."},"diff":[{"op":"added","text":"From the tax year 6 April 2026 to 5 April 2027, you will not be able to claim tax relief for working from home. You can still claim for the 4 previous tax years."}],"labels":["amount","date","obligation","negation"]}
+    ],
+    "fromHash": "d5d5b332eb62838639e9b90d997ac233783d91650f851d992af66116b58dea71",
+    "toHash": "61184278bed04bdb96db2ae7a4bb0c5c97d74c3fff1c3c4735f1dc1a079a5f3e"
+  }
+]

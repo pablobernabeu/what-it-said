@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/employment-status@2026-04-18T04:38:41Z",
+    "path": "/employment-status",
+    "title": "Employment status",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-15T00:04:46Z",
+    "before": "2026-04-18T04:38:41Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-02-12T10:00:03Z",
+    "publicDateAfter": "2015-02-12T10:00:03Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"added","context":["Employee","Employment rights"],"lead":"Employment rights include all of the rights workers have and:","after":{"kind":"list-item","text":"Statutory Bereaved Partner’s Paternity Leave","links":[{"text":"Statutory Bereaved Partner’s Paternity Leave","href":"/bereaved-partners-paternity-leave"}]},"diff":[{"op":"added","text":"Statutory Bereaved Partner’s Paternity Leave"}],"labels":["link","wording"]}
+    ],
+    "fromHash": "390e1be30661a93b8e7e53328d0f76944d0e1bce4b67e18a2bdea5accd80b50e",
+    "toHash": "d3aa843dfb26e9c3ad35ce297c9720c6b435c5c85546c2e412ba2777b4d58526"
+  }
+]

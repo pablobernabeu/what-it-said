@@ -1,0 +1,113 @@
+[
+  {
+    "id": "/power-of-attorney@2026-10-05T18:39:01Z",
+    "path": "/power-of-attorney",
+    "title": "Make, register or end a lasting power of attorney",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-11T08:30:43Z",
+    "before": "2026-10-05T18:39:01Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-03T00:01:06Z",
+    "publicDateAfter": "2024-12-03T00:01:06Z",
+    "labels": ["obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Register a lasting power of attorney","How much it costs"],"after":{"kind":"callout","text":"You cannot use Payment by Account (PBA) to pay for an LPA."},"diff":[{"op":"added","text":"You cannot use Payment by Account (PBA) to pay for an LPA."}],"labels":["obligation","negation"]}
+    ],
+    "fromHash": "31e9cf9049a62f5a91a21c7ef4daaf47a873f5f8ee6cab0071d9a8fe8d8baca1",
+    "toHash": "ca642db9626f53adba92a51c62ef73760b926f28c68c7b2c5f1b1b6af83c0dad"
+  },
+  {
+    "id": "/power-of-attorney@2026-04-15T01:36:52Z",
+    "path": "/power-of-attorney",
+    "title": "Make, register or end a lasting power of attorney",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-08T06:15:24Z",
+    "before": "2026-04-15T01:36:52Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-03T00:01:06Z",
+    "publicDateAfter": "2024-12-03T00:01:06Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"moved","context":["Make a lasting power of attorney","Make an LPA online"],"contextBefore":["Make a lasting power of attorney","Make an LPA online"],"before":{"kind":"callout","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA.","links":[{"text":"using an LPA","href":"/manage-lasting-power-of-attorney"}]},"after":{"kind":"callout","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA.","links":[{"text":"using an LPA","href":"/manage-lasting-power-attorney/use-lasting-power-of-attorney"}]},"diff":[{"op":"same","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA."}],"labels":["link","wording"]}
+    ],
+    "fromHash": "5a88e5f0b582326a5f462c97249cde7aeb452d71eee7b2d5b93b7b26777ec5f2",
+    "toHash": "31e9cf9049a62f5a91a21c7ef4daaf47a873f5f8ee6cab0071d9a8fe8d8baca1"
+  },
+  {
+    "id": "/power-of-attorney@2026-02-08T06:15:24Z",
+    "path": "/power-of-attorney",
+    "title": "Make, register or end a lasting power of attorney",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-01-17T07:19:51Z",
+    "before": "2026-02-08T06:15:24Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-03T00:01:06Z",
+    "publicDateAfter": "2024-12-03T00:01:06Z",
+    "labels": ["amount","obligation","condition","negation","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Register a lasting power of attorney","If you make a mistake on your form"],"before":{"kind":"paragraph","text":"Depending on the type of mistake, OPG may let you correct it and apply again within 3 months for £41."},"after":{"kind":"paragraph","text":"Depending on the type of mistake, OPG may let you correct it and apply again within 3 months for £46."},"diff":[{"op":"same","text":"Depending on the type of mistake, OPG may let you correct it and apply again within 3 months for "},{"op":"removed","text":"£41"},{"op":"added","text":"£46"},{"op":"same","text":"."}],"labels":["amount"]},
+      {"op":"removed","context":["Certify a copy of a lasting power of attorney","How to certify a copy"],"before":{"kind":"paragraph","text":"Write the following text on the bottom of every page of the copy:"},"diff":[{"op":"removed","text":"Write the following text on the bottom of every page of the copy:"}],"labels":["obligation"]},
+      {"op":"added","context":["Certify a copy of a lasting power of attorney","How to certify a copy"],"after":{"kind":"paragraph","text":"On the bottom of each page of the copy of the LPA (sections 1 to 11 and any continuation page), write:"},"diff":[{"op":"added","text":"On the bottom of each page of the copy of the LPA (sections 1 to 11 and any continuation page), write:"}],"labels":["amount"]},
+      {"op":"added","context":["Certify a copy of a lasting power of attorney","How to certify a copy"],"after":{"kind":"paragraph","text":"If your LPA is not yet registered, do not write on the bottom of sections 12 to 15 (the registration application form). Your LPA will not be certified if you write on these sections."},"diff":[{"op":"added","text":"If your LPA is not yet registered, do not write on the bottom of sections 12 to 15 (the registration application form). Your LPA will not be certified if you write on these sections."}],"labels":["amount","obligation","condition","negation"]},
+      {"op":"changed","context":["Certify a copy of a lasting power of attorney","How to certify a copy"],"before":{"kind":"paragraph","text":"On the final page of the copy, you must also write:"},"after":{"kind":"paragraph","text":"On the bottom of the final page of the copy (section 11 or any continuation page), you must also write:"},"diff":[{"op":"same","text":"On the "},{"op":"added","text":"bottom of the "},{"op":"same","text":"final page of the copy"},{"op":"added","text":" (section 11 or any continuation page)"},{"op":"same","text":", you must also write:"}],"labels":["wording"]},
+      {"op":"removed","context":["End your lasting power of attorney","If your only attorney dies"],"lead":"You must tell OPG and send them:","before":{"kind":"list-item","text":"a return address where your documents can be sent back to"},"diff":[{"op":"removed","text":"a return address where your documents can be sent back to"}],"labels":["obligation"]},
+      {"op":"added","context":["End your lasting power of attorney","If your only attorney dies"],"after":{"kind":"paragraph","text":"If your attorney died outside the UK you must also include their death certificate."},"diff":[{"op":"added","text":"If your attorney died outside the UK you must also include their death certificate."}],"labels":["obligation","condition"]},
+      {"op":"added","context":["End your lasting power of attorney","If your only attorney dies"],"after":{"kind":"paragraph","text":"Your LPA will be destroyed unless you ask OPG to send it back to you. You’ll need to include your address."},"diff":[{"op":"added","text":"Your LPA will be destroyed unless you ask OPG to send it back to you. You’ll need to include your address."}],"labels":["obligation","condition"]}
+    ],
+    "fromHash": "e1c215dfe2c2f53d38c3a9fe0caaf668009872488bb382a3311bb6cd9cda05c6",
+    "toHash": "5a88e5f0b582326a5f462c97249cde7aeb452d71eee7b2d5b93b7b26777ec5f2"
+  },
+  {
+    "id": "/power-of-attorney@2025-12-04T20:04:05Z",
+    "path": "/power-of-attorney",
+    "title": "Make, register or end a lasting power of attorney",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-08T18:51:55Z",
+    "before": "2025-12-04T20:04:05Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-03T00:01:06Z",
+    "publicDateAfter": "2024-12-03T00:01:06Z",
+    "labels": ["amount","date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","How to make a lasting power of attorney"],"before":{"kind":"paragraph","text":"Applying to register an LPA costs £82 unless you get a reduction or exemption. From 17 November 2025, it will cost £92.","links":[{"text":"reduction or exemption","href":"/government/publications/power-of-attorney-fees"}]},"after":{"kind":"paragraph","text":"Applying to register an LPA costs £92 unless you get a reduction or exemption.","links":[{"text":"reduction or exemption","href":"/government/publications/power-of-attorney-fees"}]},"diff":[{"op":"same","text":"Applying to register an LPA costs "},{"op":"removed","text":"£82"},{"op":"added","text":"£92"},{"op":"same","text":" unless you get a reduction or exemption"},{"op":"removed","text":". From 17 November 2025, it will cost £92"},{"op":"same","text":"."}],"labels":["amount","date","obligation"]},
+      {"op":"changed","context":["Register a lasting power of attorney","How much it costs"],"before":{"kind":"paragraph","text":"Applying to register an LPA costs £82."},"after":{"kind":"paragraph","text":"Applying to register an LPA costs £92."},"diff":[{"op":"same","text":"Applying to register an LPA costs "},{"op":"removed","text":"£82"},{"op":"added","text":"£92"},{"op":"same","text":"."}],"labels":["amount"]},
+      {"op":"changed","context":["Register a lasting power of attorney","How much it costs"],"before":{"kind":"paragraph","text":"If you want both a personal welfare LPA and a property and affairs LPA, it will cost £164 in total."},"after":{"kind":"paragraph","text":"If you want both a personal welfare LPA and a property and affairs LPA, it will cost £184 in total."},"diff":[{"op":"same","text":"If you want both a personal welfare LPA and a property and affairs LPA, it will cost "},{"op":"removed","text":"£164"},{"op":"added","text":"£184"},{"op":"same","text":" in total."}],"labels":["amount"]},
+      {"op":"removed","context":["Register a lasting power of attorney","How much it costs"],"before":{"kind":"paragraph","text":"From 17 November 2025, it will cost £92 to register an LPA."},"diff":[{"op":"removed","text":"From 17 November 2025, it will cost £92 to register an LPA."}],"labels":["amount","date","obligation"]}
+    ],
+    "fromHash": "ce00cdf023b2861cede2888958d6815221d98a4e933307f198e36b13e7b012b6",
+    "toHash": "e1c215dfe2c2f53d38c3a9fe0caaf668009872488bb382a3311bb6cd9cda05c6"
+  },
+  {
+    "id": "/power-of-attorney@2025-11-08T18:51:55Z",
+    "path": "/power-of-attorney",
+    "title": "Make, register or end a lasting power of attorney",
+    "topic": "courts-debt-records",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-17T11:14:35Z",
+    "before": "2025-11-08T18:51:55Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-12-03T00:01:06Z",
+    "publicDateAfter": "2024-12-03T00:01:06Z",
+    "labels": ["obligation","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Overview"],"after":{"kind":"callout","text":"If you’ve already made an LPA, you can manage or use your LPA.","links":[{"text":"manage or use your LPA","href":"/manage-lasting-power-attorney/start-lasting-power-of-attorney"}]},"diff":[{"op":"added","text":"If you’ve already made an LPA, you can manage or use your LPA."}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["Make a lasting power of attorney","Make an LPA online"],"before":{"kind":"callout","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA.","links":[{"text":"using an LPA","href":"/use-lasting-power-of-attorney"}]},"after":{"kind":"callout","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA.","links":[{"text":"using an LPA","href":"/manage-lasting-power-of-attorney"}]},"diff":[{"op":"same","text":"If you’ve made and registered an LPA already, there’s a different service for using an LPA."}],"labels":["link"]}
+    ],
+    "fromHash": "6f63bdd811ac4ceddd643fc05c7ef8e1d0a77b4e61bac3b7911edc10ea497d14",
+    "toHash": "ce00cdf023b2861cede2888958d6815221d98a4e933307f198e36b13e7b012b6"
+  }
+]

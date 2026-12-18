@@ -1,0 +1,33 @@
+{
+ "base_path": "/government/publications/landlords-guide-to-right-to-rent-checks",
+ "title": "Landlord's guide to right to rent checks",
+ "description": "This guidance advises a landlord, letting agent or homeowner how to conduct a right to rent check when letting privately rented accommodation.",
+ "document_type": "guidance",
+ "schema_name": "publication",
+ "public_updated_at": "2026-10-01T09:30:10+01:00",
+ "details": {
+  "body": "<div class=\"govspeak\"><p>This guidance explains what landlords and letting agents must do to comply with the Right to Rent Scheme.</p>\n\n<p>Landlords and letting agents must carry out right to rent checks on people before entering into a tenancy agreement with them to make sure they are allowed to rent.</p>\n\n<p>You should use this guidance to find out:</p>\n\n<ul>\n  <li>what a right to rent check is</li>\n  <li>why you need to do a right to rent check</li>\n  <li>letting arrangements that fall within the scheme</li>\n  <li>how to carry out checks</li>\n  <li>when to carry out initial checks and follow-up checks</li>\n  <li>what documents are acceptable for a manual right to rent check</li>\n</ul>\n\n<div class=\"call-to-action\">\n  <p>We are aware this publication may have accessibility issues, for example if you use assistive technology.</p>\n\n  <p><a rel=\"external\" href=\"https://submit.forms.service.gov.uk/form/265101/ask-for-a-document-in-a-more-accessible-format\">Contact us if you need this document in a different format</a>.</p>\n\n  <p>We cannot answer any other questions through this form.</p>\n\n  <p><a href=\"https://www.gov.uk/government/organisations/home-office/about/accessible-documents-policy\">Read our accessible documents policy</a>.</p>\n</div>\n\n</div>",
+  "attachments": [
+   {
+    "title": "Landlord's guide to right to rent checks: 1 October 2026 (accessible)",
+    "url": "/government/publications/landlords-guide-to-right-to-rent-checks/landlords-guide-to-right-to-rent-checks-1-october-2026-accessible",
+    "attachment_type": "html"
+   },
+   {
+    "title": "Landlord's guide to right to rent checks: 1 October 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/6ad9e25b9223b6191dab32cc/Landlord_s_Guide_to_RTR_checks-_1_October_2026.pdf",
+    "attachment_type": "file"
+   }
+  ],
+  "change_history": [
+   {
+    "note": "Updated the landlord's guide to right to rent checks. A full list of the changes can be found in the guide.",
+    "public_timestamp": "2026-10-01T08:30:10Z"
+   },
+   {
+    "note": "Published the 24 March 2026 version of the easy read landlord's guide to right to rent checks.",
+    "public_timestamp": "2026-08-10T14:58:38Z"
+   }
+  ]
+ }
+}

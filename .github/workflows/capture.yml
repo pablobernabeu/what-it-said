@@ -1,0 +1,91 @@
+name: Capture
+
+on:
+  schedule:
+    # Early morning in the UK, off the hour because scheduled runs queue then.
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# Two runs at once would both build on the same record.
+concurrency:
+  group: capture
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    # The capture stops reading after 20 minutes. The rest is for storing, pushing and the issue.
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+
+      # The capture has no dependencies, so nothing is installed.
+      - name: Read every page
+        id: read
+        timeout-minutes: 28
+        run: |
+          code=0
+          node src/capture.ts --summary "$RUNNER_TEMP/summary.json" || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # Exit code 2 means that too many pages could not be read. What was read
+          # is still a true record of the day, and the last step marks the run.
+          [ "$code" -eq 0 ] || [ "$code" -eq 2 ]
+
+      # The summary is written after everything else. Without it the record may be in pieces.
+      - name: Commit the record
+        id: commit
+        if: ${{ !cancelled() }}
+        run: |
+          if [ ! -s "$RUNNER_TEMP/summary.json" ]; then
+            echo 'The capture broke off, so there is nothing to commit.'
+            exit 0
+          fi
+          # Every commit of the repository carries its owner's name, as author and as committer.
+          git config user.name 'Pablo Bernabeu'
+          git config user.email '20436359+pablobernabeu@users.noreply.github.com'
+          git add data
+          git commit -m "$(jq -r .message "$RUNNER_TEMP/summary.json")"
+          for pause in 10 30 60; do
+            if git pull --rebase && git push; then
+              echo 'pushed=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git rebase --abort || true
+            sleep "$pause"
+          done
+          # A day cannot be read again, so it is kept on a branch of its own.
+          git push origin "HEAD:refs/heads/unmerged-record-$GITHUB_RUN_ID"
+          exit 1
+
+      # A push made with the workflow token starts no other workflow. This event does.
+      - name: Publish the site
+        id: publish
+        if: ${{ !cancelled() && steps.commit.outputs.pushed == 'true' }}
+        run: gh api "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=record-updated
+
+      - name: Open, update or close the issue
+        if: ${{ !cancelled() }}
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node scripts/issue.ts --title 'The daily capture needs attention' --log "$RUN_URL" \
+            --summary "$RUNNER_TEMP/summary.json" \
+            --failed "${{ steps.read.outcome == 'failure' && 'Read every page' || '' }}" \
+            --failed "${{ steps.commit.outcome == 'failure' && 'Commit the record' || '' }}" \
+            --failed "${{ steps.publish.outcome == 'failure' && 'Publish the site' || '' }}"
+
+      - name: Mark the run as failed
+        if: ${{ !cancelled() && steps.read.outputs.code == '2' }}
+        run: exit 1

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "/carers-allowance@2026-07-11T21:29:38Z",
+    "path": "/carers-allowance",
+    "title": "Carer's Allowance",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-20T05:30:53Z",
+    "before": "2026-07-11T21:29:38Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T10:36:05Z",
+    "publicDateAfter": "2024-10-17T10:36:05Z",
+    "labels": ["link"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Make a claim"],"before":{"kind":"paragraph","text":"Apply now","links":[{"text":"Apply now","href":"https://www.carersallowance.service.gov.uk/allowance/benefits"}]},"after":{"kind":"paragraph","text":"Apply now","links":[{"text":"Apply now","href":"https://www.carersallowance.service.gov.uk/ui-citizen-claim/"}]},"diff":[{"op":"same","text":"Apply now"}],"labels":["link"]}
+    ],
+    "fromHash": "747aedfa7dabc27f2f2aee29c048d85b1d398b4b563a3b7b75cc017555145461",
+    "toHash": "ec75a3319b9c590fca4fbb5cab304df06a4a317808d2c288b2e9f11d5db73664"
+  },
+  {
+    "id": "/carers-allowance@2026-04-19T02:49:28Z",
+    "path": "/carers-allowance",
+    "title": "Carer's Allowance",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-08T00:19:35Z",
+    "before": "2026-04-19T02:49:28Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T10:36:05Z",
+    "publicDateAfter": "2024-10-17T10:36:05Z",
+    "labels": ["amount","obligation","condition","negation","link","date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["How it works"],"before":{"kind":"paragraph","text":"You could get £83.30 a week if you care for someone at least 35 hours a week and they get certain benefits.","links":[{"text":"certain benefits","href":"/carers-allowance/eligibility"}]},"after":{"kind":"paragraph","text":"You could get £86.45 a week if you care for someone at least 35 hours a week and they get certain benefits.","links":[{"text":"certain benefits","href":"/carers-allowance/eligibility"}]},"diff":[{"op":"same","text":"You could get "},{"op":"removed","text":"£83.30"},{"op":"added","text":"£86.45"},{"op":"same","text":" a week if you care for someone at least 35 hours a week and they get certain benefits."}],"labels":["amount"]},
+      {"op":"removed","context":["How it works","Carer’s Allowance overpayments"],"before":{"kind":"paragraph","text":"You do not currently need to contact the Department for Work and Pensions (DWP) if you think you’ve been affected by the Independent Review of Carer’s Allowance Overpayments.","links":[{"text":"Independent Review of Carer’s Allowance Overpayments","href":"/government/publications/review-of-carers-allowance-overpayments"}]},"diff":[{"op":"removed","text":"You do not currently need to contact the Department for Work and Pensions (DWP) if you think you’ve been affected by the Independent Review of Carer’s Allowance Overpayments."}],"labels":["obligation","condition","negation","link"]},
+      {"op":"removed","context":["How it works","Carer’s Allowance overpayments"],"before":{"kind":"paragraph","text":"Information about how overpayments will be reassessed will be published in early 2026. In most cases, DWP will contact you if you’ve been affected."},"diff":[{"op":"removed","text":"Information about how overpayments will be reassessed will be published in early 2026. In most cases, DWP will contact you if you’ve been affected."}],"labels":["date","obligation","condition"]},
+      {"op":"added","context":["How it works","Carer’s Allowance overpayments"],"after":{"kind":"paragraph","text":"DWP are reassessing Carer’s Allowance overpayments that took place between 10 April 2015 and 2 September 2025."},"diff":[{"op":"added","text":"DWP are reassessing Carer’s Allowance overpayments that took place between 10 April 2015 and 2 September 2025."}],"labels":["date"]},
+      {"op":"added","context":["How it works","Carer’s Allowance overpayments"],"after":{"kind":"paragraph","text":"If you’ve been affected, you may get a refund or your debt reduced or cancelled."},"diff":[{"op":"added","text":"If you’ve been affected, you may get a refund or your debt reduced or cancelled."}],"labels":["obligation","condition"]},
+      {"op":"added","context":["How it works","Carer’s Allowance overpayments"],"after":{"kind":"paragraph","text":"You do not need to contact the Carer’s Allowance Unit about a reassessment. DWP will contact you with a decision or if they need more information."},"diff":[{"op":"added","text":"You do not need to contact the Carer’s Allowance Unit about a reassessment. DWP will contact you with a decision or if they need more information."}],"labels":["obligation","condition","negation"]},
+      {"op":"changed","context":["Eligibility","Your eligibility"],"lead":"All of the following must apply:","before":{"kind":"list-item","text":"your earnings are £196 or less a week after tax, National Insurance and expenses"},"after":{"kind":"list-item","text":"your earnings are £204 or less a week after tax, National Insurance and expenses"},"diff":[{"op":"same","text":"your earnings are "},{"op":"removed","text":"£196"},{"op":"added","text":"£204"},{"op":"same","text":" or less a week after tax, National Insurance and expenses"}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility","If you get State Pension"],"before":{"kind":"paragraph","text":"If your pension is £83.30 a week or more, you will not get a Carer’s Allowance payment."},"after":{"kind":"paragraph","text":"If your pension is £86.45 a week or more, you will not get a Carer’s Allowance payment."},"diff":[{"op":"same","text":"If your pension is "},{"op":"removed","text":"£83.30"},{"op":"added","text":"£86.45"},{"op":"same","text":" a week or more, you will not get a Carer’s Allowance payment."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility","If you get State Pension"],"before":{"kind":"paragraph","text":"If your pension is less than £83.30 a week, you’ll get a Carer’s Allowance payment to make up the difference."},"after":{"kind":"paragraph","text":"If your pension is less than £86.45 a week, you’ll get a Carer’s Allowance payment to make up the difference."},"diff":[{"op":"same","text":"If your pension is less than "},{"op":"removed","text":"£83.30"},{"op":"added","text":"£86.45"},{"op":"same","text":" a week, you’ll get a Carer’s Allowance payment to make up the difference."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility","If you get Pension Credit"],"before":{"kind":"paragraph","text":"If your State Pension is more than £83.30 a week, you will not get a Carer’s Allowance payment but your Pension Credit payments will increase instead."},"after":{"kind":"paragraph","text":"If your State Pension is more than £86.45 a week, you will not get a Carer’s Allowance payment but your Pension Credit payments will increase instead."},"diff":[{"op":"same","text":"If your State Pension is more than "},{"op":"removed","text":"£83.30"},{"op":"added","text":"£86.45"},{"op":"same","text":" a week, you will not get a Carer’s Allowance payment but your Pension Credit payments will increase instead."}],"labels":["amount"]}
+    ],
+    "fromHash": "83e809b77366cfeb147b35672abd7ce3d28268e6e3138d585e434cc16c8bb1d3",
+    "toHash": "747aedfa7dabc27f2f2aee29c048d85b1d398b4b563a3b7b75cc017555145461"
+  },
+  {
+    "id": "/carers-allowance@2026-03-08T00:19:35Z",
+    "path": "/carers-allowance",
+    "title": "Carer's Allowance",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-14T02:30:10Z",
+    "before": "2026-03-08T00:19:35Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-17T10:36:05Z",
+    "publicDateAfter": "2024-10-17T10:36:05Z",
+    "labels": ["obligation","date","condition","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["How it works","If you move from Scotland to England or Wales"],"after":{"kind":"paragraph","text":"Social Security Scotland will tell you when your Carer Support Payment will stop."},"diff":[{"op":"added","text":"Social Security Scotland will tell you when your Carer Support Payment will stop."}],"labels":["obligation"]},
+      {"op":"changed","context":["How it works","If you move from Scotland to England or Wales"],"before":{"kind":"callout","text":"Your Carer Support Payment will stop 13 weeks after you move – apply for Carer’s Allowance as soon as possible after moving or your payments could be affected."},"after":{"kind":"callout","text":"Apply for Carer’s Allowance as soon as you move to England or Wales. If you do not, your payments could be affected."},"diff":[{"op":"removed","text":"Your Carer Support Payment will stop 13 weeks after you move – apply"},{"op":"added","text":"Apply"},{"op":"same","text":" for Carer’s Allowance as soon as "},{"op":"removed","text":"possible after moving or"},{"op":"added","text":"you move to England or Wales. If you do not,"},{"op":"same","text":" your payments could be affected."}],"labels":["date","condition","negation"]}
+    ],
+    "fromHash": "f4f151f347b235374ede685dea665d338607b1297fb644fc5fbd2769f6b74276",
+    "toHash": "83e809b77366cfeb147b35672abd7ce3d28268e6e3138d585e434cc16c8bb1d3"
+  }
+]

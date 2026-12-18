@@ -1,0 +1,53 @@
+[
+  {
+    "id": "/apply-boiler-upgrade-scheme@2026-07-22T01:09:38Z",
+    "path": "/apply-boiler-upgrade-scheme",
+    "title": "Apply for the Boiler Upgrade Scheme",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-17T22:43:43Z",
+    "before": "2026-07-22T01:09:38Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2023-01-13T10:11:11Z",
+    "publicDateAfter": "2023-01-13T10:11:11Z",
+    "labels": ["wording","amount","date","obligation","condition","negation","link"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What you can get"],"lead":"Current grants are available for:","before":{"kind":"list-item","text":"£7,500 towards an air source heat pump"},"after":{"kind":"list-item","text":"£7,500 towards an air source heat pump (sometimes called an air-to-water heat pump)"},"diff":[{"op":"same","text":"£7,500 towards an air source heat pump"},{"op":"added","text":" (sometimes called an air-to-water heat pump)"}],"labels":["wording"]},
+      {"op":"added","context":["What you can get"],"lead":"Current grants are available for:","after":{"kind":"list-item","text":"£2,500 towards an air-to-air heat pump"},"diff":[{"op":"added","text":"£2,500 towards an air-to-air heat pump"}],"labels":["amount"]},
+      {"op":"added","context":["What you can get"],"after":{"kind":"paragraph","text":"Until March 2027, you can get an additional £1,500 towards an air source heat pump or ground source heat pump if both:"},"diff":[{"op":"added","text":"Until March 2027, you can get an additional £1,500 towards an air source heat pump or ground source heat pump if both:"}],"labels":["amount","date","obligation","condition"]},
+      {"op":"added","context":["What you can get"],"lead":"Until March 2027, you can get an additional £1,500 towards an air source heat pump or ground source heat pump if both:","after":{"kind":"list-item","text":"your property is heated by oil or LPG"},"diff":[{"op":"added","text":"your property is heated by oil or LPG"}],"labels":["condition"]},
+      {"op":"added","context":["What you can get"],"lead":"Until March 2027, you can get an additional £1,500 towards an air source heat pump or ground source heat pump if both:","after":{"kind":"list-item","text":"you do not have a mains gas connection at the property"},"diff":[{"op":"added","text":"you do not have a mains gas connection at the property"}],"labels":["negation"]},
+      {"op":"added","context":["What you can get"],"after":{"kind":"paragraph","text":"The maximum capacity is:"},"diff":[{"op":"added","text":"The maximum capacity is:"}],"labels":["condition"]},
+      {"op":"added","context":["What you can get"],"lead":"The maximum capacity is:","after":{"kind":"list-item","text":"45kWth for individual systems"},"diff":[{"op":"added","text":"45kWth for individual systems"}],"labels":["amount"]},
+      {"op":"added","context":["What you can get"],"lead":"The maximum capacity is:","after":{"kind":"list-item","text":"70kWth if a heat pump is installed with one or more additional heat pumps"},"diff":[{"op":"added","text":"70kWth if a heat pump is installed with one or more additional heat pumps"}],"labels":["amount","condition"]},
+      {"op":"changed","context":["What you can get"],"contextBefore":["What you can get"],"lead":"The maximum capacity is:","before":{"kind":"paragraph","text":"The maximum capacity is 45kWth for individual systems and 300kWth for shared ground loops."},"after":{"kind":"list-item","text":"300kWth for shared ground loops"},"diff":[{"op":"removed","text":"The maximum capacity is 45kWth for individual systems and "},{"op":"same","text":"300kWth for shared ground loops"},{"op":"removed","text":"."}],"labels":["amount","condition"]},
+      {"op":"removed","context":["Check if you're eligible","Check if your property is eligible"],"before":{"kind":"paragraph","text":"Your property must have a valid Energy Performance Certificate (EPC). An EPC is valid for 10 years.","links":[{"text":"valid Energy Performance Certificate (EPC)","href":"/find-energy-certificate"}]},"diff":[{"op":"removed","text":"Your property must have a valid Energy Performance Certificate (EPC). An EPC is valid for 10 years."}],"labels":["date","obligation","link"]},
+      {"op":"added","context":["How to apply"],"after":{"kind":"paragraph","text":"This will be shown on your quotation and invoice."},"diff":[{"op":"added","text":"This will be shown on your quotation and invoice."}],"labels":["obligation"]}
+    ],
+    "fromHash": "48c98f8ff6d1980d303a74760d4b605e3e0fbabade106c8084c9816bcad85460",
+    "toHash": "954ce22a4483cdceff1ddba11d3fdb6e2d73108ea077395ded8a4fde578ae6d4"
+  },
+  {
+    "id": "/apply-boiler-upgrade-scheme@2026-02-14T17:34:51Z",
+    "path": "/apply-boiler-upgrade-scheme",
+    "title": "Apply for the Boiler Upgrade Scheme",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-18T08:08:34Z",
+    "before": "2026-02-14T17:34:51Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2023-01-13T10:11:11Z",
+    "publicDateAfter": "2023-01-13T10:11:11Z",
+    "labels": ["condition","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Check if you're eligible","If you own a self build property"],"before":{"kind":"paragraph","text":"You’ll need to show your installer proof that your property is a self build, for example, a copy of the title deeds."},"after":{"kind":"paragraph","text":"You’ll need to show your installer proof that your property is a self build if you built it yourself, for example, a copy of the title deeds."},"diff":[{"op":"same","text":"You’ll need to show your installer proof that your property is a self build"},{"op":"added","text":" if you built it yourself"},{"op":"same","text":", for example, a copy of the title deeds."}],"labels":["condition"]},
+      {"op":"added","context":["Check if you're eligible","If you own a self build property"],"after":{"kind":"paragraph","text":"If it was built by the original owner you do not need to provide any proof."},"diff":[{"op":"added","text":"If it was built by the original owner you do not need to provide any proof."}],"labels":["obligation","condition","negation"]}
+    ],
+    "fromHash": "88962eb030f176c3ef05a389919a62e148995e8d50c0bf4901f657ca07310eb5",
+    "toHash": "48c98f8ff6d1980d303a74760d4b605e3e0fbabade106c8084c9816bcad85460"
+  }
+]

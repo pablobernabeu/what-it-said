@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/british-citizenship@2026-07-21T04:52:36Z",
+    "path": "/british-citizenship",
+    "title": "Check if you can become a British citizen",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-07-20T04:29:17Z",
+    "before": "2026-07-21T04:52:36Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-17T14:06:43Z",
+    "publicDateAfter": "2025-01-17T14:06:43Z",
+    "labels": ["obligation","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":[],"after":{"kind":"paragraph","text":"You may be able to pay to get a faster decision.","links":[{"text":"get a faster decision","href":"/faster-decision-visa-settlement"}]},"diff":[{"op":"added","text":"You may be able to pay to get a faster decision."}],"labels":["obligation","link"]}
+    ],
+    "fromHash": "7b1890b81fa814369047e229d456e8abd10c5880743199f5a0276410ae893644",
+    "toHash": "648dc01de763cdbc85a323cd306503bc75e34df466bad3965d8c92329fe51a03"
+  }
+]

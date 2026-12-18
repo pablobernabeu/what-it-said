@@ -1,0 +1,43 @@
+[
+  {
+    "id": "/tenancy-deposit-protection@2026-10-05T15:59:33Z",
+    "path": "/tenancy-deposit-protection",
+    "title": "Tenancy deposit protection",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-08-16T14:19:49Z",
+    "before": "2026-10-05T15:59:33Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-05T15:16:55Z",
+    "publicDateAfter": "2024-11-05T15:16:55Z",
+    "labels": ["date","link","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"paragraph","text":"Your landlord must put your deposit in a government-approved tenancy deposit scheme (TDP) if you rent your home on an assured shorthold tenancy that started after 6 April 2007."},"after":{"kind":"paragraph","text":"Your landlord must put your deposit in a government-approved tenancy deposit scheme (TDP) if you rent your home on an assured periodic tenancy (APT). APTs replaced assured shorthold tenancies on 1 May 2026.","links":[{"text":"assured periodic tenancy (APT)","href":"/assured-periodic-tenancies-tenants"}]},"diff":[{"op":"same","text":"Your landlord must put your deposit in a government-approved tenancy deposit scheme (TDP) if you rent your home on an assured "},{"op":"removed","text":"shorthold"},{"op":"added","text":"periodic"},{"op":"same","text":" tenancy "},{"op":"removed","text":"that started after 6 April 2007"},{"op":"added","text":"(APT). APTs replaced assured shorthold tenancies on 1 May 2026"},{"op":"same","text":"."}],"labels":["date","link"]},
+      {"op":"changed","context":["Overview"],"before":{"kind":"paragraph","text":"If you do not rent your home on an assured shorthold tenancy, your landlord can accept valuable items (for example a car or watch) as a deposit instead of money. The items will not be protected by a scheme."},"after":{"kind":"paragraph","text":"If you do not rent your home on an APT, your landlord can accept valuable items (for example a car or watch) as a deposit instead of money. The items will not be protected by a scheme."},"diff":[{"op":"same","text":"If you do not rent your home on an "},{"op":"removed","text":"assured shorthold tenancy"},{"op":"added","text":"APT"},{"op":"same","text":", your landlord can accept valuable items (for example a car or watch) as a deposit instead of money. The items will not be protected by a scheme."}],"labels":["wording"]}
+    ],
+    "fromHash": "c77afce082bda13bd626cd8f27846f54f873b921568573935811aad6e36ff114",
+    "toHash": "d28cd80dfd054cc9727d41ae6a0963f54aeeee6bc3c26b886b64bac31c2fd92f"
+  },
+  {
+    "id": "/tenancy-deposit-protection@2026-07-18T22:03:50Z",
+    "path": "/tenancy-deposit-protection",
+    "title": "Tenancy deposit protection",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-14T20:01:41Z",
+    "before": "2026-07-18T22:03:50Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-05T15:16:55Z",
+    "publicDateAfter": "2024-11-05T15:16:55Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["If your landlord does not protect your deposit","Apply to a county court"],"before":{"kind":"paragraph","text":"The court fee is £377. You can claim this back from your landlord if you win your case."},"after":{"kind":"paragraph","text":"The court fee is £387. You can claim this back from your landlord if you win your case."},"diff":[{"op":"same","text":"The court fee is "},{"op":"removed","text":"£377"},{"op":"added","text":"£387"},{"op":"same","text":". You can claim this back from your landlord if you win your case."}],"labels":["amount"]}
+    ],
+    "fromHash": "9d332a5d123cd96a50a6d81c3ea32a69be77400768914e0b16de23125eb2216d",
+    "toHash": "c77afce082bda13bd626cd8f27846f54f873b921568573935811aad6e36ff114"
+  }
+]

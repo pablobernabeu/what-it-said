@@ -1,0 +1,118 @@
+[
+  {
+    "id": "/graduate-visa@2026-12-16T16:48:29Z",
+    "path": "/graduate-visa",
+    "title": "Graduate visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-11T10:11:34Z",
+    "before": "2026-12-16T16:48:29Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:01:07Z",
+    "publicDateAfter": "2024-10-31T17:01:07Z",
+    "labels": ["date","obligation","condition","link","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Documents you'll need to apply"],"before":{"kind":"paragraph","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide your biometric residence permit (BRP). You can use your BRP for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first."},"diff":[{"op":"removed","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide your biometric residence permit (BRP). You can use your BRP for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first."}],"labels":["date","obligation","condition"]},
+      {"op":"added","context":["Apply"],"after":{"kind":"callout","text":"If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply.","links":[{"text":"check that your details are correct","href":"/evisa/view-evisa-get-share-code-prove-immigration-status"}]},"diff":[{"op":"added","text":"If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply."}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["Apply","Proving your identity and providing supporting documents"],"lead":"You’ll either:","before":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app to scan your identity document - you’ll also create or sign into your UK Visas and Immigration (UKVI) account"},"after":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app - you’ll also create or sign into your UK Visas and Immigration (UKVI) account"},"diff":[{"op":"same","text":"use the ‘UK Immigration: ID Check’ app "},{"op":"removed","text":"to scan your identity document "},{"op":"same","text":"- you’ll also create or sign into your UK Visas and Immigration (UKVI) account"}],"labels":["wording"]},
+      {"op":"added","context":["Your partner and children","Apply"],"after":{"kind":"callout","text":"If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply.","links":[{"text":"check that your details are correct","href":"/evisa/view-evisa-get-share-code-prove-immigration-status"}]},"diff":[{"op":"added","text":"If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply."}],"labels":["obligation","condition","link"]},
+      {"op":"removed","context":["Your partner and children","Apply"],"before":{"kind":"paragraph","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide their biometric residence permit (BRP) . They can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first."},"diff":[{"op":"removed","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide their biometric residence permit (BRP) . They can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first."}],"labels":["date","obligation","condition"]},
+      {"op":"changed","context":["Your partner and children","Proving their identity"],"lead":"They’ll either:","before":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app to scan their identity document - they’ll also create or sign into their UK Visas and Immigration (UKVI) account"},"after":{"kind":"list-item","text":"use the ‘UK Immigration: ID Check’ app - they’ll also create or sign into their UK Visas and Immigration (UKVI) account"},"diff":[{"op":"same","text":"use the ‘UK Immigration: ID Check’ app "},{"op":"removed","text":"to scan their identity document "},{"op":"same","text":"- they’ll also create or sign into their UK Visas and Immigration (UKVI) account"}],"labels":["wording"]}
+    ],
+    "fromHash": "68a5fe4364cd95a63460a2216c03a0e64408b23a7a4ff9360a2130fc200e3f31",
+    "toHash": "3a238e017312157d3dc09f89c8ac5080f7966ff472148daeee636c792c9582a2"
+  },
+  {
+    "id": "/graduate-visa@2026-11-08T09:00:55Z",
+    "path": "/graduate-visa",
+    "title": "Graduate visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-06T10:28:01Z",
+    "before": "2026-11-08T09:00:55Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:01:07Z",
+    "publicDateAfter": "2024-10-31T17:01:07Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["How much it costs","Healthcare surcharge"],"lead":"If you’re eligible for a Graduate visa for:","before":{"kind":"list-item","text":"18 months - it will cost £1,152.50"},"after":{"kind":"list-item","text":"18 months - it will cost £1,552.50"},"diff":[{"op":"same","text":"18 months - it will cost "},{"op":"removed","text":"£1,152.50"},{"op":"added","text":"£1,552.50"}],"labels":["amount"]}
+    ],
+    "fromHash": "e827852f53924031a0ec24589b1710ec1623671a971106c8c4fc00b3978b755a",
+    "toHash": "68a5fe4364cd95a63460a2216c03a0e64408b23a7a4ff9360a2130fc200e3f31"
+  },
+  {
+    "id": "/graduate-visa@2026-08-12T14:25:15Z",
+    "path": "/graduate-visa",
+    "title": "Graduate visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-07-13T13:23:29Z",
+    "before": "2026-08-12T14:25:15Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:01:07Z",
+    "publicDateAfter": "2024-10-31T17:01:07Z",
+    "labels": ["obligation","condition","link","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Documents you'll need to apply"],"before":{"kind":"paragraph","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide either:"},"diff":[{"op":"removed","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide either:"}],"labels":["obligation"]},
+      {"op":"removed","context":["Documents you'll need to apply"],"lead":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide either:","before":{"kind":"list-item","text":"online proof of your immigration status if you have an eVisa - you’ll need to get a share code","links":[{"text":"get a share code","href":"/view-prove-immigration-status"}]},"diff":[{"op":"removed","text":"online proof of your immigration status if you have an eVisa - you’ll need to get a share code"}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["Documents you'll need to apply"],"contextBefore":["Documents you'll need to apply"],"leadBefore":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide either:","before":{"kind":"list-item","text":"your biometric residence permit (BRP) - you can use it for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first"},"after":{"kind":"paragraph","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide your biometric residence permit (BRP). You can use your BRP for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first."},"diff":[{"op":"added","text":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide "},{"op":"same","text":"your biometric residence permit (BRP)"},{"op":"removed","text":" - you"},{"op":"added","text":". You"},{"op":"same","text":" can use "},{"op":"removed","text":"it "},{"op":"added","text":"your BRP "},{"op":"same","text":"for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first"},{"op":"added","text":"."}],"labels":["obligation"]},
+      {"op":"changed","context":["Your partner and children"],"before":{"kind":"paragraph","text":"If your child was born in the UK during your current Student or Tier 4 (General) student visa, they can also apply."},"after":{"kind":"paragraph","text":"Your child can also apply if they were born in the UK during your current Student visa, Tier 4 (General) student visa or Graduate visa."},"diff":[{"op":"removed","text":"If your"},{"op":"added","text":"Your"},{"op":"same","text":" child "},{"op":"removed","text":"was "},{"op":"added","text":"can also apply if they were "},{"op":"same","text":"born in the UK during your current Student "},{"op":"removed","text":"or"},{"op":"added","text":"visa,"},{"op":"same","text":" Tier 4 (General) student visa"},{"op":"removed","text":", they can also apply"},{"op":"added","text":" or Graduate visa"},{"op":"same","text":"."}],"labels":["wording"]},
+      {"op":"changed","context":["Your partner and children"],"before":{"kind":"paragraph","text":"A dependant partner or child is any of the following:"},"after":{"kind":"paragraph","text":"A dependant is any of the following:"},"diff":[{"op":"same","text":"A dependant "},{"op":"removed","text":"partner or child "},{"op":"same","text":"is any of the following:"}],"labels":["wording"]},
+      {"op":"changed","context":["Your partner and children","If your child is under 18"],"lead":"They do not need to have been a dependant if both of the following apply:","before":{"kind":"list-item","text":"they were born while you were in the UK on your current Student visa or Tier 4 (General) student visa"},"after":{"kind":"list-item","text":"they were born while you were in the UK on your current Student visa, Tier 4 (General) student visa, or Graduate visa"},"diff":[{"op":"same","text":"they were born while you were in the UK on your current Student visa"},{"op":"removed","text":" or"},{"op":"added","text":","},{"op":"same","text":" Tier 4 (General) student"},{"op":"added","text":" visa, or Graduate"},{"op":"same","text":" visa"}],"labels":["wording"]},
+      {"op":"changed","context":["Your partner and children","If your child is 18 or over"],"before":{"kind":"paragraph","text":"They must have been a dependant on your Student visa or Tier 4 (General) student visa."},"after":{"kind":"paragraph","text":"They must have been a dependant on your Student visa or Tier 4 (General) student visa or Graduate visa."},"diff":[{"op":"same","text":"They must have been a dependant on your Student visa or Tier 4 (General) student visa"},{"op":"added","text":" or Graduate visa"},{"op":"same","text":"."}],"labels":["wording"]},
+      {"op":"removed","context":["Your partner and children","Apply"],"before":{"kind":"paragraph","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide either:"},"diff":[{"op":"removed","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide either:"}],"labels":["obligation"]},
+      {"op":"removed","context":["Your partner and children","Apply"],"lead":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide either:","before":{"kind":"list-item","text":"online proof of their immigration status if they have an eVisa - they’ll need to get a share code","links":[{"text":"get a share code","href":"/view-prove-immigration-status"}]},"diff":[{"op":"removed","text":"online proof of their immigration status if they have an eVisa - they’ll need to get a share code"}],"labels":["obligation","condition","link"]},
+      {"op":"changed","context":["Your partner and children","Apply"],"contextBefore":["Your partner and children","Apply"],"leadBefore":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide either:","before":{"kind":"list-item","text":"their biometric residence permit (BRP) - they can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first"},"after":{"kind":"paragraph","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide their biometric residence permit (BRP) . They can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first."},"diff":[{"op":"added","text":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide "},{"op":"same","text":"their biometric residence permit (BRP) "},{"op":"removed","text":"- they"},{"op":"added","text":". They"},{"op":"same","text":" can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first"},{"op":"added","text":"."}],"labels":["obligation"]}
+    ],
+    "fromHash": "6ba9e2e439b637a36637912799252e43c28424835731b95bdfd3dc45c8cc3de3",
+    "toHash": "e827852f53924031a0ec24589b1710ec1623671a971106c8c4fc00b3978b755a"
+  },
+  {
+    "id": "/graduate-visa@2026-07-13T13:23:29Z",
+    "path": "/graduate-visa",
+    "title": "Graduate visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-18T11:01:31Z",
+    "before": "2026-07-13T13:23:29Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:01:07Z",
+    "publicDateAfter": "2024-10-31T17:01:07Z",
+    "labels": ["date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Documents you'll need to apply"],"lead":"To prove you have a valid Student visa or Tier 4 (General) student visa, you’ll need to provide either:","before":{"kind":"list-item","text":"your biometric residence permit (BRP) - you can use it for 18 months after the expiry date printed on the card"},"after":{"kind":"list-item","text":"your biometric residence permit (BRP) - you can use it for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first"},"diff":[{"op":"same","text":"your biometric residence permit (BRP) - you can use it for "},{"op":"removed","text":"18"},{"op":"added","text":"24"},{"op":"same","text":" months after the expiry date printed on "},{"op":"removed","text":"the"},{"op":"added","text":"your"},{"op":"same","text":" card"},{"op":"added","text":" or until 31 December 2026, whichever comes first"}],"labels":["date"]},
+      {"op":"changed","context":["Your partner and children","Apply"],"lead":"To prove they’re dependants on your Student visa or Tier 4 (General) student visa, they’ll need to provide either:","before":{"kind":"list-item","text":"their biometric residence permit (BRP) - they can use it for 18 months after the expiry date printed on the card"},"after":{"kind":"list-item","text":"their biometric residence permit (BRP) - they can use it for 24 months after the expiry date printed on the card or until 31 December 2026, whichever comes first"},"diff":[{"op":"same","text":"their biometric residence permit (BRP) - they can use it for "},{"op":"removed","text":"18"},{"op":"added","text":"24"},{"op":"same","text":" months after the expiry date printed on the card"},{"op":"added","text":" or until 31 December 2026, whichever comes first"}],"labels":["date"]}
+    ],
+    "fromHash": "2b06dafde010253db0784847a299c3c6be619ec4e2a5cc676b07e70ad600d45b",
+    "toHash": "6ba9e2e439b637a36637912799252e43c28424835731b95bdfd3dc45c8cc3de3"
+  },
+  {
+    "id": "/graduate-visa@2026-05-18T11:01:31Z",
+    "path": "/graduate-visa",
+    "title": "Graduate visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-16T03:17:28Z",
+    "before": "2026-05-18T11:01:31Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:01:07Z",
+    "publicDateAfter": "2024-10-31T17:01:07Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","How much it costs"],"lead":"When you apply for a Graduate visa, you’ll need to:","before":{"kind":"list-item","text":"pay the £880 application fee"},"after":{"kind":"list-item","text":"pay the £937 application fee"},"diff":[{"op":"same","text":"pay the "},{"op":"removed","text":"£880"},{"op":"added","text":"£937"},{"op":"same","text":" application fee"}],"labels":["amount"]},
+      {"op":"changed","context":["How much it costs"],"lead":"When you apply for a Graduate visa, you’ll need to:","before":{"kind":"list-item","text":"pay the £880 application fee"},"after":{"kind":"list-item","text":"pay the £937 application fee"},"diff":[{"op":"same","text":"pay the "},{"op":"removed","text":"£880"},{"op":"added","text":"£937"},{"op":"same","text":" application fee"}],"labels":["amount"]}
+    ],
+    "fromHash": "b0c275d303bc13e96b0149404756db057edc4a0ca8c3589798f9364bb84f1692",
+    "toHash": "2b06dafde010253db0784847a299c3c6be619ec4e2a5cc676b07e70ad600d45b"
+  }
+]

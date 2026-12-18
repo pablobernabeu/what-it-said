@@ -1,0 +1,69 @@
+[
+  {
+    "id": "/maternity-pay-leave@2026-09-14T19:15:57Z",
+    "path": "/maternity-pay-leave",
+    "title": "Maternity pay and leave",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-08-17T05:53:53Z",
+    "before": "2026-09-14T19:15:57Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-04-05T23:01:49Z",
+    "publicDateAfter": "2015-04-05T23:01:49Z",
+    "labels": ["link"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Leave"],"before":{"kind":"callout","text":"Use the maternity planner to work out the dates for your ordinary and additional leave.","links":[{"text":"maternity planner","href":"//maternity-paternity-pay-leave"}]},"after":{"kind":"callout","text":"Use the maternity planner to work out the dates for your ordinary and additional leave.","links":[{"text":"maternity planner","href":"/maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"Use the maternity planner to work out the dates for your ordinary and additional leave."}],"labels":["link"]}
+    ],
+    "fromHash": "3c43b6d1cfb1a180870100b001384bf1f601096e889d48902208e43b6542b6b1",
+    "toHash": "91f979aa33f3f668e4d626672b8a80fd0531326c99b448f7b506726ca491e9dc"
+  },
+  {
+    "id": "/maternity-pay-leave@2026-05-21T13:27:35Z",
+    "path": "/maternity-pay-leave",
+    "title": "Maternity pay and leave",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-14T02:01:43Z",
+    "before": "2026-05-21T13:27:35Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-04-05T23:01:49Z",
+    "publicDateAfter": "2015-04-05T23:01:49Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"paragraph","text":"You can work out your maternity pay and leave online.","links":[{"text":"work out your maternity pay and leave","href":"/pay-leave-for-parents"}]},"after":{"kind":"paragraph","text":"You can work out your maternity pay and leave with the maternity planner.","links":[{"text":"maternity planner","href":"/maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"You can work out your maternity pay and leave "},{"op":"removed","text":"online"},{"op":"added","text":"with the maternity planner"},{"op":"same","text":"."}],"labels":["link","wording"]},
+      {"op":"changed","context":["Leave"],"before":{"kind":"callout","text":"Use the maternity planner to work out the dates for your ordinary and additional leave.","links":[{"text":"maternity planner","href":"/pay-leave-for-parents"}]},"after":{"kind":"callout","text":"Use the maternity planner to work out the dates for your ordinary and additional leave.","links":[{"text":"maternity planner","href":"//maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"Use the maternity planner to work out the dates for your ordinary and additional leave."}],"labels":["link"]},
+      {"op":"changed","context":["Leave","Start date and early births"],"before":{"kind":"callout","text":"Use the maternity planner to work out the earliest date your maternity leave can start.","links":[{"text":"maternity planner","href":"/pay-leave-for-parents"}]},"after":{"kind":"callout","text":"Use the maternity planner to work out the earliest date your maternity leave can start.","links":[{"text":"maternity planner","href":"/maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"Use the maternity planner to work out the earliest date your maternity leave can start."}],"labels":["link"]},
+      {"op":"changed","context":["Pay"],"before":{"kind":"callout","text":"Use the maternity pay calculator to work out how much you could get.","links":[{"text":"maternity pay calculator","href":"/pay-leave-for-parents"}]},"after":{"kind":"callout","text":"Use the maternity planner to help work out how much maternity pay you could get.","links":[{"text":"maternity planner","href":"/maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"Use the maternity "},{"op":"removed","text":"pay calculator to "},{"op":"added","text":"planner to help "},{"op":"same","text":"work out how much"},{"op":"added","text":" maternity pay"},{"op":"same","text":" you could get."}],"labels":["link","wording"]},
+      {"op":"changed","context":["How to claim","Statutory Maternity Leave"],"before":{"kind":"callout","text":"Use the maternity planner to work out when you must claim your maternity leave.","links":[{"text":"maternity planner","href":"/pay-leave-for-parents"}]},"after":{"kind":"callout","text":"Use the maternity planner to work out when you must claim your maternity leave.","links":[{"text":"maternity planner","href":"/maternity-paternity-pay-leave"}]},"diff":[{"op":"same","text":"Use the maternity planner to work out when you must claim your maternity leave."}],"labels":["link"]}
+    ],
+    "fromHash": "1d439e6c9e77729fe612712d1cb95ad04d97bb78f50d762a23b90c910b4cb54b",
+    "toHash": "3c43b6d1cfb1a180870100b001384bf1f601096e889d48902208e43b6542b6b1"
+  },
+  {
+    "id": "/maternity-pay-leave@2026-04-11T15:14:18Z",
+    "path": "/maternity-pay-leave",
+    "title": "Maternity pay and leave",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-11T20:20:27Z",
+    "before": "2026-04-11T15:14:18Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-04-05T23:01:49Z",
+    "publicDateAfter": "2015-04-05T23:01:49Z",
+    "labels": ["amount","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Pay"],"lead":"You get:","before":{"kind":"list-item","text":"£187.18 or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks"},"after":{"kind":"list-item","text":"£194.32 or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks"},"diff":[{"op":"removed","text":"£187.18"},{"op":"added","text":"£194.32"},{"op":"same","text":" or 90% of your average weekly earnings (whichever is lower) for the next 33 weeks"}],"labels":["amount"]},
+      {"op":"changed","context":["Pay"],"before":{"kind":"paragraph","text":"If you take Shared Parental Leave you’ll get Statutory Shared Parental Pay (ShPP). ShPP is £187.18 a week or 90% of your average weekly earnings, whichever is lower.","links":[{"text":"Shared Parental Leave","href":"/shared-parental-leave-and-pay"}]},"after":{"kind":"paragraph","text":"If you take Shared Parental Leave you’ll get Statutory Shared Parental Pay (ShPP). ShPP is £194.32 a week or 90% of your average weekly earnings, whichever is lower.","links":[{"text":"Shared Parental Leave","href":"/shared-parental-leave-and-pay"}]},"diff":[{"op":"same","text":"If you take Shared Parental Leave you’ll get Statutory Shared Parental Pay (ShPP). ShPP is "},{"op":"removed","text":"£187.18"},{"op":"added","text":"£194.32"},{"op":"same","text":" a week or 90% of your average weekly earnings, whichever is lower."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility","Statutory Maternity Pay (SMP)"],"lead":"To qualify for SMP you must:","before":{"kind":"list-item","text":"earn on average at least £125 a week"},"after":{"kind":"list-item","text":"earn on average at least £129 a week"},"diff":[{"op":"same","text":"earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" a week"}],"labels":["amount"]},
+      {"op":"removed","context":["Extra help","Maternity benefits"],"lead":"Use a benefits calculator to see what help you can get from:","before":{"kind":"list-item","text":"Income Support - you may get this while you’re not working"},"diff":[{"op":"removed","text":"Income Support - you may get this while you’re not working"}],"labels":["obligation","negation"]}
+    ],
+    "fromHash": "51eb6dab9dadd07d90006b56a071282d54b9e896949ef3c9d4e2a868dfb0f748",
+    "toHash": "1d439e6c9e77729fe612712d1cb95ad04d97bb78f50d762a23b90c910b4cb54b"
+  }
+]

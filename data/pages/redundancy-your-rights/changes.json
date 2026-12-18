@@ -1,0 +1,62 @@
+[
+  {
+    "id": "/redundancy-your-rights@2026-05-19T04:46:41Z",
+    "path": "/redundancy-your-rights",
+    "title": "Redundancy: your rights",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-15T21:14:25Z",
+    "before": "2026-05-19T04:46:41Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T15:45:22Z",
+    "publicDateAfter": "2024-11-08T15:45:22Z",
+    "labels": ["amount","date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Statutory redundancy pay"],"before":{"kind":"paragraph","text":"If you were made redundant on or after 6 April 2025, your weekly pay is capped at £719 and the maximum statutory redundancy pay you can get is £21,570. If you were made redundant before 6 April 2025, these amounts will be lower."},"after":{"kind":"paragraph","text":"If you were made redundant on or after 6 April 2026, your weekly pay is capped at £751 and the maximum statutory redundancy pay you can get is £22,530. If you were made redundant before 6 April 2026, these amounts will be lower."},"diff":[{"op":"same","text":"If you were made redundant on or after "},{"op":"removed","text":"6 April 2025"},{"op":"added","text":"6 April 2026"},{"op":"same","text":", your weekly pay is capped at "},{"op":"removed","text":"£719"},{"op":"added","text":"£751"},{"op":"same","text":" and the maximum statutory redundancy pay you can get is "},{"op":"removed","text":"£21,570"},{"op":"added","text":"£22,530"},{"op":"same","text":". If you were made redundant before "},{"op":"removed","text":"6 April 2025"},{"op":"added","text":"6 April 2026"},{"op":"same","text":", these amounts will be lower."}],"labels":["amount","date"]}
+    ],
+    "fromHash": "40ad22d5de75535c2e1aa70f2cd6d78278ec8b9cd14876e62c6682d854d6f565",
+    "toHash": "376a8182389c34c0bca88b6bf1f5569710fd3d0492fe344cf820949fb9f8249b"
+  },
+  {
+    "id": "/redundancy-your-rights@2026-02-11T00:55:02Z",
+    "path": "/redundancy-your-rights",
+    "title": "Redundancy: your rights",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-16T17:22:17Z",
+    "before": "2026-02-11T00:55:02Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T15:45:22Z",
+    "publicDateAfter": "2024-11-08T15:45:22Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Notice periods","Payment in lieu of notice"],"before":{"kind":"paragraph","text":"You get all of the basic pay you would’ve received during the notice period. You may get extras such as pension contributions or private health care insurance if they’re in your contract."},"after":{"kind":"paragraph","text":"You get all of the basic pay you would have received during the notice period. You may get extras such as pension contributions or private health care insurance if they’re in your contract."},"diff":[{"op":"same","text":"You get all of the basic pay you "},{"op":"removed","text":"would’ve"},{"op":"added","text":"would have"},{"op":"same","text":" received during the notice period. You may get extras such as pension contributions or private health care insurance if they’re in your contract."}],"labels":["wording"]}
+    ],
+    "fromHash": "84b5b27bf24ab9cb6e416b9c59b2249256ca3febefe9bb8be54308515e4826c5",
+    "toHash": "40ad22d5de75535c2e1aa70f2cd6d78278ec8b9cd14876e62c6682d854d6f565"
+  },
+  {
+    "id": "/redundancy-your-rights@2025-12-06T02:51:16Z",
+    "path": "/redundancy-your-rights",
+    "title": "Redundancy: your rights",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-09T16:30:31Z",
+    "before": "2025-12-06T02:51:16Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T15:45:22Z",
+    "publicDateAfter": "2024-11-08T15:45:22Z",
+    "labels": ["date"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Statutory redundancy pay"],"after":{"kind":"paragraph","text":"You have 6 months from the date your job ends to apply for statutory redundancy pay."},"diff":[{"op":"added","text":"You have 6 months from the date your job ends to apply for statutory redundancy pay."}],"labels":["date"]}
+    ],
+    "fromHash": "7417dbe5f10cd40c1061401b322965cb25637cdfa31d825fe936f095c380a1a5",
+    "toHash": "84b5b27bf24ab9cb6e416b9c59b2249256ca3febefe9bb8be54308515e4826c5"
+  }
+]

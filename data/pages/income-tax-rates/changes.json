@@ -1,0 +1,70 @@
+[
+  {
+    "id": "/income-tax-rates@2026-10-09T02:47:09Z",
+    "path": "/income-tax-rates",
+    "title": "Income Tax rates and Personal Allowances",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-11T17:58:05Z",
+    "before": "2026-10-09T02:47:09Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-07T14:57:18Z",
+    "publicDateAfter": "2024-11-07T14:57:18Z",
+    "labels": ["link","obligation","condition","wording"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Current rates and allowances","Other allowances"],"lead":"You have tax-free allowances for:","before":{"kind":"list-item","text":"savings interest","links":[{"text":"savings interest","href":"/apply-tax-free-interest-on-savings"}]},"after":{"kind":"list-item","text":"savings interest","links":[{"text":"savings interest","href":"/apply-tax-free-interest-on-savings/how-much-is-tax-free"}]},"diff":[{"op":"same","text":"savings interest"}],"labels":["link"]},
+      {"op":"removed","context":["Current rates and allowances","Paying less Income Tax"],"before":{"kind":"paragraph","text":"You may be able to claim Income Tax reliefs if you’re eligible for them.","links":[{"text":"Income Tax reliefs","href":"/income-tax-reliefs"}]},"diff":[{"op":"removed","text":"You may be able to claim Income Tax reliefs if you’re eligible for them."}],"labels":["obligation","condition","link"]},
+      {"op":"added","context":["Current rates and allowances","Paying less Income Tax"],"after":{"kind":"paragraph","text":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:"},"diff":[{"op":"added","text":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:"}],"labels":["obligation","condition"]},
+      {"op":"added","context":["Current rates and allowances","Paying less Income Tax"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"charity donations","links":[{"text":"charity donations","href":"/donating-to-charity"}]},"diff":[{"op":"added","text":"charity donations"}],"labels":["link","wording"]},
+      {"op":"added","context":["Current rates and allowances","Paying less Income Tax"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"job expenses","links":[{"text":"job expenses","href":"/tax-relief-for-employees"}]},"diff":[{"op":"added","text":"job expenses"}],"labels":["link","wording"]},
+      {"op":"added","context":["Current rates and allowances","Paying less Income Tax"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"private pension contributions","links":[{"text":"private pension contributions","href":"/tax-on-your-private-pension/pension-tax-relief"}]},"diff":[{"op":"added","text":"private pension contributions"}],"labels":["link","wording"]},
+      {"op":"added","context":["Current rates and allowances","Paying less Income Tax"],"lead":"The amount of tax you pay can also be reduced by tax reliefs if you qualify for them, for example:","after":{"kind":"list-item","text":"maintenance payments","links":[{"text":"maintenance payments","href":"/income-tax-relief-maintenance-payments"}]},"diff":[{"op":"added","text":"maintenance payments"}],"labels":["link","wording"]}
+    ],
+    "fromHash": "522bd02c8652bfb94e19e1109280c447f15fe36e0d9bc6eaf019474cfdd794de",
+    "toHash": "94350202329f823415572625ba8b45f9a5045f6900fa84c4f42cd7bf48cbd7aa"
+  },
+  {
+    "id": "/income-tax-rates@2026-04-19T11:55:13Z",
+    "path": "/income-tax-rates",
+    "title": "Income Tax rates and Personal Allowances",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-06T16:09:42Z",
+    "before": "2026-04-19T11:55:13Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-07T14:57:18Z",
+    "publicDateAfter": "2024-11-07T14:57:18Z",
+    "labels": ["date"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Current rates and allowances"],"before":{"kind":"paragraph","text":"The current tax year is from 6 April 2025 to 5 April 2026."},"after":{"kind":"paragraph","text":"The current tax year is from 6 April 2026 to 5 April 2027."},"diff":[{"op":"same","text":"The current tax year is from "},{"op":"removed","text":"6 April 2025"},{"op":"added","text":"6 April 2026"},{"op":"same","text":" to "},{"op":"removed","text":"5 April 2026"},{"op":"added","text":"5 April 2027"},{"op":"same","text":"."}],"labels":["date"]},
+      {"op":"changed","context":["Previous tax years"],"before":{"kind":"paragraph","text":"The standard Personal Allowance from 6 April 2024 to 5 April 2025 was £12,570."},"after":{"kind":"paragraph","text":"The standard Personal Allowance from 6 April 2025 to 5 April 2026 was £12,570."},"diff":[{"op":"same","text":"The standard Personal Allowance from "},{"op":"removed","text":"6 April 2024"},{"op":"added","text":"6 April 2025"},{"op":"same","text":" to "},{"op":"removed","text":"5 April 2025"},{"op":"added","text":"5 April 2026"},{"op":"same","text":" was £12,570."}],"labels":["date"]},
+      {"op":"changed","context":["Previous tax years"],"before":{"kind":"table-row","text":"Tax rate | Taxable income above your Personal Allowance for 2024 to 2025"},"after":{"kind":"table-row","text":"Tax rate | Taxable income above your Personal Allowance for 2025 to 2026"},"diff":[{"op":"same","text":"Tax rate | Taxable income above your Personal Allowance for "},{"op":"removed","text":"2024 to 2025"},{"op":"added","text":"2025 to 2026"}],"labels":["date"]}
+    ],
+    "fromHash": "4913622ea9ed6c96be4aeac45add72b28ea653398b5789dcb6d7939436f73515",
+    "toHash": "522bd02c8652bfb94e19e1109280c447f15fe36e0d9bc6eaf019474cfdd794de"
+  },
+  {
+    "id": "/income-tax-rates@2026-01-23T11:51:44Z",
+    "path": "/income-tax-rates",
+    "title": "Income Tax rates and Personal Allowances",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-15T05:21:14Z",
+    "before": "2026-01-23T11:51:44Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-07T14:57:18Z",
+    "publicDateAfter": "2024-11-07T14:57:18Z",
+    "labels": ["link"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Current rates and allowances","If you earn more than £100,000"],"before":{"kind":"paragraph","text":"Your personal allowance goes down by £1 for every £2 that your adjusted net income is above £100,000. This means your allowance is zero if your income is £125,140 or above.","links":[{"text":"adjusted net income","href":"/guidance/adjusted-net-income#what-is-adjusted-net-income"}]},"after":{"kind":"paragraph","text":"Your personal allowance goes down by £1 for every £2 that your adjusted net income is above £100,000. This means your allowance is zero if your income is £125,140 or above.","links":[{"text":"adjusted net income","href":"/guidance/adjusted-net-income"}]},"diff":[{"op":"same","text":"Your personal allowance goes down by £1 for every £2 that your adjusted net income is above £100,000. This means your allowance is zero if your income is £125,140 or above."}],"labels":["link"]}
+    ],
+    "fromHash": "bf768232cb878e80575ba14c28275cc31f1f3058edc7154aa01b6b8907f9defc",
+    "toHash": "4913622ea9ed6c96be4aeac45add72b28ea653398b5789dcb6d7939436f73515"
+  }
+]

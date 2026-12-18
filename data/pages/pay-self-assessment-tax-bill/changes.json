@@ -1,0 +1,98 @@
+[
+  {
+    "id": "/pay-self-assessment-tax-bill@2026-09-15T23:41:57Z",
+    "path": "/pay-self-assessment-tax-bill",
+    "title": "Pay your Self Assessment tax bill",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-14T14:35:13Z",
+    "before": "2026-09-15T23:41:57Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T15:06:29Z",
+    "publicDateAfter": "2024-11-22T15:06:29Z",
+    "labels": ["obligation","condition","link"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["By debit or corporate credit card online"],"elsewhere":true,"after":{"kind":"callout","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","link"]},
+      {"op":"added","context":["At your bank or building society"],"elsewhere":true,"after":{"kind":"callout","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","link"]},
+      {"op":"added","context":["Pay weekly or monthly","What you’ll need to set up a payment plan"],"elsewhere":true,"after":{"kind":"callout","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","link"]}
+    ],
+    "fromHash": "9ea7e5324134fd61c681446b2cef9e6afafa559dfb90bae9a6a8748e3406a654",
+    "toHash": "69b6829f97dddde47164db3939aebdd6de078646a5f2b86093280506cb6db66f"
+  },
+  {
+    "id": "/pay-self-assessment-tax-bill@2026-09-07T05:23:49Z",
+    "path": "/pay-self-assessment-tax-bill",
+    "title": "Pay your Self Assessment tax bill",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-08-15T10:32:23Z",
+    "before": "2026-09-07T05:23:49Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T15:06:29Z",
+    "publicDateAfter": "2024-11-22T15:06:29Z",
+    "labels": ["obligation","condition","link","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Direct Debit","Find the reference number for your Direct Debit"],"before":{"kind":"callout","text":"Your payment may be delayed if you use the wrong reference number."},"diff":[{"op":"removed","text":"Your payment may be delayed if you use the wrong reference number."}],"labels":["obligation","condition"]},
+      {"op":"added","context":["Direct Debit","Find the reference number for your Direct Debit"],"after":{"kind":"callout","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","link"]},
+      {"op":"removed","context":["Make an online or telephone bank transfer","What you’ll need"],"before":{"kind":"callout","text":"Your payment may be delayed if you use the wrong reference number."},"diff":[{"op":"removed","text":"Your payment may be delayed if you use the wrong reference number."}],"labels":["obligation","condition"]},
+      {"op":"added","context":["Make an online or telephone bank transfer","What you’ll need"],"after":{"kind":"callout","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","link"]},
+      {"op":"removed","context":["By cheque through the post","What to include"],"before":{"kind":"callout","text":"Your payment may be delayed if you do not fill in your cheque correctly."},"diff":[{"op":"removed","text":"Your payment may be delayed if you do not fill in your cheque correctly."}],"labels":["obligation","condition","negation"]},
+      {"op":"added","context":["By cheque through the post","What to include"],"after":{"kind":"callout","text":"If you do not fill in your cheque correctly your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved.","links":[{"text":"contact Self Assessment general enquiries","href":"/find-hmrc-contacts/self-assessment-general-enquiries"}]},"diff":[{"op":"added","text":"If you do not fill in your cheque correctly your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."}],"labels":["obligation","condition","negation","link"]}
+    ],
+    "fromHash": "6136cce4ba4ac5c7e8aa4ea62a9dd01e7a2f661db7bef0d3d3960d53efd1f6ec",
+    "toHash": "9ea7e5324134fd61c681446b2cef9e6afafa559dfb90bae9a6a8748e3406a654"
+  },
+  {
+    "id": "/pay-self-assessment-tax-bill@2026-08-09T01:59:15Z",
+    "path": "/pay-self-assessment-tax-bill",
+    "title": "Pay your Self Assessment tax bill",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-07-19T03:06:35Z",
+    "before": "2026-08-09T01:59:15Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T15:06:29Z",
+    "publicDateAfter": "2024-11-22T15:06:29Z",
+    "labels": ["obligation","link","wording","condition","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["By cheque through the post","What to include"],"before":{"kind":"paragraph","text":"You’ll find this on your payslip."},"diff":[{"op":"removed","text":"You’ll find this on your payslip."}],"labels":["obligation"]},
+      {"op":"added","context":["By cheque through the post","What to include"],"after":{"kind":"paragraph","text":"You can find your UTR:"},"diff":[{"op":"added","text":"You can find your UTR:"}],"labels":["obligation"]},
+      {"op":"added","context":["By cheque through the post","What to include"],"lead":"You can find your UTR:","elsewhere":true,"after":{"kind":"list-item","text":"in your HMRC online account","links":[{"text":"HMRC online account","href":"/log-in-register-hmrc-online-services"}]},"diff":[{"op":"added","text":"in your HMRC online account"}],"labels":["link","wording"]},
+      {"op":"added","context":["By cheque through the post","What to include"],"lead":"You can find your UTR:","after":{"kind":"list-item","text":"in the HMRC app","links":[{"text":"HMRC app","href":"/guidance/download-the-hmrc-app"}]},"diff":[{"op":"added","text":"in the HMRC app"}],"labels":["link","wording"]},
+      {"op":"added","context":["By cheque through the post","What to include"],"lead":"You can find your UTR:","after":{"kind":"list-item","text":"on the payslip with your paper statement from HMRC, if you still get paper statements"},"diff":[{"op":"added","text":"on the payslip with your paper statement from HMRC, if you still get paper statements"}],"labels":["condition"]},
+      {"op":"changed","context":["By cheque through the post","What to include"],"before":{"kind":"paragraph","text":"Include the payslip HMRC sent you (if you still get paper statements). Do not fold the payslip or cheque or fasten them together."},"after":{"kind":"paragraph","text":"If HMRC sent you a payslip, include it with your cheque. Do not fold the payslip or cheque or fasten them together."},"diff":[{"op":"removed","text":"Include the payslip"},{"op":"added","text":"If"},{"op":"same","text":" HMRC sent you "},{"op":"removed","text":"(if you still get paper statements)"},{"op":"added","text":"a payslip, include it with your cheque"},{"op":"same","text":". Do not fold the payslip or cheque or fasten them together."}],"labels":["wording"]},
+      {"op":"removed","context":["By cheque through the post"],"before":{"kind":"heading","level":3,"text":"If you do not have an HMRC payslip"},"diff":[{"op":"removed","text":"If you do not have an HMRC payslip"}],"labels":["wording"]},
+      {"op":"removed","context":["By cheque through the post","If you do not have an HMRC payslip"],"before":{"kind":"paragraph","text":"You can print a slip to use to pay by post. You cannot use this at a bank.","links":[{"text":"print a slip","href":"http://www.hmrc.gov.uk/payinghmrc/payslip-sa1.htm"}]},"diff":[{"op":"removed","text":"You can print a slip to use to pay by post. You cannot use this at a bank."}],"labels":["obligation","negation","link"]}
+    ],
+    "fromHash": "b60610d93cade380b4774954d6068aaeda62c6cd91c49687f7d6f9594d1b6d6d",
+    "toHash": "6136cce4ba4ac5c7e8aa4ea62a9dd01e7a2f661db7bef0d3d3960d53efd1f6ec"
+  },
+  {
+    "id": "/pay-self-assessment-tax-bill@2026-06-08T08:48:18Z",
+    "path": "/pay-self-assessment-tax-bill",
+    "title": "Pay your Self Assessment tax bill",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-05-19T21:27:00Z",
+    "before": "2026-06-08T08:48:18Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T15:06:29Z",
+    "publicDateAfter": "2024-11-22T15:06:29Z",
+    "labels": ["link","wording","amount","obligation","negation","date"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Overview","3 working days"],"lead":"You can pay by:","before":{"kind":"list-item","text":"cheque through the post","links":[{"text":"cheque through the post","href":"/pay-self-assessment-tax-bill/by-post?utm_source=sa-overview&utm_medium=internal-link&utm_campaign=by-post"}]},"diff":[{"op":"removed","text":"cheque through the post"}],"labels":["link","wording"]},
+      {"op":"added","context":["Direct Debit"],"after":{"kind":"callout","text":"You cannot use Direct Debit for payments over £20 million. You must use another payment method."},"diff":[{"op":"added","text":"You cannot use Direct Debit for payments over £20 million. You must use another payment method."}],"labels":["amount","obligation","negation"]},
+      {"op":"changed","context":["By cheque through the post"],"before":{"kind":"paragraph","text":"Allow 3 working days for your payment to reach HMRC. You can make more than one payment towards your bill before the deadline."},"after":{"kind":"callout","text":"You must make sure your payment reaches HMRC by the 31 January or 31 July deadline. You can make more than one payment towards your bill before the deadline.","links":[{"text":"31 January or 31 July deadline","href":"/pay-self-assessment-tax-bill"}]},"diff":[{"op":"removed","text":"Allow 3 working days for"},{"op":"added","text":"You must make sure"},{"op":"same","text":" your payment "},{"op":"removed","text":"to reach"},{"op":"added","text":"reaches"},{"op":"same","text":" HMRC"},{"op":"added","text":" by the 31 January or 31 July deadline"},{"op":"same","text":". You can make more than one payment towards your bill before the deadline."}],"labels":["date","obligation","link"]}
+    ],
+    "fromHash": "39d6efdbef958669c1bd291ffe7855f7779f4959430a0ea67ba153855a1857a1",
+    "toHash": "b60610d93cade380b4774954d6068aaeda62c6cd91c49687f7d6f9594d1b6d6d"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "/shared-parental-leave-and-pay@2026-04-14T22:31:36Z",
+    "path": "/shared-parental-leave-and-pay",
+    "title": "Shared Parental Leave and Pay",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-11T10:46:06Z",
+    "before": "2026-04-14T22:31:36Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T15:00:49Z",
+    "publicDateAfter": "2024-11-08T15:00:49Z",
+    "labels": ["obligation","condition","wording","amount"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["How it works"],"lead":"To get SPL and ShPP, you and your partner need to:","before":{"kind":"list-item","text":"give up some of your maternity or adoption leave and pay"},"diff":[{"op":"removed","text":"give up some of your maternity or adoption leave and pay"}],"labels":["obligation"]},
+      {"op":"added","context":["How it works"],"lead":"To get SPL and ShPP, you and your partner need to:","after":{"kind":"list-item","text":"reduce maternity or adoption leave and pay by the amount you want to take as SPL and ShPP"},"diff":[{"op":"added","text":"reduce maternity or adoption leave and pay by the amount you want to take as SPL and ShPP"}],"labels":["condition"]},
+      {"op":"added","context":["How it works"],"after":{"kind":"paragraph","text":"You can take Paternity Leave and Pay before or after SPL and ShPP."},"diff":[{"op":"added","text":"You can take Paternity Leave and Pay before or after SPL and ShPP."}],"labels":["obligation","condition"]},
+      {"op":"changed","context":["How it works"],"before":{"kind":"heading","level":2,"text":"Giving up maternity and adoption leave and pay"},"after":{"kind":"heading","level":2,"text":"Reduce maternity and adoption leave and pay"},"diff":[{"op":"removed","text":"Giving up"},{"op":"added","text":"Reduce"},{"op":"same","text":" maternity and adoption leave and pay"}],"labels":["wording"]},
+      {"op":"changed","context":["How it works","Reduce maternity and adoption leave and pay"],"before":{"kind":"paragraph","text":"To get SPL and ShPP you or your partner has to:"},"after":{"kind":"paragraph","text":"To get SPL and ShPP, you or your partner has to:"},"diff":[{"op":"same","text":"To get SPL and ShPP"},{"op":"added","text":","},{"op":"same","text":" you or your partner has to:"}],"labels":["wording"]},
+      {"op":"changed","context":["Eligibility for birth parents","If both parents want to share the SPL and ShPP"],"before":{"kind":"paragraph","text":"To be eligible for ShPP, you must each earn on average at least £125 a week."},"after":{"kind":"paragraph","text":"To be eligible for ShPP, you must each earn on average at least £129 a week."},"diff":[{"op":"same","text":"To be eligible for ShPP, you must each earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility for birth parents","If the mother’s partner wants to take the SPL and ShPP"],"before":{"kind":"paragraph","text":"To be eligible for ShPP, the partner must earn on average at least £125 a week."},"after":{"kind":"paragraph","text":"To be eligible for ShPP, the partner must earn on average at least £129 a week."},"diff":[{"op":"same","text":"To be eligible for ShPP, the partner must earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility for birth parents","If the mother wants to take the SPL and ShPP"],"before":{"kind":"paragraph","text":"To be eligible for ShPP, the mother must earn on average at least £125 a week."},"after":{"kind":"paragraph","text":"To be eligible for ShPP, the mother must earn on average at least £129 a week."},"diff":[{"op":"same","text":"To be eligible for ShPP, the mother must earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility for adopters or parents using a surrogate","If both parents want to share the SPL and ShPP"],"before":{"kind":"paragraph","text":"To be eligible for ShPP, you must each earn on average at least £125 a week."},"after":{"kind":"paragraph","text":"To be eligible for ShPP, you must each earn on average at least £129 a week."},"diff":[{"op":"same","text":"To be eligible for ShPP, you must each earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["Eligibility for adopters or parents using a surrogate","Criteria for the parent taking SPL and ShPP"],"before":{"kind":"paragraph","text":"To be eligible for ShPP, they must earn on average at least £125 each a week."},"after":{"kind":"paragraph","text":"To be eligible for ShPP, they must earn on average at least £129 each a week."},"diff":[{"op":"same","text":"To be eligible for ShPP, they must earn on average at least "},{"op":"removed","text":"£125"},{"op":"added","text":"£129"},{"op":"same","text":" each a week."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","How much pay you’ll get"],"before":{"kind":"paragraph","text":"ShPP is paid at the rate of £187.18 a week or 90% of your average weekly earnings, whichever is lower."},"after":{"kind":"paragraph","text":"ShPP is paid at the rate of £194.32 a week or 90% of your average weekly earnings, whichever is lower."},"diff":[{"op":"same","text":"ShPP is paid at the rate of "},{"op":"removed","text":"£187.18"},{"op":"added","text":"£194.32"},{"op":"same","text":" a week or 90% of your average weekly earnings, whichever is lower."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","Example"],"before":{"kind":"callout","text":"She’s paid £270 (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then £187.18 a week for the next 8 weeks. Once she goes onto SPL, she’s still paid £187.18 a week."},"after":{"kind":"callout","text":"She’s paid £270 (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then £194.32 a week for the next 8 weeks. Once she goes onto SPL, she’s still paid £194.32 a week."},"diff":[{"op":"same","text":"She’s paid £270 (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then "},{"op":"removed","text":"£187.18"},{"op":"added","text":"£194.32"},{"op":"same","text":" a week for the next 8 weeks. Once she goes onto SPL, she’s still paid "},{"op":"removed","text":"£187.18"},{"op":"added","text":"£194.32"},{"op":"same","text":" a week."}],"labels":["amount"]}
+    ],
+    "fromHash": "7e006e4a0aaa1b072b3d40947f697e1beb84723cd4c9358c2446a5da48827496",
+    "toHash": "2e54e2aa62101dabc9199f7dfda0dcf33117fc7ad9d0bec7bc6c11c3d1351170"
+  },
+  {
+    "id": "/shared-parental-leave-and-pay@2026-01-25T00:45:23Z",
+    "path": "/shared-parental-leave-and-pay",
+    "title": "Shared Parental Leave and Pay",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-08T00:54:50Z",
+    "before": "2026-01-25T00:45:23Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T15:00:49Z",
+    "publicDateAfter": "2024-11-08T15:00:49Z",
+    "labels": ["condition","amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Eligibility for birth parents","If both parents want to share the SPL and ShPP"],"lead":"You must:","before":{"kind":"list-item","text":"stay with the same employer until you start your SPL"},"after":{"kind":"list-item","text":"stay with the same employer until at least the week before you start your SPL"},"diff":[{"op":"same","text":"stay with the same employer until "},{"op":"added","text":"at least the week before "},{"op":"same","text":"you start your SPL"}],"labels":["condition"]},
+      {"op":"changed","context":["Eligibility for birth parents","If the mother’s partner wants to take the SPL and ShPP"],"lead":"The mother’s partner must:","before":{"kind":"list-item","text":"stay with the same employer until they start their SPL"},"after":{"kind":"list-item","text":"stay with the same employer until at least the week before they start their SPL"},"diff":[{"op":"same","text":"stay with the same employer until "},{"op":"added","text":"at least the week before "},{"op":"same","text":"they start their SPL"}],"labels":["condition"]},
+      {"op":"changed","context":["Eligibility for birth parents","If the mother wants to take the SPL and ShPP"],"lead":"The mother must:","before":{"kind":"list-item","text":"stay with the same employer until they start their SPL"},"after":{"kind":"list-item","text":"stay with the same employer until at least the week before they start their SPL"},"diff":[{"op":"same","text":"stay with the same employer until "},{"op":"added","text":"at least the week before "},{"op":"same","text":"they start their SPL"}],"labels":["condition"]},
+      {"op":"changed","context":["What you'll get","Example"],"before":{"kind":"callout","text":"A woman decides to start her maternity leave 4 weeks before the due date and gives notice that she’ll start SPL from 10 weeks after the birth (taking a total of 14 weeks maternity leave). She normally earns £200 a week."},"after":{"kind":"callout","text":"A woman decides to start her maternity leave 4 weeks before the due date and gives notice that she’ll start SPL from 10 weeks after the birth (taking a total of 14 weeks maternity leave). She normally earns £300 a week."},"diff":[{"op":"same","text":"A woman decides to start her maternity leave 4 weeks before the due date and gives notice that she’ll start SPL from 10 weeks after the birth (taking a total of 14 weeks maternity leave). She normally earns "},{"op":"removed","text":"£200"},{"op":"added","text":"£300"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","Example"],"before":{"kind":"callout","text":"She’s paid £180 (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then £187.18 a week for the next 8 weeks. Once she goes onto SPL, she’s still paid £187.18 a week."},"after":{"kind":"callout","text":"She’s paid £270 (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then £187.18 a week for the next 8 weeks. Once she goes onto SPL, she’s still paid £187.18 a week."},"diff":[{"op":"same","text":"She’s paid "},{"op":"removed","text":"£180"},{"op":"added","text":"£270"},{"op":"same","text":" (90% of her average weekly earnings) as SMP for the first 6 weeks of maternity leave, then £187.18 a week for the next 8 weeks. Once she goes onto SPL, she’s still paid £187.18 a week."}],"labels":["amount"]}
+    ],
+    "fromHash": "4c88ddd69a51f5cdcf97943ff6b44cf1f3c4986151adc13592cd5783d48c8e88",
+    "toHash": "7e006e4a0aaa1b072b3d40947f697e1beb84723cd4c9358c2446a5da48827496"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "/health-care-worker-visa@2026-12-16T16:48:28Z",
+    "path": "/health-care-worker-visa",
+    "title": "Health and Care Worker visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-11T05:15:16Z",
+    "before": "2026-12-16T16:48:28Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:00:15Z",
+    "publicDateAfter": "2024-10-31T17:00:15Z",
+    "labels": ["amount","date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Apply from outside the UK","Proving your identity and providing supporting documents"],"after":{"kind":"paragraph","text":"Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."},"diff":[{"op":"added","text":"Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."}],"labels":["amount","date","obligation"]},
+      {"op":"added","context":["Your partner and children","Proving their identity"],"after":{"kind":"paragraph","text":"Most visa application centres offer free appointments within 5 working days. In some locations they’ll need to pay £76.50 for a standard appointment. They can choose to travel to a different visa application centre with free appointments, but they’ll need to pay their own travel costs."},"diff":[{"op":"added","text":"Most visa application centres offer free appointments within 5 working days. In some locations they’ll need to pay £76.50 for a standard appointment. They can choose to travel to a different visa application centre with free appointments, but they’ll need to pay their own travel costs."}],"labels":["amount","date","obligation"]}
+    ],
+    "fromHash": "4940fefe4c9a6d60287043568633149d860580b122f0fb2ac381b1d9ad20e8dd",
+    "toHash": "22ffba8ed9a84a76d6dd6c24ee3f2e6b2120967b08784a52fdcb804473afc4da"
+  },
+  {
+    "id": "/health-care-worker-visa@2026-04-17T16:37:45Z",
+    "path": "/health-care-worker-visa",
+    "title": "Health and Care Worker visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-07T11:33:52Z",
+    "before": "2026-04-17T16:37:45Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:00:15Z",
+    "publicDateAfter": "2024-10-31T17:00:15Z",
+    "labels": ["amount","wording","date","obligation","condition","negation","link"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Your job","Approved UK health and care sector employers"],"before":{"kind":"paragraph","text":"They’ll need to pay a fee - £574 for small businesses and charities or £1,579 for medium and large organisations. It usually takes around 8 weeks to process a licence application."},"after":{"kind":"paragraph","text":"They’ll need to pay a fee - £611 for small businesses and charities or £1,682 for medium and large organisations. It usually takes around 8 weeks to process a licence application."},"diff":[{"op":"same","text":"They’ll need to pay a fee - "},{"op":"removed","text":"£574"},{"op":"added","text":"£611"},{"op":"same","text":" for small businesses and charities or "},{"op":"removed","text":"£1,579"},{"op":"added","text":"£1,682"},{"op":"same","text":" for medium and large organisations. It usually takes around 8 weeks to process a licence application."}],"labels":["amount"]},
+      {"op":"added","context":["Knowledge of English"],"after":{"kind":"heading","level":3,"text":"If you’re extending, updating or switching your visa"},"diff":[{"op":"added","text":"If you’re extending, updating or switching your visa"}],"labels":["wording"]},
+      {"op":"added","context":["Knowledge of English","If you’re extending, updating or switching your visa"],"after":{"kind":"paragraph","text":"If you had this visa before 8 January 2026 and you’re applying to extend or update it, you need level B1 English. You do not need to prove your knowledge of English again."},"diff":[{"op":"added","text":"If you had this visa before 8 January 2026 and you’re applying to extend or update it, you need level B1 English. You do not need to prove your knowledge of English again."}],"labels":["date","obligation","condition","negation"]},
+      {"op":"added","context":["Knowledge of English","If you’re extending, updating or switching your visa"],"after":{"kind":"paragraph","text":"If you’re switching from a Skilled Worker visa, you also do not need to provide proof again."},"diff":[{"op":"added","text":"If you’re switching from a Skilled Worker visa, you also do not need to provide proof again."}],"labels":["obligation","condition","negation"]},
+      {"op":"added","context":["Knowledge of English","If you’re extending, updating or switching your visa"],"after":{"kind":"paragraph","text":"If you’re applying to switch from a different visa, you need level B2."},"diff":[{"op":"added","text":"If you’re applying to switch from a different visa, you need level B2."}],"labels":["obligation","condition"]},
+      {"op":"changed","context":["How much it costs","Application fees"],"lead":"The standard application fee depends on whether you’ll be in the UK for:","before":{"kind":"list-item","text":"up to 3 years - £304 per person"},"after":{"kind":"list-item","text":"up to 3 years - £324 per person"},"diff":[{"op":"same","text":"up to 3 years - "},{"op":"removed","text":"£304"},{"op":"added","text":"£324"},{"op":"same","text":" per person"}],"labels":["amount"]},
+      {"op":"changed","context":["How much it costs","Application fees"],"lead":"The standard application fee depends on whether you’ll be in the UK for:","before":{"kind":"list-item","text":"more than 3 years - £590 per person"},"after":{"kind":"list-item","text":"more than 3 years - £628 per person"},"diff":[{"op":"same","text":"more than 3 years - "},{"op":"removed","text":"£590"},{"op":"added","text":"£628"},{"op":"same","text":" per person"}],"labels":["amount"]},
+      {"op":"changed","context":["Your partner and children","Apply from outside the UK"],"lead":"The fee depends on whether they’ll be in the UK for:","before":{"kind":"list-item","text":"up to 3 years - £304 per person"},"after":{"kind":"list-item","text":"up to 3 years - £324 per person"},"diff":[{"op":"same","text":"up to 3 years - "},{"op":"removed","text":"£304"},{"op":"added","text":"£324"},{"op":"same","text":" per person"}],"labels":["amount"]},
+      {"op":"changed","context":["Your partner and children","Apply from outside the UK"],"lead":"The fee depends on whether they’ll be in the UK for:","before":{"kind":"list-item","text":"more than 3 years - £590 per person"},"after":{"kind":"list-item","text":"more than 3 years - £628 per person"},"diff":[{"op":"same","text":"more than 3 years - "},{"op":"removed","text":"£590"},{"op":"added","text":"£628"},{"op":"same","text":" per person"}],"labels":["amount"]},
+      {"op":"added","context":["Update your visa if you change job or employer","Eligibility and documents you’ll need to apply"],"after":{"kind":"paragraph","text":"If you provided proof of your knowledge of the English language when you first applied, you’ll need to provide the same proof again.","links":[{"text":"knowledge of the English language","href":"/health-care-worker-visa/knowledge-of-english"}]},"diff":[{"op":"added","text":"If you provided proof of your knowledge of the English language when you first applied, you’ll need to provide the same proof again."}],"labels":["obligation","condition","link"]}
+    ],
+    "fromHash": "422686184075cab4b3ab40d93c3c4112df4480be26a83bda5f940333c7d0a09f",
+    "toHash": "4940fefe4c9a6d60287043568633149d860580b122f0fb2ac381b1d9ad20e8dd"
+  }
+]

@@ -1,0 +1,15 @@
+{
+ "base_path": "/visa-fees",
+ "title": "Visa fees",
+ "description": "Check how much your visa application costs in the country you’re in",
+ "document_type": "transaction",
+ "schema_name": "transaction",
+ "public_updated_at": "2015-04-27T15:14:19+01:00",
+ "details": {
+  "introductory_paragraph": "<p>Use this tool to work out the cost of your UK visa application.</p>\n\n",
+  "more_information": "<p>You can <a href=\"/uk-visa\">check what visa you need</a> to come to the UK - such as a work, study or visit visa.</p>\n",
+  "start_button_text": "Start now",
+  "transaction_start_link": "https://visa-fees.homeoffice.gov.uk/y",
+  "will_continue_on": "the Home Office website"
+ }
+}

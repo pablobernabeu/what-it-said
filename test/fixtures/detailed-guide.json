@@ -1,0 +1,42 @@
+{
+ "base_path": "/guidance/renters-rights-act-overview-for-tenants",
+ "title": "Renters’ Rights Act overview for tenants",
+ "description": "The Renters’ Rights Act has changed how landlords let out private properties.\r\nThis overview of the main changes is for tenants.",
+ "document_type": "detailed_guide",
+ "schema_name": "detailed_guide",
+ "public_updated_at": "2026-05-01T00:00:02+01:00",
+ "details": {
+  "body": "<div class=\"govspeak\"><p>The Renters’ Rights Act changes how landlords let out private properties on or from 1 May 2026.</p>\n\n<p>This overview of the main changes is for tenants. <a href=\"https://www.gov.uk/guidance/renting-out-your-property-guidance-for-landlords-and-letting-agents/renters-rights-act-an-overview-for-landlords\">Separate guidance</a> is available for landlords.</p>\n\n<p>The changes apply to privately rented properties.</p>\n\n<p>Different rules apply if you:</p>\n\n<ul>\n  <li>rent from a housing association or local council</li>\n  <li>live in student halls of residence</li>\n  <li>are a lodger</li>\n</ul>\n\n<h2 id=\"changes-to-private-rented-tenancies\">Changes to private rented tenancies</h2>\n\n<p>Most existing assured shorthold tenancies automatically became assured periodic tenancies on 1 May 2026.</p>\n\n<p>If you agree a new tenancy agreement with a private landlord on or after 1 May, it will be an assured periodic tenancy.</p>\n\n<p>Assured periodic tenancies run on a rolling basis, for example, weekly or monthly. It is no longer possible to have an assured tenancy agreement with an end date.</p>\n\n<p>If your tenancy agreement has an end date in it, this will no longer apply.</p>",
+  "change_history": [
+   {
+    "note": "Information on rental bidding has been added.",
+    "public_timestamp": "2026-04-30T23:00:02Z"
+   },
+   {
+    "note": "First published.",
+    "public_timestamp": "2026-04-07T11:00:00Z"
+   }
+  ],
+  "national_applicability": {
+   "england": {
+    "applicable": true,
+    "label": "England"
+   },
+   "northern_ireland": {
+    "alternative_url": "",
+    "applicable": false,
+    "label": "Northern Ireland"
+   },
+   "scotland": {
+    "alternative_url": "",
+    "applicable": false,
+    "label": "Scotland"
+   },
+   "wales": {
+    "alternative_url": "",
+    "applicable": false,
+    "label": "Wales"
+   }
+  }
+ }
+}

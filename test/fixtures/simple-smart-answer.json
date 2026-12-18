@@ -1,0 +1,36 @@
+{
+ "base_path": "/register-for-self-assessment",
+ "title": "Check how to register for Self Assessment",
+ "description": "How to register for Self Assessment or reactivate your account, if you need to send a tax return or want to make voluntary Class 2 National Insurance payments.",
+ "document_type": "simple_smart_answer",
+ "schema_name": "simple_smart_answer",
+ "public_updated_at": "2020-11-18T15:31:17+00:00",
+ "details": {
+  "body": "<p>You must tell HM Revenue and Customs (<abbr title=\"HM Revenue and Customs\">HMRC</abbr>) by 5 October 2026 if you need to complete a tax return for the previous tax year and you have either:</p>\n\n<ul>\n  <li>not sent a tax return before</li>\n  <li>registered before but did not need to send a tax return for the tax year 2024 to 2025</li>\n</ul>\n\n<p>The previous tax year started on 6 April 2025 and ended on 5 April 2026.</p>\n\n<p>You can tell <abbr title=\"HM Revenue and Customs\">HMRC</abbr> by registering for Self Assessment.</p>",
+  "nodes": [
+   {
+    "body": "<p>There are different ways to register if you’re self-employed, registering a partner or partnership, or you <a href=\"/self-assessment-tax-returns/who-must-send-a-tax-return\">need to register for any other reason</a>.</p>\n\n<p>You can <a href=\"/working-for-yourself\">check what being self-employed means</a> if you’re unsure.</p>\n",
+    "kind": "question",
+    "options": [
+     {
+      "label": "You're self-employed (for example, a sole trader)",
+      "next_node": "question-4",
+      "slug": "you-re-self-employed-for-example-a-sole-trader"
+     },
+     {
+      "label": "You're a partner in a business partnership",
+      "next_node": "outcome-3",
+      "slug": "you-re-a-partner-in-a-business-partnership"
+     },
+     {
+      "label": "For another reason (for example, you have income from a pension or a property)",
+      "next_node": "question-2",
+      "slug": "for-another-reason-for-example-you-have-income-from-a-pension-or-a-property"
+     }
+    ],
+    "slug": "question-1",
+    "title": "Why do you need to send a Self Assessment tax return? "
+   }
+  ]
+ }
+}

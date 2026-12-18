@@ -1,0 +1,31 @@
+{
+  "name": "what-it-said",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dated public record of wording changes in GOV.UK guidance",
+  "type": "module",
+  "license": "MIT",
+  "author": "Pablo Bernabeu (https://pablobernabeu.github.io)",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "capture": "node src/capture.ts",
+    "backfill": "node src/backfill.ts",
+    "rebuild": "node src/rebuild.ts",
+    "release-held": "node src/held.ts release",
+    "discard-held": "node src/held.ts discard",
+    "build": "node src/build.ts",
+    "serve": "node src/serve.ts",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

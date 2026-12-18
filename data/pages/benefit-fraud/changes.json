@@ -1,0 +1,43 @@
+[
+  {
+    "id": "/benefit-fraud@2026-04-10T23:34:49Z",
+    "path": "/benefit-fraud",
+    "title": "Benefit fraud",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-16T21:36:38Z",
+    "before": "2026-04-10T23:34:49Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-04-01T00:01:01Z",
+    "publicDateAfter": "2015-04-01T00:01:01Z",
+    "labels": ["condition"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Sanctionable benefits"],"lead":"The following benefits can be reduced or stopped if you commit benefit fraud:","before":{"kind":"list-item","text":"Income Support"},"diff":[{"op":"removed","text":"Income Support"}],"labels":["condition"]}
+    ],
+    "fromHash": "5dcc26a6921be487355fe41e87ba6567b40082ec831ff15a80e209a5dc609ba1",
+    "toHash": "e4aa0c0e9eb1b6f0cd42cf54f455b7dcebec0a2c04c14f8d12ac9d53e6dfaf93"
+  },
+  {
+    "id": "/benefit-fraud@2025-12-16T21:36:38Z",
+    "path": "/benefit-fraud",
+    "title": "Benefit fraud",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-14T09:59:32Z",
+    "before": "2025-12-16T21:36:38Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-04-01T00:01:01Z",
+    "publicDateAfter": "2015-04-01T00:01:01Z",
+    "labels": ["condition"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Exceptions"],"lead":"If you commit benefit fraud and you get any of the following, none of your payments can be stopped or reduced:","after":{"kind":"list-item","text":"Statutory Neonatal Care Pay"},"diff":[{"op":"added","text":"Statutory Neonatal Care Pay"}],"labels":["condition"]},
+      {"op":"added","context":["Exceptions"],"lead":"If you commit benefit fraud and you get any of the following, none of your payments can be stopped or reduced:","after":{"kind":"list-item","text":"Statutory Parental Bereavement Pay"},"diff":[{"op":"added","text":"Statutory Parental Bereavement Pay"}],"labels":["condition"]}
+    ],
+    "fromHash": "f2eebfaac1e5628eb6f4607342b8e0dce11c5341e829c4349f72cd747f1e5c63",
+    "toHash": "5dcc26a6921be487355fe41e87ba6567b40082ec831ff15a80e209a5dc609ba1"
+  }
+]

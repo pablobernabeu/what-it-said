@@ -1,0 +1,76 @@
+[
+  {
+    "id": "/cold-weather-payment@2026-11-16T09:26:23Z",
+    "path": "/cold-weather-payment",
+    "title": "Cold Weather Payment",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-07T04:13:12Z",
+    "before": "2026-11-16T09:26:23Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-01T00:01:00Z",
+    "publicDateAfter": "2024-11-01T00:01:00Z",
+    "labels": ["date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["When you’ll get paid"],"before":{"kind":"callout","text":"The 2025 to 2026 Cold Weather Payment scheme has now ended. The 2026 to 2027 scheme will start on 1 November 2026. You’ll be able to check if your area is due a payment in November 2026."},"diff":[{"op":"removed","text":"The 2025 to 2026 Cold Weather Payment scheme has now ended. The 2026 to 2027 scheme will start on 1 November 2026. You’ll be able to check if your area is due a payment in November 2026."}],"labels":["date","obligation"]}
+    ],
+    "fromHash": "c105dba07a97ed20527a14745792372929bd8a4b51c5c7adb45450c8efbdb7fa",
+    "toHash": "0e0d4ed3ed2365904260f5ade5466c22dfe77f04dcc8cad97cbb3981b85212a8"
+  },
+  {
+    "id": "/cold-weather-payment@2026-10-07T04:13:12Z",
+    "path": "/cold-weather-payment",
+    "title": "Cold Weather Payment",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-13T05:30:55Z",
+    "before": "2026-10-07T04:13:12Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-01T00:01:00Z",
+    "publicDateAfter": "2024-11-01T00:01:00Z",
+    "labels": ["date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"paragraph","text":"You’ll get £25 for each 7-day period of very cold weather between 1 November 2025 and 31 March 2026."},"after":{"kind":"paragraph","text":"You’ll get £25 for each 7-day period of very cold weather between 1 November 2026 and 31 March 2027."},"diff":[{"op":"same","text":"You’ll get £25 for each 7-day period of very cold weather between "},{"op":"removed","text":"1 November 2025"},{"op":"added","text":"1 November 2026"},{"op":"same","text":" and "},{"op":"removed","text":"31 March 2026"},{"op":"added","text":"31 March 2027"},{"op":"same","text":"."}],"labels":["date"]},
+      {"op":"changed","context":["When you’ll get paid"],"before":{"kind":"paragraph","text":"If you’re eligible to get Cold Weather Payments, you’ll get £25 for each 7-day period of very cold weather between 1 November 2025 and 31 March 2026.","links":[{"text":"eligible to get Cold Weather Payments","href":"/cold-weather-payment/eligibility"}]},"after":{"kind":"paragraph","text":"If you’re eligible to get Cold Weather Payments, you’ll get £25 for each 7-day period of very cold weather between 1 November 2026 and 31 March 2027.","links":[{"text":"eligible to get Cold Weather Payments","href":"/cold-weather-payment/eligibility"}]},"diff":[{"op":"same","text":"If you’re eligible to get Cold Weather Payments, you’ll get £25 for each 7-day period of very cold weather between "},{"op":"removed","text":"1 November 2025"},{"op":"added","text":"1 November 2026"},{"op":"same","text":" and "},{"op":"removed","text":"31 March 2026"},{"op":"added","text":"31 March 2027"},{"op":"same","text":"."}],"labels":["date"]},
+      {"op":"added","context":["When you’ll get paid"],"after":{"kind":"callout","text":"The 2025 to 2026 Cold Weather Payment scheme has now ended. The 2026 to 2027 scheme will start on 1 November 2026. You’ll be able to check if your area is due a payment in November 2026."},"diff":[{"op":"added","text":"The 2025 to 2026 Cold Weather Payment scheme has now ended. The 2026 to 2027 scheme will start on 1 November 2026. You’ll be able to check if your area is due a payment in November 2026."}],"labels":["date","obligation"]}
+    ],
+    "fromHash": "df07720b018e3fe3fdeb82343b88a98c7cf03ca93ca4c52fbb3a3cb477b4c573",
+    "toHash": "c105dba07a97ed20527a14745792372929bd8a4b51c5c7adb45450c8efbdb7fa"
+  },
+  {
+    "id": "/cold-weather-payment@2026-04-22T05:10:51Z",
+    "path": "/cold-weather-payment",
+    "title": "Cold Weather Payment",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-10T21:50:04Z",
+    "before": "2026-04-22T05:10:51Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-01T00:01:00Z",
+    "publicDateAfter": "2024-11-01T00:01:00Z",
+    "labels": ["wording","condition","link","amount","obligation","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview"],"before":{"kind":"paragraph","text":"If you’re eligible, you’ll get these payments automatically. You do not need to apply, but you may need to tell Jobcentre Plus if you have a baby or if a child under 5 comes to live with you.","links":[{"text":"tell Jobcentre Plus if you have a baby or if a child under 5 comes to live with you","href":"/cold-weather-payment/what-you-need-to-do"}]},"after":{"kind":"paragraph","text":"If you’re eligible, you’ll get these payments automatically. You do not need to apply, but you may need to report a change in circumstances if you have a baby or if a child under 5 comes to live with you.","links":[{"text":"report a change in circumstances if you have a baby or if a child under 5 comes to live with you","href":"/cold-weather-payment/what-you-need-to-do"}]},"diff":[{"op":"same","text":"If you’re eligible, you’ll get these payments automatically. You do not need to apply, but you may need to "},{"op":"removed","text":"tell Jobcentre Plus"},{"op":"added","text":"report a change in circumstances"},{"op":"same","text":" if you have a baby or if a child under 5 comes to live with you."}],"labels":["wording"]},
+      {"op":"removed","context":["Eligibility"],"lead":"You may get Cold Weather Payments if you’re getting:","before":{"kind":"list-item","text":"Income Support"},"diff":[{"op":"removed","text":"Income Support"}],"labels":["condition"]},
+      {"op":"removed","context":["Eligibility"],"lead":"You may get Cold Weather Payments if you’re getting:","before":{"kind":"list-item","text":"income-based Jobseeker’s Allowance (JSA)"},"diff":[{"op":"removed","text":"income-based Jobseeker’s Allowance (JSA)"}],"labels":["condition"]},
+      {"op":"removed","context":["Eligibility"],"before":{"kind":"heading","level":2,"text":"Income Support and income-based Jobseeker’s Allowance (JSA)"},"diff":[{"op":"removed","text":"Income Support and income-based Jobseeker’s Allowance (JSA)"}],"labels":["wording"]},
+      {"op":"removed","context":["Eligibility","Income Support and income-based Jobseeker’s Allowance (JSA)"],"before":{"kind":"paragraph","text":"You’ll usually get Cold Weather Payments if you get Income Support or income-based Jobseeker’s Allowance (JSA) and have any of the following:","links":[{"text":"Income Support","href":"/income-support"},{"text":"Jobseeker’s Allowance (JSA)","href":"/jobseekers-allowance"}]},"diff":[{"op":"removed","text":"You’ll usually get Cold Weather Payments if you get Income Support or income-based Jobseeker’s Allowance (JSA) and have any of the following:"}],"labels":["condition","link"]},
+      {"op":"removed","context":["Eligibility","Income Support and income-based Jobseeker’s Allowance (JSA)"],"lead":"You’ll usually get Cold Weather Payments if you get Income Support or income-based Jobseeker’s Allowance (JSA) and have any of the following:","before":{"kind":"list-item","text":"a disability or pensioner premium"},"diff":[{"op":"removed","text":"a disability or pensioner premium"}],"labels":["condition"]},
+      {"op":"removed","context":["Eligibility","Income Support and income-based Jobseeker’s Allowance (JSA)"],"lead":"You’ll usually get Cold Weather Payments if you get Income Support or income-based Jobseeker’s Allowance (JSA) and have any of the following:","elsewhere":true,"before":{"kind":"list-item","text":"a child who is disabled"},"diff":[{"op":"removed","text":"a child who is disabled"}],"labels":["condition"]},
+      {"op":"removed","context":["Eligibility","Income Support and income-based Jobseeker’s Allowance (JSA)"],"lead":"You’ll usually get Cold Weather Payments if you get Income Support or income-based Jobseeker’s Allowance (JSA) and have any of the following:","elsewhere":true,"before":{"kind":"list-item","text":"a child under 5 living with you"},"diff":[{"op":"removed","text":"a child under 5 living with you"}],"labels":["amount"]},
+      {"op":"removed","context":["What you need to do","If you have a baby or if a child under 5 comes to live with you"],"before":{"kind":"paragraph","text":"Tell Jobcentre Plus if you get Income Support, income-based Jobseeker’s Allowance (JSA) or income-related Employment and Support Allowance (ESA) and:","links":[{"text":"Jobcentre Plus","href":"/contact-jobcentre-plus"}]},"diff":[{"op":"removed","text":"Tell Jobcentre Plus if you get Income Support, income-based Jobseeker’s Allowance (JSA) or income-related Employment and Support Allowance (ESA) and:"}],"labels":["obligation","condition","link"]},
+      {"op":"added","context":["What you need to do","If you have a baby or if a child under 5 comes to live with you"],"after":{"kind":"paragraph","text":"You’ll need to report a change in circumstances if you get Universal Credit or income-related Employment and Support Allowance (ESA) and either:"},"diff":[{"op":"added","text":"You’ll need to report a change in circumstances if you get Universal Credit or income-related Employment and Support Allowance (ESA) and either:"}],"labels":["obligation","condition"]},
+      {"op":"added","context":["What you need to do","If you have a baby or if a child under 5 comes to live with you"],"after":{"kind":"paragraph","text":"If you get Universal Credit, report the change using your online account . If you do not have an online account you can call the Universal Credit helpline.","links":[{"text":"report the change","href":"/universal-credit/changes-of-circumstances"},{"text":"Universal Credit helpline","href":"/universal-credit/contact-universal-credit"}]},"diff":[{"op":"added","text":"If you get Universal Credit, report the change using your online account . If you do not have an online account you can call the Universal Credit helpline."}],"labels":["obligation","condition","negation","link"]},
+      {"op":"added","context":["What you need to do","If you have a baby or if a child under 5 comes to live with you"],"after":{"kind":"paragraph","text":"If you get income-related Employment and Support Allowance (ESA), tell Jobcentre Plus.","links":[{"text":"tell Jobcentre Plus","href":"/contact-jobcentre-plus"}]},"diff":[{"op":"added","text":"If you get income-related Employment and Support Allowance (ESA), tell Jobcentre Plus."}],"labels":["condition","link"]},
+      {"op":"changed","context":["Hospital stays"],"before":{"kind":"paragraph","text":"If you do not have an online account, ring the Universal Credit helpline instead. The phone number is on letters about your Universal Credit."},"after":{"kind":"paragraph","text":"If you do not have an online account, ring the Universal Credit helpline instead. The phone number is on letters about your Universal Credit claim."},"diff":[{"op":"same","text":"If you do not have an online account, ring the Universal Credit helpline instead. The phone number is on letters about your Universal Credit"},{"op":"added","text":" claim"},{"op":"same","text":"."}],"labels":["wording"]}
+    ],
+    "fromHash": "68ef60997e03a07d653e0680e04e3fccd0152468b4296bf2a90421e3d48ec623",
+    "toHash": "df07720b018e3fe3fdeb82343b88a98c7cf03ca93ca4c52fbb3a3cb477b4c573"
+  }
+]

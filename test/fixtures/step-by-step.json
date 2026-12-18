@@ -1,0 +1,82 @@
+{
+ "base_path": "/when-someone-dies",
+ "title": "What to do when someone dies: step by step",
+ "description": "Check what to do after a death - how to register the death, notify government departments and deal with the estate.",
+ "document_type": "step_by_step_nav",
+ "schema_name": "step_by_step_nav",
+ "public_updated_at": "2025-08-14T12:28:54+01:00",
+ "details": {
+  "step_by_step_nav": {
+   "introduction": "<p>Check what to do after a death - how to register the death, notify government departments and deal with the estate.</p>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>This step by step is also available as a <a href=\"/ar-ol-marwolaeth\">Welsh (Cymraeg) guide</a>.</p>\n</div>\n",
+   "steps": [
+    {
+     "contents": [
+      {
+       "contents": [
+        {
+         "href": "/after-a-death",
+         "text": "Register the death"
+        }
+       ],
+       "type": "list"
+      },
+      {
+       "text": "Check what to do if: ",
+       "type": "paragraph"
+      },
+      {
+       "contents": [
+        {
+         "href": "/after-a-death/when-a-death-is-reported-to-a-coroner",
+         "text": "the death has been reported to a coroner"
+        },
+        {
+         "href": "/after-a-death/death-abroad",
+         "text": "the death happened outside the UK"
+        },
+        {
+         "href": "/register-stillbirth",
+         "text": "you're registering a stillbirth"
+        },
+        {
+         "href": "/get-declaration-presumed-death",
+         "text": "someone is missing and you think they're dead"
+        }
+       ],
+       "style": "choice",
+       "type": "list"
+      }
+     ],
+     "title": "Register the death"
+    },
+    {
+     "contents": [
+      {
+       "text": "The Tell Us Once service allows you to inform all the relevant government departments when someone dies.",
+       "type": "paragraph"
+      },
+      {
+       "contents": [
+        {
+         "href": "/after-a-death/organisations-you-need-to-contact-and-tell-us-once",
+         "text": "Use the Tell Us Once service to tell government"
+        },
+        {
+         "href": "/after-a-death/report-without-tell-us-once",
+         "text": "If you cannot use Tell Us Once, tell government yourself"
+        }
+       ],
+       "type": "list"
+      },
+      {
+       "text": "You'll also need to tell organisations outside government, like employers and private pension providers, banks, and utility companies.",
+       "type": "paragraph"
+      }
+     ],
+     "title": "Tell government about the death"
+    }
+   ],
+   "title": "What to do when someone dies: step by step"
+  }
+ }
+}

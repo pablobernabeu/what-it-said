@@ -1,0 +1,43 @@
+[
+  {
+    "id": "/inheritance-tax@2026-05-08T15:17:02Z",
+    "path": "/inheritance-tax",
+    "title": "How Inheritance Tax works: thresholds, rules and allowances",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-20T19:07:33Z",
+    "before": "2026-05-08T15:17:02Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T16:22:23Z",
+    "publicDateAfter": "2024-11-08T16:22:23Z",
+    "labels": ["link","wording","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Overview","Reliefs and exemptions"],"before":{"kind":"paragraph","text":"Other reliefs, such as Business Relief, allow some assets to be passed on free of Inheritance Tax or with a reduced bill.","links":[{"text":"Business Relief","href":"/business-relief-inheritance-tax"}]},"after":{"kind":"paragraph","text":"Other reliefs, such as Business Relief or Agricultural Relief, allow some assets to be passed on free of Inheritance Tax or with a reduced bill.","links":[{"text":"Business Relief","href":"/business-relief-inheritance-tax"},{"text":"Agricultural Relief","href":"/guidance/agricultural-relief-on-inheritance-tax"}]},"diff":[{"op":"same","text":"Other reliefs, such as Business Relief"},{"op":"added","text":" or Agricultural Relief"},{"op":"same","text":", allow some assets to be passed on free of Inheritance Tax or with a reduced bill."}],"labels":["link","wording"]},
+      {"op":"removed","context":["Overview","Reliefs and exemptions"],"before":{"kind":"paragraph","text":"Contact the Inheritance Tax helpline about Agricultural Relief if your estate includes a farm or woodland.","links":[{"text":"Inheritance Tax helpline","href":"/government/organisations/hm-revenue-customs/contact/probate-and-inheritance-tax-enquiries"}]},"diff":[{"op":"removed","text":"Contact the Inheritance Tax helpline about Agricultural Relief if your estate includes a farm or woodland."}],"labels":["obligation","condition","link"]}
+    ],
+    "fromHash": "7df4c9b678514443a39b7f8014b673fc3f75ef5783347079a0bdb645d6c2bd6f",
+    "toHash": "6c5eadaa0867d0863e775e8bf1abd3317f5b00f21068c1b7ffacc0f48ae8d1d1"
+  },
+  {
+    "id": "/inheritance-tax@2025-12-05T12:24:44Z",
+    "path": "/inheritance-tax",
+    "title": "How Inheritance Tax works: thresholds, rules and allowances",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-16T07:01:00Z",
+    "before": "2025-12-05T12:24:44Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-08T16:22:23Z",
+    "publicDateAfter": "2024-11-08T16:22:23Z",
+    "labels": ["date"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Passing on a home","Giving away a home before you die"],"lead":"If you want to continue living in your property after giving it away, you’ll need to:","before":{"kind":"list-item","text":"live there for at least 7 years"},"diff":[{"op":"removed","text":"live there for at least 7 years"}],"labels":["date"]}
+    ],
+    "fromHash": "1739eadd3b213002dd621aaf109f9e6ca77e1c44efa1bc89dbbdbd011f8b2244",
+    "toHash": "7df4c9b678514443a39b7f8014b673fc3f75ef5783347079a0bdb645d6c2bd6f"
+  }
+]

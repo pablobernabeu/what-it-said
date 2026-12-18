@@ -1,0 +1,3350 @@
+{
+  "reader": "Claude Opus 5.5 (claude-opus-5-5), a language model",
+  "effort": "xhigh",
+  "note": "The labels in reader and readerImportant were given by a language model, Claude Opus 5.5, which had also written the rules. It read each passage and wrote its labels down before it was shown what the rules said. No person has checked these labels yet.",
+  "question": "readerImportant answers: does the change of this passage alter what somebody must do, pay or receive, or by when? readerNote, where present, is what the reader wrote down about the passage at the time.",
+  "method": "Drawn at random from the changes of the record on 16 December 2026, while it held few changes. The rules were corrected with this sample afterwards.",
+  "drawn": "2026-12-16",
+  "population": 663,
+  "passages": [
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#26",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "changed",
+      "context": [
+        "Money you need",
+        "When you do not need to prove you have money to support yourself"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "you’ve had a UK visa for 12 months prior to the date of your Student visa application - you must currently be in the UK"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "you’ve been living in the UK with a visa for at least 12 months prior to the date of your Student visa application"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "you’ve "
+        },
+        {
+          "op": "removed",
+          "text": "had a UK "
+        },
+        {
+          "op": "added",
+          "text": "been living in the UK with a "
+        },
+        {
+          "op": "same",
+          "text": "visa for "
+        },
+        {
+          "op": "added",
+          "text": "at least "
+        },
+        {
+          "op": "same",
+          "text": "12 months prior to the date of your Student visa application"
+        },
+        {
+          "op": "removed",
+          "text": " - you must currently be in the UK"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#31",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund",
+        "When you’ll get your refund"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "the date on your tax calculation letter (SA302), if you asked for a refund in a paper return",
+        "links": [
+          {
+            "text": "tax calculation letter (SA302)",
+            "href": "/understand-self-assessment-bill/tax-calculation-sa302"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "the date on your tax calculation letter (SA302), if you asked for a refund in a paper return"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#120",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Taking on additional work",
+        "Working in another job or for your own business"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "The work you do must meet one of the following conditions:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "The work you do must meet one of the following conditions:"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#16",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Your job",
+        "Approved UK employers"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "They’ll need to pay a fee - £574 for small businesses and charities or £1,579 for medium and large organisations. It usually takes around 8 weeks to process a licence application."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "They’ll need to pay a fee - £611 for small businesses and charities or £1,682 for medium and large organisations. It usually takes around 8 weeks to process a licence application."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "They’ll need to pay a fee - "
+        },
+        {
+          "op": "removed",
+          "text": "£574"
+        },
+        {
+          "op": "added",
+          "text": "£611"
+        },
+        {
+          "op": "same",
+          "text": " for small businesses and charities or "
+        },
+        {
+          "op": "removed",
+          "text": "£1,579"
+        },
+        {
+          "op": "added",
+          "text": "£1,682"
+        },
+        {
+          "op": "same",
+          "text": " for medium and large organisations. It usually takes around 8 weeks to process a licence application."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#65",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "Documents you’ll need"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "the start and end dates"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "the start and end dates"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#95",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Apply for a Standard Visitor visa"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If your application is successful"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If your application is successful"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#109",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "If you need to change your return",
+        "Claiming overpayment relief"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "you, if you are claiming for yourself"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "you, if you are claiming for yourself"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#25",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "having a degree from an institution that was outside the UK and taught in English"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "having a degree from an institution that was outside the UK and taught in English"
+        }
+      ]
+    },
+    {
+      "id": "/universal-credit@2026-12-16T16:48:08Z#3",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "negation"
+      ],
+      "op": "changed",
+      "context": [
+        "Who can get Universal Credit",
+        "Claiming if you’re 16 or 17"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "you have a health condition or disability and have medical evidence for it, such as a fit note"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "you have a health condition or disability (you’ll need medical evidence, such as a fit note) and are not in full-time education"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "you have a health condition or disability "
+        },
+        {
+          "op": "removed",
+          "text": "and have"
+        },
+        {
+          "op": "added",
+          "text": "(you’ll need"
+        },
+        {
+          "op": "same",
+          "text": " medical evidence"
+        },
+        {
+          "op": "removed",
+          "text": " for it"
+        },
+        {
+          "op": "same",
+          "text": ", such as a fit note"
+        },
+        {
+          "op": "added",
+          "text": ") and are not in full-time education"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#44",
+      "reader": [
+        "date",
+        "obligation",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "added",
+      "context": [
+        "Registering for Self Assessment"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "registered before but did not need to send a tax return for the tax year 2024 to 2025"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "registered before but did not need to send a tax return for the tax year 2024 to 2025"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#16",
+      "reader": [
+        "link"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Your course",
+        "Courses you can study"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "a full-time course leading to a qualification that’s degree level or above (RQF level 6, 7 or 8)",
+        "links": [
+          {
+            "text": "a qualification that’s degree level or above (RQF level 6, 7 or 8)",
+            "href": "/what-different-qualification-levels-mean/list-of-qualification-levels"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "a full-time course leading to a qualification that’s degree level or above (RQF level 6, 7 or 8)"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "a full-time course leading to a qualification that’s degree level or above (RQF level 6, 7 or 8)"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#47",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English",
+        "If you’re extending, updating or switching your visa"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you’re applying to switch from a different visa, you need level B2."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re applying to switch from a different visa, you need level B2."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#77",
+      "reader": [
+        "date",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "changed",
+      "context": [
+        "Your partner and children",
+        "If your occupation code is a ‘medium skilled’ job (not care worker or senior care worker)"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If your job is listed as ‘medium skilled’, your partner and children cannot apply to join you or stay in the UK as your dependants unless you were employed in the UK and on a Skilled Worker visa before 22 July 2025.",
+        "links": [
+          {
+            "text": "listed as ‘medium skilled’",
+            "href": "/government/publications/skilled-worker-visa-eligible-occupations"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If your partner or children are inside the UK and your job is listed as ‘medium skilled’, they can apply to stay as your dependant if any of the following are true:",
+        "links": [
+          {
+            "text": "listed as ‘medium skilled’",
+            "href": "/government/publications/skilled-worker-visa-eligible-occupations"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If your "
+        },
+        {
+          "op": "added",
+          "text": "partner or children are inside the UK and your "
+        },
+        {
+          "op": "same",
+          "text": "job is listed as ‘medium skilled’, "
+        },
+        {
+          "op": "removed",
+          "text": "your partner and children cannot"
+        },
+        {
+          "op": "added",
+          "text": "they can"
+        },
+        {
+          "op": "same",
+          "text": " apply to "
+        },
+        {
+          "op": "removed",
+          "text": "join you or stay in the UK "
+        },
+        {
+          "op": "added",
+          "text": "stay "
+        },
+        {
+          "op": "same",
+          "text": "as your "
+        },
+        {
+          "op": "removed",
+          "text": "dependants unless you were employed in the UK and on a Skilled Worker visa before 22 July 2025."
+        },
+        {
+          "op": "added",
+          "text": "dependant if any of the following are true:"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#86",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply for a Standard Visitor visa",
+        "Visa fees"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Standard Visitor visa for academics | £220 | 12 months",
+        "links": [
+          {
+            "text": "for academics",
+            "href": "/standard-visitor/visit-as-an-academic"
+          }
+        ]
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "Standard Visitor visa for academics | £234 | 12 months",
+        "links": [
+          {
+            "text": "for academics",
+            "href": "/standard-visitor/visit-as-an-academic"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Standard Visitor visa for academics | "
+        },
+        {
+          "op": "removed",
+          "text": "£220"
+        },
+        {
+          "op": "added",
+          "text": "£234"
+        },
+        {
+          "op": "same",
+          "text": " | 12 months"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#13",
+      "reader": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Overview",
+        "If you’re a sole trader or a landlord"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If your income is over £30,000, you may need to use it from April 2027."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If your income is over £30,000, you may need to use it from April 2027."
+        }
+      ]
+    },
+    {
+      "id": "/eta@2026-11-19T06:27:06Z#32",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply for an ETA",
+        "Apply online"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "the passport"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "a photo of the passport"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "a photo of "
+        },
+        {
+          "op": "same",
+          "text": "the passport"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#3",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Cost for adults who need to be looked after by a relative"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "£424 if you’re applying from outside the UK"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "£452 if you’re applying from outside the UK"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "£424"
+        },
+        {
+          "op": "added",
+          "text": "£452"
+        },
+        {
+          "op": "same",
+          "text": " if you’re applying from outside the UK"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#58",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "negation"
+      ],
+      "op": "added",
+      "context": [
+        "If you no longer need to send a tax return",
+        "Tell HMRC"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You need to sign in to tell HMRC. If you do not already have sign in details, you’ll be able to create them when you sign in for the first time."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You need to sign in to tell HMRC. If you do not already have sign in details, you’ll be able to create them when you sign in for the first time."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#108",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "If you need to change your return",
+        "Claiming overpayment relief"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You must include a declaration saying the details you have given are ‘correct and complete to the best of your information and belief’. The declaration must be signed by:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You must include a declaration saying the details you have given are ‘correct and complete to the best of your information and belief’. The declaration must be signed by:"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#32",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund",
+        "When you’ll get your refund"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "making a claim through your HMRC online account"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "making a claim through your HMRC online account"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#23",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "having a UK school qualification"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "having a UK school qualification"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#42",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you’re coming to study"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you’re coming to study"
+        }
+      ]
+    },
+    {
+      "id": "/eta@2026-11-19T06:27:06Z#27",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "When you do not need an ETA",
+        "Dual citizens"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "have a parent with British citizenship"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "have a parent with British citizenship"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#89",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply for a Standard Visitor visa",
+        "Visa fees"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "10 year long-term Standard Visitor visa | £1,059 | 6 months per visit"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "10 year long-term Standard Visitor visa | £1,128 | 6 months per visit"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "10 year long-term Standard Visitor visa | "
+        },
+        {
+          "op": "removed",
+          "text": "£1,059"
+        },
+        {
+          "op": "added",
+          "text": "£1,128"
+        },
+        {
+          "op": "same",
+          "text": " | 6 months per visit"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#12",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund",
+        "If you asked for a refund in your tax return"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If you paid the tax by card, HMRC will always try to refund that card first."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you paid the tax by card, HMRC will always try to refund that card first."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#80",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "Deadlines",
+        "Paying the tax you owe"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You need to pay your Self Assessment tax by 11:59pm on 31 January 2026 or you’ll get a penalty.",
+        "links": [
+          {
+            "text": "pay your Self Assessment tax",
+            "href": "/pay-self-assessment-tax-bill"
+          },
+          {
+            "text": "get a penalty",
+            "href": "/self-assessment-tax-returns/penalties"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You need to pay your Self Assessment tax by 11:59pm on 31 January 2027 or you’ll get a penalty.",
+        "links": [
+          {
+            "text": "pay your Self Assessment tax",
+            "href": "/pay-self-assessment-tax-bill"
+          },
+          {
+            "text": "get a penalty",
+            "href": "/self-assessment-tax-returns/penalties"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You need to pay your Self Assessment tax by 11:59pm on "
+        },
+        {
+          "op": "removed",
+          "text": "31 January 2026"
+        },
+        {
+          "op": "added",
+          "text": "31 January 2027"
+        },
+        {
+          "op": "same",
+          "text": " or you’ll get a penalty."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#3",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "changed",
+      "context": [
+        "Your job",
+        "Check if an occupation code is eligible for this visa"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If your occupation code is listed as ‘medium skilled’, you can only apply for this visa if your job is on either:"
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If your occupation code is listed as ‘medium skilled’, you can apply for this visa if your job is:"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If your occupation code is listed as ‘medium skilled’, you can "
+        },
+        {
+          "op": "removed",
+          "text": "only "
+        },
+        {
+          "op": "same",
+          "text": "apply for this visa if your job is"
+        },
+        {
+          "op": "removed",
+          "text": " on either"
+        },
+        {
+          "op": "same",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-12-16T16:48:28Z#8",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Your partner and children",
+        "How to apply"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "If they have a UK Visas and Immigration (UKVI) account and an eVisa, check that their details are correct. If any of their details have changed, they should update them before they apply.",
+        "links": [
+          {
+            "text": "check that their details are correct",
+            "href": "/evisa/view-evisa-get-share-code-prove-immigration-status"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If they have a UK Visas and Immigration (UKVI) account and an eVisa, check that their details are correct. If any of their details have changed, they should update them before they apply."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#2",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Your job"
+      ],
+      "before": {
+        "kind": "callout",
+        "text": "The minimum salary may be lower if you’re extending your Skilled Worker visa or updating it because you have a new job or employer.",
+        "links": [
+          {
+            "text": "extending your Skilled Worker visa",
+            "href": "/skilled-worker-visa/extend-your-visa"
+          },
+          {
+            "text": "updating it because you have a new job or employer",
+            "href": "/skilled-worker-visa/update-your-visa-if-you-change-job-or-employer"
+          }
+        ]
+      },
+      "after": {
+        "kind": "callout",
+        "text": "The minimum salary may be lower if you’re extending your Skilled Worker visa, updating it because you have a new job or employer or switching to this visa to become a prison officer.",
+        "links": [
+          {
+            "text": "extending your Skilled Worker visa",
+            "href": "/skilled-worker-visa/extend-your-visa"
+          },
+          {
+            "text": "updating it because you have a new job or employer",
+            "href": "/skilled-worker-visa/update-your-visa-if-you-change-job-or-employer"
+          },
+          {
+            "text": "switching to this visa to become a prison officer",
+            "href": "/skilled-worker-visa/switch-to-this-visa"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "The minimum salary may be lower if you’re extending your Skilled Worker visa"
+        },
+        {
+          "op": "removed",
+          "text": " or"
+        },
+        {
+          "op": "added",
+          "text": ","
+        },
+        {
+          "op": "same",
+          "text": " updating it because you have a new job or employer"
+        },
+        {
+          "op": "added",
+          "text": " or switching to this visa to become a prison officer"
+        },
+        {
+          "op": "same",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-12-16T16:48:28Z#7",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Switch to this visa",
+        "Apply to switch to a Skilled Worker visa"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply.",
+        "links": [
+          {
+            "text": "check that your details are correct",
+            "href": "/evisa/view-evisa-get-share-code-prove-immigration-status"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you have a UK Visas and Immigration (UKVI) account and an eVisa, check that your details are correct. If any of your details have changed, you should update them before you apply."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#87",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply for a Standard Visitor visa",
+        "Visa fees"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "2 year long-term Standard Visitor visa | £475 | 6 months per visit"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "2 year long-term Standard Visitor visa | £506 | 6 months per visit"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "2 year long-term Standard Visitor visa | "
+        },
+        {
+          "op": "removed",
+          "text": "£475"
+        },
+        {
+          "op": "added",
+          "text": "£506"
+        },
+        {
+          "op": "same",
+          "text": " | 6 months per visit"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#33",
+      "reader": [
+        "amount",
+        "date",
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date",
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Who must send a tax return",
+        "If you’re a sole trader or a landlord"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "may be over £20,000 for the 2026 to 2027 tax year"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "may be over £20,000 for the 2026 to 2027 tax year"
+        }
+      ]
+    },
+    {
+      "id": "/benefit-fraud@2026-12-16T16:48:20Z#2",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Exceptions"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "Statutory Neonatal Care Pay"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Statutory Neonatal Care Pay"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#9",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "Overview",
+        "What you can and cannot do"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "study"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "study"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#66",
+      "reader": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "negation",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "If you no longer need to send a tax return",
+        "If you’re an agent"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You cannot use the online service if you are an agent, you should phone or write to HMRC to tell HMRC your client no longer needs to send a return.",
+        "links": [
+          {
+            "text": "phone or write to HMRC",
+            "href": "/find-hmrc-contacts/agent-dedicated-line-self-assessment-or-paye-for-individuals"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You cannot use the online service if you are an agent, you should phone or write to HMRC to tell HMRC your client no longer needs to send a return."
+        }
+      ]
+    },
+    {
+      "id": "/eta@2026-11-19T06:27:06Z#10",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Overview"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Get help"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Get help"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#38",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Who must send a tax return"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Choosing to send a return"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Choosing to send a return"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#74",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "If you do not meet the criteria for a Standard Visitor visa"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "Student visa for courses provided by a licensed student sponsor",
+        "links": [
+          {
+            "text": "Student visa",
+            "href": "/student-visa"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Student visa for courses provided by a licensed student sponsor"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#103",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Switch to this visa"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "Eligibility if you’re switching to this visa to become a prison officer"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Eligibility if you’re switching to this visa to become a prison officer"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#24",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "having a degree from a UK institution"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "having a degree from a UK institution"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#66",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "Documents you’ll need"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can use:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can use:"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#90",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "Your partner and children",
+        "Proving their identity"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "they’ll need a blank page in their passport for their visa"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "they’ll need a blank page in their passport for their visa"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#110",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Switch to this visa",
+        "Your partner and children"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If your partner or children are inside the UK and you’re switching to this visa as a care worker, senior care worker or someone with a job listed as ‘medium skilled’, they can apply to switch to this visa as your dependant if any of the following are true:",
+        "links": [
+          {
+            "text": "listed as ‘medium skilled’",
+            "href": "/government/publications/skilled-worker-visa-eligible-occupations"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If your partner or children are inside the UK and you’re switching to this visa as a care worker, senior care worker or someone with a job listed as ‘medium skilled’, they can apply to switch to this visa as your dependant if any of the following are true:"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#72",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Extend your visa",
+        "If your application is successful"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You’ll get an eVisa (an online record of your immigration status)."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll get an eVisa (a digital record of your identity and immigration status)."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You’ll get an eVisa ("
+        },
+        {
+          "op": "removed",
+          "text": "an online"
+        },
+        {
+          "op": "added",
+          "text": "a digital"
+        },
+        {
+          "op": "same",
+          "text": " record of your"
+        },
+        {
+          "op": "added",
+          "text": " identity and"
+        },
+        {
+          "op": "same",
+          "text": " immigration status)."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#35",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you have not got your refund within 2 weeks"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you have not got your refund within 2 weeks"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#25",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund",
+        "If you cannot claim online"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "your Unique Taxpayer Reference (UTR)"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "your Unique Taxpayer Reference (UTR)"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#15",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply as a partner or spouse"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you extend or switch to this visa"
+      },
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Extend or switch to this visa"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you extend"
+        },
+        {
+          "op": "added",
+          "text": "Extend"
+        },
+        {
+          "op": "same",
+          "text": " or switch to this visa"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#48",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English",
+        "If you have a degree from a UK institution"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "awarded by a UK institution, even if you studied outside the UK"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "awarded by a UK institution, even if you studied outside the UK"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#44",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Knowledge of English"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Take an approved English language test"
+      },
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Passing an English test"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Take"
+        },
+        {
+          "op": "added",
+          "text": "Passing"
+        },
+        {
+          "op": "same",
+          "text": " an "
+        },
+        {
+          "op": "removed",
+          "text": "approved "
+        },
+        {
+          "op": "same",
+          "text": "English"
+        },
+        {
+          "op": "removed",
+          "text": " language"
+        },
+        {
+          "op": "same",
+          "text": " test"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#17",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Visit on business",
+        "Doing activities as part of an overseas job role"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "a member of technical staff supporting an artist, entertainer, musician or sports person"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "a member of the personal or technical team supporting a sports person"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "a member of "
+        },
+        {
+          "op": "added",
+          "text": "the personal or "
+        },
+        {
+          "op": "same",
+          "text": "technical "
+        },
+        {
+          "op": "removed",
+          "text": "staff"
+        },
+        {
+          "op": "added",
+          "text": "team"
+        },
+        {
+          "op": "same",
+          "text": " supporting "
+        },
+        {
+          "op": "removed",
+          "text": "an artist, entertainer, musician or"
+        },
+        {
+          "op": "added",
+          "text": "a"
+        },
+        {
+          "op": "same",
+          "text": " sports person"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#49",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "After you apply"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "If you applied from outside the UK, allow time to attend your appointment. The visa application centre could be in another country."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you applied from outside the UK, allow time to attend your appointment. The visa application centre could be in another country."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#56",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "If you’re coming to do job shadowing or a coaching or training placement"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You’re allowed to do:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You’re allowed to do:"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#86",
+      "reader": [
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition",
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Your partner and children",
+        "If your occupation code is a ‘medium skilled’ job (not care worker or senior care worker)"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you’re the only living parent responsible for your child, or your child’s other parent is also sponsored for a job listed as ‘medium skilled’, you can only apply for permission for your child to stay in the UK."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "If your partner or children are outside the UK, and your job is listed as ‘medium skilled’, they can apply to join you as your dependant if either:",
+        "links": [
+          {
+            "text": "listed as ‘medium skilled’",
+            "href": "/government/publications/skilled-worker-visa-eligible-occupations"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If "
+        },
+        {
+          "op": "removed",
+          "text": "you’re the only living parent responsible for "
+        },
+        {
+          "op": "same",
+          "text": "your "
+        },
+        {
+          "op": "removed",
+          "text": "child, or your child’s other parent is also sponsored for a job "
+        },
+        {
+          "op": "added",
+          "text": "partner or children are outside the UK, and your job is "
+        },
+        {
+          "op": "same",
+          "text": "listed as ‘medium skilled’, "
+        },
+        {
+          "op": "removed",
+          "text": "you"
+        },
+        {
+          "op": "added",
+          "text": "they"
+        },
+        {
+          "op": "same",
+          "text": " can "
+        },
+        {
+          "op": "removed",
+          "text": "only "
+        },
+        {
+          "op": "same",
+          "text": "apply "
+        },
+        {
+          "op": "removed",
+          "text": "for permission for your child to stay in the UK."
+        },
+        {
+          "op": "added",
+          "text": "to join you as your dependant if either:"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#50",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "How much it costs"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "Example"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Example"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#87",
+      "reader": [
+        "date",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Your partner and children",
+        "If your occupation code is a ‘medium skilled’ job (not care worker or senior care worker)"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "you’ve been continually employed in the UK on a Skilled Worker visa and in a ‘medium skilled’ job since before 22 July 2025"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "you’ve been continually employed in the UK on a Skilled Worker visa and in a ‘medium skilled’ job since before 22 July 2025"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#8",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on business"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll need to apply for a work visa if you want to do any other paid or unpaid work in the UK.",
+        "links": [
+          {
+            "text": "work visa",
+            "href": "/browse/visas-immigration/work-visas"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You’ll need to apply for a work visa if you want to do any other paid or unpaid work in the UK."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#19",
+      "reader": [
+        "link"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Your course",
+        "Courses you can study"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You may also need an Academic Technology Approval Scheme (ATAS) certificate if you’re studying or researching sensitive topics at RQF level 7 or above.",
+        "links": [
+          {
+            "text": "Academic Technology Approval Scheme (ATAS) certificate",
+            "href": "/guidance/academic-technology-approval-scheme"
+          },
+          {
+            "text": "RQF level 7 or above",
+            "href": "/what-different-qualification-levels-mean/list-of-qualification-levels"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You may also need an Academic Technology Approval Scheme (ATAS) certificate if you’re studying or researching sensitive topics at RQF level 7 or above.",
+        "links": [
+          {
+            "text": "Academic Technology Approval Scheme (ATAS) certificate",
+            "href": "/guidance/academic-technology-approval-scheme"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You may also need an Academic Technology Approval Scheme (ATAS) certificate if you’re studying or researching sensitive topics at RQF level 7 or above."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#53",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "How much it costs",
+        "Application fees"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "up to 3 years - £769 per person"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "up to 3 years - £819 per person"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "up to 3 years - "
+        },
+        {
+          "op": "removed",
+          "text": "£769"
+        },
+        {
+          "op": "added",
+          "text": "£819"
+        },
+        {
+          "op": "same",
+          "text": " per person"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#5",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Your job",
+        "Check if an occupation code is eligible for this visa"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "the temporary shortage list",
+        "links": [
+          {
+            "text": "temporary shortage list",
+            "href": "/government/publications/skilled-worker-visa-temporary-shortage-list"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "on the temporary shortage list",
+        "links": [
+          {
+            "text": "temporary shortage list",
+            "href": "/government/publications/skilled-worker-visa-temporary-shortage-list"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "on "
+        },
+        {
+          "op": "same",
+          "text": "the temporary shortage list"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#74",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Switch to this visa",
+        "If your application is successful"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You’ll get an eVisa (an online record of your immigration status)."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "You’ll get an eVisa (a digital record of your identity and immigration status)."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "You’ll get an eVisa ("
+        },
+        {
+          "op": "removed",
+          "text": "an online"
+        },
+        {
+          "op": "added",
+          "text": "a digital"
+        },
+        {
+          "op": "same",
+          "text": " record of your"
+        },
+        {
+          "op": "added",
+          "text": " identity and"
+        },
+        {
+          "op": "same",
+          "text": " immigration status)."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#10",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Overview",
+        "What you can and cannot do"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "study on a further or higher education course"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "study on a further or higher education course"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#18",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Apply as a partner or spouse"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 3,
+        "text": "If you become engaged before extending your visa"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you become engaged before extending your visa"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#37",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Knowledge of English",
+        "If you have a degree from a UK institution"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "taught in English"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "taught in English"
+        }
+      ]
+    },
+    {
+      "id": "/appeal-benefit-decision@2026-12-16T16:48:19Z#2",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Before you appeal"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Before you can appeal, you usually need to ask for the decision about your benefits to be looked at again. This is called ‘mandatory reconsideration’.",
+        "links": [
+          {
+            "text": "ask for the decision about your benefits to be looked at again",
+            "href": "/mandatory-reconsideration"
+          }
+        ]
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "Before you can appeal, you usually need to ask for the decision about your benefits or Child Maintenance to be looked at again. This is called ‘mandatory reconsideration’.",
+        "links": [
+          {
+            "text": "ask for the decision about your benefits or Child Maintenance to be looked at again",
+            "href": "/mandatory-reconsideration"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Before you can appeal, you usually need to ask for the decision about your benefits "
+        },
+        {
+          "op": "added",
+          "text": "or Child Maintenance "
+        },
+        {
+          "op": "same",
+          "text": "to be looked at again. This is called ‘mandatory reconsideration’."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#81",
+      "reader": [
+        "date",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "Your partner and children",
+        "If your occupation code is a ‘medium skilled’ job (not care worker or senior care worker)"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "you’re changing to a new job while on a Skilled Worker visa"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "you’ve been continually employed in the UK on a Skilled Worker visa and in a ‘medium skilled’ job since before 22 July 2025"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "you’re changing to a new job while"
+        },
+        {
+          "op": "added",
+          "text": "you’ve been continually employed in the UK"
+        },
+        {
+          "op": "same",
+          "text": " on a Skilled Worker visa"
+        },
+        {
+          "op": "added",
+          "text": " and in a ‘medium skilled’ job since before 22 July 2025"
+        }
+      ]
+    },
+    {
+      "id": "/income-tax-rates@2026-12-16T16:49:02Z#8",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "Previous tax years"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "The standard Personal Allowance from 6 April 2024 to 5 April 2025 was £12,570."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "The standard Personal Allowance from 6 April 2025 to 5 April 2026 was £12,570."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "The standard Personal Allowance from "
+        },
+        {
+          "op": "removed",
+          "text": "6 April 2024"
+        },
+        {
+          "op": "added",
+          "text": "6 April 2025"
+        },
+        {
+          "op": "same",
+          "text": " to "
+        },
+        {
+          "op": "removed",
+          "text": "5 April 2025"
+        },
+        {
+          "op": "added",
+          "text": "5 April 2026"
+        },
+        {
+          "op": "same",
+          "text": " was £12,570."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-12-16T16:49:09Z#20",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Getting a tax refund",
+        "Make a claim online"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "Select ‘Claim a tax refund’ and follow the instructions."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Select ‘Claim a tax refund’ and follow the instructions."
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#57",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "If you’re coming to do job shadowing or a coaching or training placement"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "job shadowing at a UK organisation or educational institution, including a sports organisation"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "job shadowing at a UK organisation or educational institution, including a sports organisation"
+        }
+      ]
+    },
+    {
+      "id": "/eta@2025-10-17T07:45:36Z#1",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "obligation",
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "An ETA costs £16."
+      },
+      "after": {
+        "kind": "paragraph",
+        "text": "An ETA costs £16. Apply for an ETA.",
+        "links": [
+          {
+            "text": "Apply for an ETA",
+            "href": "/eta/apply"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "An ETA costs £16."
+        },
+        {
+          "op": "added",
+          "text": " Apply for an ETA."
+        }
+      ]
+    },
+    {
+      "id": "/universal-credit@2026-12-16T16:48:08Z#13",
+      "reader": [
+        "contact"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "contact"
+      ],
+      "op": "added",
+      "context": [
+        "Contact Universal Credit",
+        "Helpline opening times over Christmas and New Year"
+      ],
+      "after": {
+        "kind": "table-row",
+        "text": "Wednesday 23 December 2026 | Open 8am to 6pm"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Wednesday 23 December 2026 | Open 8am to 6pm"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#82",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Your partner and children",
+        "If your occupation code is a ‘medium skilled’ job (not care worker or senior care worker)"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "you’re applying for a child born in the UK"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "they are your child and they were born in the UK"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "you’re applying for a child"
+        },
+        {
+          "op": "added",
+          "text": "they are your child and they were"
+        },
+        {
+          "op": "same",
+          "text": " born in the UK"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#24",
+      "reader": [
+        "date"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "date"
+      ],
+      "op": "changed",
+      "context": [
+        "Money you need",
+        "Money to support yourself (‘financial requirement’)"
+      ],
+      "before": {
+        "kind": "callout",
+        "text": "If you submit your application on 1 January 2021, you’d have to show that the funds were in your bank account for at least the 28-day period ending on 1 December."
+      },
+      "after": {
+        "kind": "callout",
+        "text": "If you submit your application on 1 January, you’d have to show that the funds were in your bank account for at least the 28-day period ending on 1 December."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "If you submit your application on "
+        },
+        {
+          "op": "removed",
+          "text": "1 January 2021"
+        },
+        {
+          "op": "added",
+          "text": "1 January"
+        },
+        {
+          "op": "same",
+          "text": ", you’d have to show that the funds were in your bank account for at least the 28-day period ending on 1 December."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-12-16T16:48:28Z#3",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Apply online",
+        "Apply outside the UK"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "you’ll need to take your passport with you to the centre (you’ll be able to collect it on the day)"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "you’ll need to take your passport with you to the visa application centre (you’ll be able to collect it on the day)"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "you’ll need to take your passport with you to the "
+        },
+        {
+          "op": "added",
+          "text": "visa application "
+        },
+        {
+          "op": "same",
+          "text": "centre (you’ll be able to collect it on the day)"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#54",
+      "reader": [
+        "amount",
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Visit on Erasmus+",
+        "If you’re coming to do a traineeship"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "follow UK working time rules for under-18s (a maximum of 40 hours a week)"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "follow UK working time rules for under-18s (a maximum of 40 hours a week)"
+        }
+      ]
+    },
+    {
+      "id": "/universal-credit@2026-12-16T16:48:08Z#9",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Contact Universal Credit"
+      ],
+      "after": {
+        "kind": "heading",
+        "level": 2,
+        "text": "Helpline opening times over Christmas and New Year"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Helpline opening times over Christmas and New Year"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#17",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Deadlines"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You can tell HMRC by registering for Self Assessment. Check how to register for Self Assessment.",
+        "links": [
+          {
+            "text": "Check how to register for Self Assessment",
+            "href": "/register-for-self-assessment"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "registering for Self Assessment"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "You can tell HMRC by "
+        },
+        {
+          "op": "same",
+          "text": "registering for Self Assessment"
+        },
+        {
+          "op": "removed",
+          "text": ". Check how to register for Self Assessment."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#57",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "How much it costs",
+        "Application fees"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "If your partner or child applies to join you in the UK, they’ll pay the fee for the same length of time as you even if they apply after your visa has been granted."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If your partner or child applies to join you in the UK, they’ll pay the fee for the same length of time as you even if they apply after your visa has been granted."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#24",
+      "reader": [
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Who must send a tax return",
+        "Other reasons for sending a return"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "savings interest"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "savings interest"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#92",
+      "reader": [
+        "link",
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link",
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Apply for a Standard Visitor visa",
+        "Documents and information you’ll need to apply"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "for an Erasmus+ placement",
+        "links": [
+          {
+            "text": "for an Erasmus+ placement",
+            "href": "/standard-visitor/visit-on-erasmus"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "for an Erasmus+ placement"
+        }
+      ]
+    },
+    {
+      "id": "/standard-visitor@2026-11-13T17:17:57Z#22",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Visit as an academic",
+        "If you want to visit for more than 6 months"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "apply for a Standard Visitor visa before you travel to the UK that lasts for up to 12 months and costs £220",
+        "links": [
+          {
+            "text": "apply for a Standard Visitor visa",
+            "href": "/standard-visitor/apply"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "apply for a Standard Visitor visa before you travel to the UK that lasts for up to 12 months and costs £234",
+        "links": [
+          {
+            "text": "apply for a Standard Visitor visa",
+            "href": "/standard-visitor/apply"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "apply for a Standard Visitor visa before you travel to the UK that lasts for up to 12 months and costs "
+        },
+        {
+          "op": "removed",
+          "text": "£220"
+        },
+        {
+          "op": "added",
+          "text": "£234"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#1",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Fees"
+      ],
+      "before": {
+        "kind": "table-row",
+        "text": "Cost if joining your partner, parent or child | £1,938 | £1,321"
+      },
+      "after": {
+        "kind": "table-row",
+        "text": "Cost if joining your partner, parent or child | £2,064 | £1,407"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Cost if joining your partner, parent or child | "
+        },
+        {
+          "op": "removed",
+          "text": "£1,938"
+        },
+        {
+          "op": "added",
+          "text": "£2,064"
+        },
+        {
+          "op": "same",
+          "text": " | "
+        },
+        {
+          "op": "removed",
+          "text": "£1,321"
+        },
+        {
+          "op": "added",
+          "text": "£1,407"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#90",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "removed",
+      "context": [
+        "If you need to change your return"
+      ],
+      "before": {
+        "kind": "heading",
+        "level": 3,
+        "text": "What to include"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "What to include"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#62",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "If you no longer need to send a tax return",
+        "If you’re no longer self-employed"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "If you’ve already told HMRC that your self-employment has ended, HMRC may still ask you to send tax returns for future years."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "If you’ve already told HMRC that your self-employment has ended, HMRC may still ask you to send tax returns for future years."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#57",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Your partner and children",
+        "Proving their identity"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "They’ll either:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "They’ll either:"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#85",
+      "reader": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "If you need to change your return"
+      ],
+      "after": {
+        "kind": "callout",
+        "text": "If you use Making Tax Digital for Income Tax, you’ll need to update your tax return using your compatible software.",
+        "links": [
+          {
+            "text": "use Making Tax Digital for Income Tax, you’ll need to update your tax return using your compatible software",
+            "href": "/guidance/use-making-tax-digital-for-income-tax/submit-your-tax-return"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "If you use Making Tax Digital for Income Tax, you’ll need to update your tax return using your compatible software."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#14",
+      "reader": [
+        "date",
+        "condition",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "condition",
+        "link"
+      ],
+      "op": "added",
+      "context": [
+        "Your job",
+        "If you’re applying to extend or switch to this visa as a prison officer"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "31 December 2027, if you are extending your visa",
+        "links": [
+          {
+            "text": "extending your visa",
+            "href": "/skilled-worker-visa/extend-your-visa"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "31 December 2027, if you are extending your visa"
+        }
+      ]
+    },
+    {
+      "id": "/uk-family-visa@2026-11-11T19:29:34Z#4",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "Overview",
+        "Cost for adults who need to be looked after by a relative"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "£1,321 if you’re applying from inside the UK"
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "£1,407 if you’re applying from inside the UK"
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "£1,321"
+        },
+        {
+          "op": "added",
+          "text": "£1,407"
+        },
+        {
+          "op": "same",
+          "text": " if you’re applying from inside the UK"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#4",
+      "reader": [
+        "date",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "date",
+        "condition"
+      ],
+      "op": "added",
+      "context": [
+        "Overview",
+        "Staying longer in the UK"
+      ],
+      "after": {
+        "kind": "list-item",
+        "text": "2 years if you apply on or before 31 December 2026"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "2 years if you apply on or before 31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#2",
+      "reader": [
+        "obligation",
+        "condition"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "condition"
+      ],
+      "op": "removed",
+      "context": [
+        "Overview"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "You must send a return if HMRC asks you to."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "You must send a return if HMRC asks you to."
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-12-16T16:48:28Z#1",
+      "reader": [
+        "amount",
+        "date",
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount",
+        "date",
+        "obligation"
+      ],
+      "op": "added",
+      "context": [
+        "Apply from outside the UK",
+        "Proving your identity and providing supporting documents"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."
+        }
+      ]
+    },
+    {
+      "id": "/eta@2026-11-19T06:27:06Z#15",
+      "reader": [
+        "wording"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "wording"
+      ],
+      "op": "added",
+      "context": [
+        "Overview",
+        "If you already have an ETA"
+      ],
+      "after": {
+        "kind": "paragraph",
+        "text": "You can check:"
+      },
+      "diff": [
+        {
+          "op": "added",
+          "text": "You can check:"
+        }
+      ]
+    },
+    {
+      "id": "/skilled-worker-visa@2026-11-09T14:57:28Z#52",
+      "reader": [
+        "amount"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "amount"
+      ],
+      "op": "changed",
+      "context": [
+        "How much it costs"
+      ],
+      "before": {
+        "kind": "callout",
+        "text": "Your job is not on the immigration salary list so your visa will cost £769, plus £1,035 for each year of your stay for the healthcare surcharge. This means you’ll pay a total of £2,839 when you apply for your visa."
+      },
+      "after": {
+        "kind": "callout",
+        "text": "Your job is not on the immigration salary list so your visa will cost £819, plus £1,035 for each year of your stay for the healthcare surcharge. This means you’ll pay a total of £2,889 when you apply for your visa."
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "Your job is not on the immigration salary list so your visa will cost "
+        },
+        {
+          "op": "removed",
+          "text": "£769"
+        },
+        {
+          "op": "added",
+          "text": "£819"
+        },
+        {
+          "op": "same",
+          "text": ", plus £1,035 for each year of your stay for the healthcare surcharge. This means you’ll pay a total of "
+        },
+        {
+          "op": "removed",
+          "text": "£2,839"
+        },
+        {
+          "op": "added",
+          "text": "£2,889"
+        },
+        {
+          "op": "same",
+          "text": " when you apply for your visa."
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#64",
+      "reader": [
+        "obligation"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation"
+      ],
+      "op": "removed",
+      "context": [
+        "Your partner and children",
+        "Apply outside the UK"
+      ],
+      "before": {
+        "kind": "paragraph",
+        "text": "Your partner and children will also need a blank page in their passport for their visa."
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "Your partner and children will also need a blank page in their passport for their visa."
+        }
+      ]
+    },
+    {
+      "id": "/self-assessment-tax-returns@2026-11-18T06:58:53Z#6",
+      "reader": [
+        "obligation",
+        "link"
+      ],
+      "readerImportant": true,
+      "rules": [
+        "obligation",
+        "link"
+      ],
+      "op": "removed",
+      "context": [
+        "Overview",
+        "Sending your return"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "call HMRC and ask for the SA100 tax return form",
+        "links": [
+          {
+            "text": "call HMRC and ask for the SA100 tax return form",
+            "href": "/government/organisations/hm-revenue-customs/contact/self-assessment-forms-ordering"
+          }
+        ]
+      },
+      "diff": [
+        {
+          "op": "removed",
+          "text": "call HMRC and ask for the SA100 tax return form"
+        }
+      ]
+    },
+    {
+      "id": "/student-visa@2026-11-11T18:36:37Z#18",
+      "reader": [
+        "link"
+      ],
+      "readerImportant": false,
+      "rules": [
+        "link"
+      ],
+      "op": "changed",
+      "context": [
+        "Your course",
+        "Courses you can study"
+      ],
+      "before": {
+        "kind": "list-item",
+        "text": "a part-time course leading to a qualification that’s above degree level (RQF level 7 or above)",
+        "links": [
+          {
+            "text": "a qualification that’s above degree level (RQF level 7 or above)",
+            "href": "/what-different-qualification-levels-mean/list-of-qualification-levels"
+          }
+        ]
+      },
+      "after": {
+        "kind": "list-item",
+        "text": "a part-time course leading to a qualification that’s above degree level (RQF level 7 or above)"
+      },
+      "diff": [
+        {
+          "op": "same",
+          "text": "a part-time course leading to a qualification that’s above degree level (RQF level 7 or above)"
+        }
+      ]
+    }
+  ]
+}

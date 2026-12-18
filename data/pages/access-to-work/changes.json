@@ -1,0 +1,59 @@
+[
+  {
+    "id": "/access-to-work@2026-04-15T09:53:23Z",
+    "path": "/access-to-work",
+    "title": "Access to Work: get support if you have a disability or health condition",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-09T18:33:00Z",
+    "before": "2026-04-15T09:53:23Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-14T12:09:07Z",
+    "publicDateAfter": "2015-01-14T12:09:07Z",
+    "labels": ["condition"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Apply for an Access to Work grant"],"lead":"You’ll need to give:","after":{"kind":"list-item","text":"your National Insurance Number, if you have it"},"diff":[{"op":"added","text":"your National Insurance Number, if you have it"}],"labels":["condition"]}
+    ],
+    "fromHash": "407443e861c473b5c3945cf60840a28de0e67dbe8d6b1e0eb10ba4e6287e584c",
+    "toHash": "4c21d21b47df511c21b88ee0c848d4727dfe282cf8e76073d284c250ec70a77d"
+  },
+  {
+    "id": "/access-to-work@2025-12-06T02:15:29Z",
+    "path": "/access-to-work",
+    "title": "Access to Work: get support if you have a disability or health condition",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-11-17T21:12:47Z",
+    "before": "2025-12-06T02:15:29Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-14T12:09:07Z",
+    "publicDateAfter": "2015-01-14T12:09:07Z",
+    "labels": ["obligation","wording","condition","amount","date","negation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Claiming money from your grant"],"before":{"kind":"paragraph","text":"To claim money from your grant online, you’ll need to create an account."},"diff":[{"op":"removed","text":"To claim money from your grant online, you’ll need to create an account."}],"labels":["obligation"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"before":{"kind":"paragraph","text":"To create an account you’ll need:"},"diff":[{"op":"removed","text":"To create an account you’ll need:"}],"labels":["wording"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"To create an account you’ll need:","before":{"kind":"list-item","text":"an email address"},"diff":[{"op":"removed","text":"an email address"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"To create an account you’ll need:","before":{"kind":"list-item","text":"access to a mobile phone"},"diff":[{"op":"removed","text":"access to a mobile phone"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"To create an account you’ll need:","before":{"kind":"list-item","text":"your National Insurance number"},"diff":[{"op":"removed","text":"your National Insurance number"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"before":{"kind":"paragraph","text":"You’ll need to prove your identity using details from 2 sources, for example:"},"diff":[{"op":"removed","text":"You’ll need to prove your identity using details from 2 sources, for example:"}],"labels":["amount","obligation"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"a valid UK passport"},"diff":[{"op":"removed","text":"a valid UK passport"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"a valid UK driving licence"},"diff":[{"op":"removed","text":"a valid UK driving licence"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"a payslip within the last 3 months or current P60"},"diff":[{"op":"removed","text":"a payslip within the last 3 months or current P60"}],"labels":["date"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"your bank accounts, loans, mortgages or credit agreements"},"diff":[{"op":"removed","text":"your bank accounts, loans, mortgages or credit agreements"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"your most recent Self Assessment tax return"},"diff":[{"op":"removed","text":"your most recent Self Assessment tax return"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"lead":"You’ll need to prove your identity using details from 2 sources, for example:","before":{"kind":"list-item","text":"your most recent tax credit payment, if you claim them"},"diff":[{"op":"removed","text":"your most recent tax credit payment, if you claim them"}],"labels":["condition"]},
+      {"op":"removed","context":["Claiming money from your grant","What you need to claim"],"before":{"kind":"paragraph","text":"If you cannot prove your identity with details from 2 of these sources, you will need to claim by post."},"diff":[{"op":"removed","text":"If you cannot prove your identity with details from 2 of these sources, you will need to claim by post."}],"labels":["amount","obligation","condition","negation"]},
+      {"op":"removed","context":["Claiming money from your grant"],"before":{"kind":"heading","level":2,"text":"Claim money from your grant"},"diff":[{"op":"removed","text":"Claim money from your grant"}],"labels":["wording"]},
+      {"op":"added","context":["Claiming money from your grant"],"elsewhere":true,"after":{"kind":"heading","level":2,"text":"Claim online"},"diff":[{"op":"added","text":"Claim online"}],"labels":["wording"]},
+      {"op":"added","context":["Claiming money from your grant","Claim online"],"after":{"kind":"paragraph","text":"You’ll need a GOV.UK One Login to use this service. You’ll be able to create a GOV.UK One Login if you do not already have one."},"diff":[{"op":"added","text":"You’ll need a GOV.UK One Login to use this service. You’ll be able to create a GOV.UK One Login if you do not already have one."}],"labels":["obligation","condition","negation"]},
+      {"op":"added","context":["Claiming money from your grant","Claim online"],"after":{"kind":"paragraph","text":"You’ll be told when you sign in if you need to prove your identity. This is to keep your details safe. It normally involves using photo ID like a passport or driving licence, but there are other ways to prove your identity if you do not have photo ID."},"diff":[{"op":"added","text":"You’ll be told when you sign in if you need to prove your identity. This is to keep your details safe. It normally involves using photo ID like a passport or driving licence, but there are other ways to prove your identity if you do not have photo ID."}],"labels":["obligation","condition","negation"]},
+      {"op":"added","context":["Claiming money from your grant","Claim online"],"after":{"kind":"callout","text":"You’ll need a letter confirming your grant has been approved before you can claim."},"diff":[{"op":"added","text":"You’ll need a letter confirming your grant has been approved before you can claim."}],"labels":["obligation","condition"]}
+    ],
+    "fromHash": "2a8f713a97136b028600c57cc5ef5815a9ef36bcb0692ae32deef583b47da565",
+    "toHash": "407443e861c473b5c3945cf60840a28de0e67dbe8d6b1e0eb10ba4e6287e584c"
+  }
+]

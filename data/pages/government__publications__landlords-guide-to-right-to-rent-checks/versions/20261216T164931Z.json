@@ -1,0 +1,37 @@
+{
+  "path": "/government/publications/landlords-guide-to-right-to-rent-checks",
+  "title": "Landlord's guide to right to rent checks",
+  "documentType": "guidance",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:31Z",
+  "lastConfirmed": "2026-12-16T16:49:31Z",
+  "publicUpdatedAt": "2026-10-01T08:30:10Z",
+  "latestChangeNote": {
+    "date": "2026-10-01T08:30:10Z",
+    "note": "Updated the landlord's guide to right to rent checks. A full list of the changes can be found in the guide."
+  },
+  "hash": "158e272cc2af13bae0c4f279a4da29c38e02b1a39b872c57adb698361719e31e",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Landlord's guide to right to rent checks"},
+    {"kind":"paragraph","text":"This guidance advises a landlord, letting agent or homeowner how to conduct a right to rent check when letting privately rented accommodation."},
+    {"kind":"paragraph","text":"This guidance explains what landlords and letting agents must do to comply with the Right to Rent Scheme."},
+    {"kind":"paragraph","text":"Landlords and letting agents must carry out right to rent checks on people before entering into a tenancy agreement with them to make sure they are allowed to rent."},
+    {"kind":"paragraph","text":"You should use this guidance to find out:"},
+    {"kind":"list-item","text":"what a right to rent check is"},
+    {"kind":"list-item","text":"why you need to do a right to rent check"},
+    {"kind":"list-item","text":"letting arrangements that fall within the scheme"},
+    {"kind":"list-item","text":"how to carry out checks"},
+    {"kind":"list-item","text":"when to carry out initial checks and follow-up checks"},
+    {"kind":"list-item","text":"what documents are acceptable for a manual right to rent check"},
+    {"kind":"callout","text":"We are aware this publication may have accessibility issues, for example if you use assistive technology."},
+    {"kind":"callout","text":"Contact us if you need this document in a different format.","links":[{"text":"Contact us if you need this document in a different format","href":"https://submit.forms.service.gov.uk/form/265101/ask-for-a-document-in-a-more-accessible-format"}]},
+    {"kind":"callout","text":"We cannot answer any other questions through this form."},
+    {"kind":"callout","text":"Read our accessible documents policy.","links":[{"text":"Read our accessible documents policy","href":"/government/organisations/home-office/about/accessible-documents-policy"}]},
+    {"kind":"heading","level":2,"text":"Documents"},
+    {"kind":"list-item","text":"Landlord's guide to right to rent checks: 1 October 2026 (accessible)","links":[{"text":"Landlord's guide to right to rent checks: 1 October 2026 (accessible)","href":"/government/publications/landlords-guide-to-right-to-rent-checks/landlords-guide-to-right-to-rent-checks-1-october-2026-accessible"}]},
+    {"kind":"list-item","text":"Landlord's guide to right to rent checks: 1 October 2026","links":[{"text":"Landlord's guide to right to rent checks: 1 October 2026","href":"https://assets.publishing.service.gov.uk/media/6ad9e25b9223b6191dab32cc/Landlord_s_Guide_to_RTR_checks-_1_October_2026.pdf"}]},
+    {"kind":"list-item","text":"You can find earlier versions of this guide at the National Archives","links":[{"text":"You can find earlier versions of this guide at the National Archives","href":"https://webarchive.nationalarchives.gov.uk/ukgwa/timeline/https://www.gov.uk/government/publications/landlords-guide-to-right-to-rent-checks"}]},
+    {"kind":"list-item","text":"Template letters (accessible)","links":[{"text":"Template letters (accessible)","href":"/government/publications/landlords-guide-to-right-to-rent-checks/template-letters-accessible"}]},
+    {"kind":"list-item","text":"Template letters","links":[{"text":"Template letters","href":"https://assets.publishing.service.gov.uk/media/6a7addc6e9c8ef7358ccc0de/Templates_-_Landlord_s_guide_to_right_to_rent_checks.pdf"}]}
+  ]
+}

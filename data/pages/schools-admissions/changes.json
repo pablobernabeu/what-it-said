@@ -1,0 +1,74 @@
+[
+  {
+    "id": "/schools-admissions@2026-11-16T10:04:28Z",
+    "path": "/schools-admissions",
+    "title": "School admissions",
+    "topic": "students-childcare",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-06T12:53:55Z",
+    "before": "2026-11-16T10:04:28Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-08T15:38:56Z",
+    "publicDateAfter": "2025-01-08T15:38:56Z",
+    "labels": ["link","wording","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Choosing schools"],"before":{"kind":"paragraph","text":"You can also contact your local council to apply for places at state schools in other areas. You can search online to find schools in England.","links":[{"text":"schools in England","href":"https://get-information-schools.service.gov.uk/"}]},"after":{"kind":"paragraph","text":"You can also contact your local council to apply for places at state schools in other areas. You can search online to find and compare schools in England.","links":[{"text":"find and compare schools in England","href":"/find-compare-schools-colleges"}]},"diff":[{"op":"same","text":"You can also contact your local council to apply for places at state schools in other areas. You can search online to find "},{"op":"added","text":"and compare "},{"op":"same","text":"schools in England."}],"labels":["link","wording"]},
+      {"op":"removed","context":["Choosing schools","Find out about a primary or secondary school"],"before":{"kind":"paragraph","text":"You can find out more by:"},"diff":[{"op":"removed","text":"You can find out more by:"}],"labels":["wording"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"after":{"kind":"paragraph","text":"You can find information about primary and secondary schools, including:","links":[{"text":"find information about primary and secondary schools","href":"/find-compare-schools-colleges"}]},"diff":[{"op":"added","text":"You can find information about primary and secondary schools, including:"}],"labels":["obligation","link"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find information about primary and secondary schools, including:","after":{"kind":"list-item","text":"exam and test results"},"diff":[{"op":"added","text":"exam and test results"}],"labels":["condition"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find information about primary and secondary schools, including:","after":{"kind":"list-item","text":"where to find school policies"},"diff":[{"op":"added","text":"where to find school policies"}],"labels":["condition"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find information about primary and secondary schools, including:","after":{"kind":"list-item","text":"where to find Ofsted reports"},"diff":[{"op":"added","text":"where to find Ofsted reports"}],"labels":["condition"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find information about primary and secondary schools, including:","after":{"kind":"list-item","text":"subjects pupils entered in the previous academic year"},"diff":[{"op":"added","text":"subjects pupils entered in the previous academic year"}],"labels":["condition"]},
+      {"op":"added","context":["Choosing schools","Find out about a primary or secondary school"],"after":{"kind":"paragraph","text":"You can also:"},"diff":[{"op":"added","text":"You can also:"}],"labels":["obligation"]},
+      {"op":"changed","context":["Choosing schools","Find out about a primary or secondary school"],"contextBefore":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can also:","leadBefore":"You can find out more by:","before":{"kind":"list-item","text":"visiting the school - most schools have open days"},"after":{"kind":"list-item","text":"visit the school - most schools have open days"},"diff":[{"op":"removed","text":"visiting"},{"op":"added","text":"visit"},{"op":"same","text":" the school - most schools have open days"}],"labels":["wording"]},
+      {"op":"removed","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find out more by:","before":{"kind":"list-item","text":"reading the school’s most recent Ofsted reports","links":[{"text":"Ofsted reports","href":"http://www.ofsted.gov.uk/inspection-reports/find-inspection-report"}]},"diff":[{"op":"removed","text":"reading the school’s most recent Ofsted reports"}],"labels":["link","wording"]},
+      {"op":"removed","context":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can find out more by:","before":{"kind":"list-item","text":"checking school performance tables","links":[{"text":"school performance tables","href":"http://www.education.gov.uk/schools/performance"}]},"diff":[{"op":"removed","text":"checking school performance tables"}],"labels":["link","wording"]},
+      {"op":"changed","context":["Choosing schools","Find out about a primary or secondary school"],"contextBefore":["Choosing schools","Find out about a primary or secondary school"],"lead":"You can also:","leadBefore":"You can find out more by:","before":{"kind":"list-item","text":"talking to other parents about what they think of the school"},"after":{"kind":"list-item","text":"talk to other parents about what they think of the school"},"diff":[{"op":"removed","text":"talking"},{"op":"added","text":"talk"},{"op":"same","text":" to other parents about what they think of the school"}],"labels":["wording"]}
+    ],
+    "fromHash": "85a0a6656a1e7026c40357dec78ce45b78941668a949e4bada9c8f36c4495b5c",
+    "toHash": "e60a8f46461824fd905d2302020d1ad62c7b95de52e998c938b5e8d03ba6053f"
+  },
+  {
+    "id": "/schools-admissions@2026-07-19T04:16:37Z",
+    "path": "/schools-admissions",
+    "title": "School admissions",
+    "topic": "students-childcare",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-06-11T01:21:45Z",
+    "before": "2026-07-19T04:16:37Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-08T15:38:56Z",
+    "publicDateAfter": "2025-01-08T15:38:56Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Choosing schools"],"before":{"kind":"heading","level":2,"text":"Children with an Education, Health and Care (EHC) plan"},"after":{"kind":"heading","level":2,"text":"Children with an education, health and care (EHC) plan"},"diff":[{"op":"same","text":"Children with an "},{"op":"removed","text":"Education, Health and Care"},{"op":"added","text":"education, health and care"},{"op":"same","text":" (EHC) plan"}],"labels":["wording"]},
+      {"op":"changed","context":["Choosing schools","Children with an education, health and care (EHC) plan"],"before":{"kind":"paragraph","text":"If your child has an Education, Health and Care (EHC) plan, it may name a school for them. A school named in the EHC plan must give your child a place."},"after":{"kind":"paragraph","text":"If your child has an EHC plan, it may name a school for them. A school named in the EHC plan must give your child a place."},"diff":[{"op":"same","text":"If your child has an "},{"op":"removed","text":"Education, Health and Care (EHC)"},{"op":"added","text":"EHC"},{"op":"same","text":" plan, it may name a school for them. A school named in the EHC plan must give your child a place."}],"labels":["wording"]}
+    ],
+    "fromHash": "cdf9cb1a93ada2113f8494e0dd8727681f8e6ec6074c8203764d75717d463865",
+    "toHash": "85a0a6656a1e7026c40357dec78ce45b78941668a949e4bada9c8f36c4495b5c"
+  },
+  {
+    "id": "/schools-admissions@2026-03-09T18:51:39Z",
+    "path": "/schools-admissions",
+    "title": "School admissions",
+    "topic": "students-childcare",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-02-15T20:17:41Z",
+    "before": "2026-03-09T18:51:39Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2025-01-08T15:38:56Z",
+    "publicDateAfter": "2025-01-08T15:38:56Z",
+    "labels": ["contact"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Complain about the appeals process","Other schools"],"before":{"kind":"callout","text":"Monday to Friday, 9:30am to 5pm"},"after":{"kind":"callout","text":"Monday to Friday, 9:30am to 5:30pm"},"diff":[{"op":"same","text":"Monday to Friday, 9:30am to "},{"op":"removed","text":"5pm"},{"op":"added","text":"5:30pm"}],"labels":["contact"]}
+    ],
+    "fromHash": "fbe9958719fcfc7090f7b1bc50e125a1659a57c726a660929a45ad35301d496b",
+    "toHash": "cdf9cb1a93ada2113f8494e0dd8727681f8e6ec6074c8203764d75717d463865"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/flexible-working@2026-10-14T23:22:21Z",
+    "path": "/flexible-working",
+    "title": "Flexible working",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-09-16T00:11:34Z",
+    "before": "2026-10-14T23:22:21Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2018-12-18T14:37:31Z",
+    "publicDateAfter": "2018-12-18T14:37:31Z",
+    "labels": ["date","obligation","condition"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["Appeals","Going to an employment tribunal"],"before":{"kind":"paragraph","text":"An employee should complain to the tribunal within 3 months of:"},"after":{"kind":"paragraph","text":"An employee should usually complain to the tribunal within 6 months of:"},"diff":[{"op":"same","text":"An employee should "},{"op":"added","text":"usually "},{"op":"same","text":"complain to the tribunal within "},{"op":"removed","text":"3"},{"op":"added","text":"6"},{"op":"same","text":" months of:"}],"labels":["date"]},
+      {"op":"added","context":["Appeals","Going to an employment tribunal"],"after":{"kind":"paragraph","text":"If the problem happened before 1 October 2026, they may need to complain within 3 months."},"diff":[{"op":"added","text":"If the problem happened before 1 October 2026, they may need to complain within 3 months."}],"labels":["date","obligation","condition"]}
+    ],
+    "fromHash": "cc3cbd9c4622ccbfcbcf5213095e6cbcb7de690a9483aced77a7b96c2bf8cdcb",
+    "toHash": "ceca062a7866932398b4d39a4253cb9347e9547cc9a5021c2d399529014f7ec3"
+  }
+]

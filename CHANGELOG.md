@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to What It Said are recorded in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-18
+
+The first public release.
+
+### Added
+
+- A daily capture of 330 GOV.UK guidance pages in eight topics from the GOV.UK Content API, which stores a new version only when the text or a link changes and writes a log for every day.
+- A comparison of each new wording with the one before, which pairs edited passages, shows a passage that moved once, as moved, and leaves out paragraphs that were only split in another way.
+- Labels for each changed passage (amount, date or period, duty or option, condition, negation, contact details, link and wording), given by rules built on the StillSays engine 0.2.0, with a check against a random sample of 100 passages in `docs/LABELS.md`.
+- A record of GOV.UK's date of the last major update and of the page's own list of changes beside each change, and of the kinds of page that show that date to readers.
+- Earlier wordings for 121 pages from copies that Common Crawl made since October 2025, dated as intervals and kept apart from the daily changes.
+- Changes held back for a person to release or discard when one run finds too many at once.
+- A static site with the latest changes, a page for every GOV.UK page, the full text of every recorded wording under an address that will not change, a date finder, topic and weekly pages, Atom feeds, search, and pages on the methods and the project.
+- Downloads of the changes as CSV and JSON and of a list of the recorded wordings as CSV, with the label sample.
+- GitHub issues that open when the capture or the build fails, or when many pages cannot be read, and close after the next good run.
+
+[Unreleased]: https://github.com/pablobernabeu/what-it-said/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/pablobernabeu/what-it-said/releases/tag/v0.1.0

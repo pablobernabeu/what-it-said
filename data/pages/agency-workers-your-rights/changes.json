@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/agency-workers-your-rights@2026-07-12T13:05:32Z",
+    "path": "/agency-workers-your-rights",
+    "title": "Your rights as an agency worker",
+    "topic": "work",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-08T04:23:56Z",
+    "before": "2026-07-12T13:05:32Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-03-09T17:14:33Z",
+    "publicDateAfter": "2015-03-09T17:14:33Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Maternity rights","If there’s a risk to your health"],"before":{"kind":"paragraph","text":"Your hirer should make reasonable adjustments so you can do your job. If this isn’t possible your agency must find you alternative work or pay you at the same rate for the expected length of your contract."},"after":{"kind":"paragraph","text":"Your hirer should make reasonable adjustments so you can do your job. If this is not possible your agency must find you alternative work or pay you at the same rate for the expected length of your contract."},"diff":[{"op":"same","text":"Your hirer should make reasonable adjustments so you can do your job. If this "},{"op":"removed","text":"isn’t"},{"op":"added","text":"is not"},{"op":"same","text":" possible your agency must find you alternative work or pay you at the same rate for the expected length of your contract."}],"labels":["wording"]}
+    ],
+    "fromHash": "8b261e78c016b32742d5f0475dc9531893fa5f675951b9354330ef52e968c9cb",
+    "toHash": "f292315647eac0117dc91560304dfda82b854567a91ef28ab7c45210913703db"
+  }
+]

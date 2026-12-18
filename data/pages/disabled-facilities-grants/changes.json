@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/disabled-facilities-grants@2026-07-18T12:58:15Z",
+    "path": "/disabled-facilities-grants",
+    "title": "Disabled Facilities Grants",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-04-12T20:07:22Z",
+    "before": "2026-07-18T12:58:15Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2016-06-16T13:58:16Z",
+    "publicDateAfter": "2016-06-16T13:58:16Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["What you'll get","How you’ll be paid"],"before":{"kind":"paragraph","text":"The council may pay the contractor directly or give you a cheque to pass on to them. They’ll agree this with you when they approve your application."},"after":{"kind":"paragraph","text":"The council may pay the contractor directly or give you money to pass on to them. They’ll agree this with you when they approve your application."},"diff":[{"op":"same","text":"The council may pay the contractor directly or give you "},{"op":"removed","text":"a cheque"},{"op":"added","text":"money"},{"op":"same","text":" to pass on to them. They’ll agree this with you when they approve your application."}],"labels":["wording"]}
+    ],
+    "fromHash": "a6b8f4a8632534be5e9522aa75db5030463d177817b0aef272afc7ca0520504a",
+    "toHash": "b8373dde72268f903e02bd07fd00363355bb187c1bc99a99ca78055a9c0b6224"
+  }
+]

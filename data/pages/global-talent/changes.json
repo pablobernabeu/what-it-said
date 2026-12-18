@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/global-talent@2026-12-16T16:48:32Z",
+    "path": "/global-talent",
+    "title": "Apply for the Global Talent visa",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-11-14T00:17:30Z",
+    "before": "2026-12-16T16:48:32Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-10-31T17:00:58Z",
+    "publicDateAfter": "2024-10-31T17:00:58Z",
+    "labels": ["amount","date","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"added","context":["Apply from outside the UK","Proving your identity and supplying supporting documents"],"after":{"kind":"paragraph","text":"Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."},"diff":[{"op":"added","text":"Most visa application centres offer free appointments within 5 working days. In some locations you’ll need to pay £76.50 for a standard appointment. You can choose to travel to a different visa application centre with free appointments, but you’ll need to pay your own travel costs."}],"labels":["amount","date","obligation"]}
+    ],
+    "fromHash": "2808e916be6f8f696881761c994c7911d564e729d155b74e6131c2331382f422",
+    "toHash": "583c6c952afc8f398f1ab65c8762c08d052bea5c577d082f096dac7a5f500970"
+  }
+]

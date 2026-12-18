@@ -1,0 +1,98 @@
+[
+  {
+    "id": "/child-benefit@2026-12-16T16:48:23Z",
+    "path": "/child-benefit",
+    "title": "Child Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-10-12T03:51:23Z",
+    "before": "2026-12-16T16:48:23Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T11:57:33Z",
+    "publicDateAfter": "2024-11-22T11:57:33Z",
+    "labels": ["wording","link","condition","obligation"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Make a claim","Make a claim online"],"before":{"kind":"paragraph","text":"Watch this video to find out more about how to claim Child Benefit online."},"diff":[{"op":"removed","text":"Watch this video to find out more about how to claim Child Benefit online."}],"labels":["wording"]},
+      {"op":"removed","context":["Make a claim","Make a claim online"],"before":{"kind":"paragraph","text":"How to claim Child Benefit online video on YouTube.","links":[{"text":"How to claim Child Benefit online video on YouTube","href":"https://www.youtube.com/watch?v=hQq_IyWOYEM"}]},"diff":[{"op":"removed","text":"How to claim Child Benefit online video on YouTube."}],"labels":["link","wording"]},
+      {"op":"changed","context":["Make a claim","If you do not have the birth or adoption certificate"],"before":{"kind":"paragraph","text":"You can still claim without a birth or adoption certificate. This will take longer. You may be asked to send the certificate as proof, after you’ve registered."},"after":{"kind":"paragraph","text":"You can still claim without a birth or adoption certificate. This will take longer. You may be asked to post the certificate as proof after you’ve registered."},"diff":[{"op":"same","text":"You can still claim without a birth or adoption certificate. This will take longer. You may be asked to "},{"op":"removed","text":"send"},{"op":"added","text":"post"},{"op":"same","text":" the certificate as proof"},{"op":"removed","text":","},{"op":"same","text":" after you’ve registered."}],"labels":["wording"]},
+      {"op":"changed","context":["Make a claim","If you do not have the birth or adoption certificate"],"before":{"kind":"paragraph","text":"If you do not send the certificate when asked, you may need to start the claim again."},"after":{"kind":"paragraph","text":"If you do not post the certificate when asked, you may need to start the claim again."},"diff":[{"op":"same","text":"If you do not "},{"op":"removed","text":"send"},{"op":"added","text":"post"},{"op":"same","text":" the certificate when asked, you may need to start the claim again."}],"labels":["wording"]},
+      {"op":"changed","context":["Make a claim","If your child’s birth was registered outside the UK"],"before":{"kind":"paragraph","text":"You’ll need to send:"},"after":{"kind":"paragraph","text":"You’ll need to post:"},"diff":[{"op":"same","text":"You’ll need to "},{"op":"removed","text":"send"},{"op":"added","text":"post"},{"op":"same","text":":"}],"labels":["wording"]},
+      {"op":"changed","context":["Make a claim","If your child’s birth was registered outside the UK"],"before":{"kind":"paragraph","text":"If you do not have the certificate you need, make a claim now and send the certificate once you’ve got it."},"after":{"kind":"paragraph","text":"If you do not have the certificate you need, make a claim now and post the certificate once you’ve got it."},"diff":[{"op":"same","text":"If you do not have the certificate you need, make a claim now and "},{"op":"removed","text":"send"},{"op":"added","text":"post"},{"op":"same","text":" the certificate once you’ve got it."}],"labels":["wording"]},
+      {"op":"added","context":["Make a claim","If your child’s birth was registered outside the UK"],"after":{"kind":"callout","text":"There is a different way to claim Child Benefit if you or your partner are in the Armed Forces and your child’s birth was registered outside the UK.","links":[{"text":"claim Child Benefit if you or your partner are in the Armed Forces and your child’s birth was registered outside the UK","href":"/guidance/claiming-child-benefit-if-you-are-in-the-armed-forces-assigned-overseas"}]},"diff":[{"op":"added","text":"There is a different way to claim Child Benefit if you or your partner are in the Armed Forces and your child’s birth was registered outside the UK."}],"labels":["condition","link"]},
+      {"op":"moved","context":["Make a claim"],"contextBefore":["Make a claim"],"along":2,"before":{"kind":"heading","level":2,"text":"Make a claim online"},"after":{"kind":"heading","level":2,"text":"Make a claim online"},"diff":[{"op":"same","text":"Make a claim online"}],"labels":["wording"]},
+      {"op":"changed","context":["Get help with your claim","If you disagree with a decision"],"before":{"kind":"paragraph","text":"You can challenge a decision about your claim.","links":[{"text":"challenge a decision","href":"/mandatory-reconsideration"}]},"after":{"kind":"paragraph","text":"You can challenge a decision about your claim.","links":[{"text":"challenge a decision","href":"/government/publications/child-benefit-and-guardians-allowance-appeal-form"}]},"diff":[{"op":"same","text":"You can challenge a decision about your claim."}],"labels":["link"]},
+      {"op":"removed","context":["Get help with your claim","If you disagree with a decision"],"before":{"kind":"paragraph","text":"This is called asking for mandatory reconsideration."},"diff":[{"op":"removed","text":"This is called asking for mandatory reconsideration."}],"labels":["obligation"]}
+    ],
+    "fromHash": "616155f31dc708ab14590098ff436801fb786f4930a60d024cc688db003d17c4",
+    "toHash": "a59c6f5dd3d04e7e4006fd8ffe26043e0ec46541baafb1b210105ab3a5af9160"
+  },
+  {
+    "id": "/child-benefit@2026-04-17T09:40:34Z",
+    "path": "/child-benefit",
+    "title": "Child Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2026-03-15T06:25:10Z",
+    "before": "2026-04-17T09:40:34Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T11:57:33Z",
+    "publicDateAfter": "2024-11-22T11:57:33Z",
+    "labels": ["amount"],
+    "important": true,
+    "blocks": [
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"table-row","text":"Eldest or only child | £26.05"},"after":{"kind":"table-row","text":"Eldest or only child | £27.05"},"diff":[{"op":"same","text":"Eldest or only child | "},{"op":"removed","text":"£26.05"},{"op":"added","text":"£27.05"}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get"],"before":{"kind":"table-row","text":"Additional children | £17.25 per child"},"after":{"kind":"table-row","text":"Additional children | £17.90 per child"},"diff":[{"op":"same","text":"Additional children | "},{"op":"removed","text":"£17.25"},{"op":"added","text":"£17.90"},{"op":"same","text":" per child"}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","If families split up"],"before":{"kind":"paragraph","text":"If a family splits up, you get £26.05 a week for the eldest child."},"after":{"kind":"paragraph","text":"If a family splits up, you get £27.05 a week for the eldest child."},"diff":[{"op":"same","text":"If a family splits up, you get "},{"op":"removed","text":"£26.05"},{"op":"added","text":"£27.05"},{"op":"same","text":" a week for the eldest child."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","If families split up"],"before":{"kind":"paragraph","text":"someone else (for example, your ex-partner), you’ll each get £26.05 a week."},"after":{"kind":"paragraph","text":"someone else (for example, your ex-partner), you’ll each get £27.05 a week."},"diff":[{"op":"same","text":"someone else (for example, your ex-partner), you’ll each get "},{"op":"removed","text":"£26.05"},{"op":"added","text":"£27.05"},{"op":"same","text":" a week."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","If families split up"],"before":{"kind":"paragraph","text":"If you’re entitled to Child Benefit for any other children, you’ll get £17.25 for each child."},"after":{"kind":"paragraph","text":"If you’re entitled to Child Benefit for any other children, you’ll get £17.90 for each child."},"diff":[{"op":"same","text":"If you’re entitled to Child Benefit for any other children, you’ll get "},{"op":"removed","text":"£17.25"},{"op":"added","text":"£17.90"},{"op":"same","text":" for each child."}],"labels":["amount"]},
+      {"op":"changed","context":["What you'll get","If families join together"],"before":{"kind":"paragraph","text":"If you move in with a partner who also claims Child Benefit, you get £26.05 for the eldest child in the household. You get £17.25 for any younger children."},"after":{"kind":"paragraph","text":"If you move in with a partner who also claims Child Benefit, you get £27.05 for the eldest child in the household. You get £17.90 for any younger children."},"diff":[{"op":"same","text":"If you move in with a partner who also claims Child Benefit, you get "},{"op":"removed","text":"£26.05"},{"op":"added","text":"£27.05"},{"op":"same","text":" for the eldest child in the household. You get "},{"op":"removed","text":"£17.25"},{"op":"added","text":"£17.90"},{"op":"same","text":" for any younger children."}],"labels":["amount"]}
+    ],
+    "fromHash": "85ab103ff8308ca4db60aea367f9379ec1349d23f2626193db01b9a693f8e459",
+    "toHash": "616155f31dc708ab14590098ff436801fb786f4930a60d024cc688db003d17c4"
+  },
+  {
+    "id": "/child-benefit@2025-12-09T14:39:43Z",
+    "path": "/child-benefit",
+    "title": "Child Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-12-07T04:10:26Z",
+    "before": "2025-12-09T14:39:43Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T11:57:33Z",
+    "publicDateAfter": "2024-11-22T11:57:33Z",
+    "labels": ["wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["Make a claim","If your child’s birth was registered outside the UK"],"before":{"kind":"callout","text":"If your child’s only form of ID is an e-visa, we’ll check the details of this. You do not need to provide a share code."},"after":{"kind":"callout","text":"If your child’s only form of ID is an eVisa, we’ll check the details of this. You do not need to provide a share code."},"diff":[{"op":"same","text":"If your child’s only form of ID is an "},{"op":"removed","text":"e-visa"},{"op":"added","text":"eVisa"},{"op":"same","text":", we’ll check the details of this. You do not need to provide a share code."}],"labels":["wording"]}
+    ],
+    "fromHash": "80a416396284f6269b3e2a512138f606ee027ec73af714c939945433ddc94a8e",
+    "toHash": "85ab103ff8308ca4db60aea367f9379ec1349d23f2626193db01b9a693f8e459"
+  },
+  {
+    "id": "/child-benefit@2025-12-04T20:47:48Z",
+    "path": "/child-benefit",
+    "title": "Child Benefit",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "common-crawl",
+    "after": "2025-10-09T17:59:17Z",
+    "before": "2025-12-04T20:47:48Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2024-11-22T11:57:33Z",
+    "publicDateAfter": "2024-11-22T11:57:33Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["How it works","Child Benefit and protecting your State Pension"],"before":{"kind":"paragraph","text":"You’ll get National Insurance credits automatically if you claim Child Benefit and your child is under 12.","links":[{"text":"National Insurance credits","href":"/national-insurance-credits/overview"}]},"after":{"kind":"paragraph","text":"You’ll get National Insurance credits automatically if you claim Child Benefit and your child is under 12.","links":[{"text":"National Insurance credits","href":"/national-insurance-credits"}]},"diff":[{"op":"same","text":"You’ll get National Insurance credits automatically if you claim Child Benefit and your child is under 12."}],"labels":["link"]},
+      {"op":"changed","context":["What you'll get","If you’re under 16"],"before":{"kind":"paragraph","text":"You can either claim yourself or someone responsible for you can claim on your behalf. You’ll usually get more if you claim yourself.","links":[{"text":"someone responsible for you can claim on your behalf","href":"/claim-child-benefit-behalf-someone-else"}]},"after":{"kind":"paragraph","text":"You can either claim for your own child or someone responsible for you can claim for them on your behalf. You’ll usually get more if you claim yourself.","links":[{"text":"someone responsible for you can claim for them on your behalf","href":"/claim-child-benefit-behalf-someone-else"}]},"diff":[{"op":"same","text":"You can either claim "},{"op":"removed","text":"yourself "},{"op":"added","text":"for your own child "},{"op":"same","text":"or someone responsible for you can claim"},{"op":"added","text":" for them"},{"op":"same","text":" on your behalf. You’ll usually get more if you claim yourself."}],"labels":["wording"]},
+      {"op":"changed","context":["Make a claim","If you’re under 16"],"before":{"kind":"paragraph","text":"You can either claim yourself or someone responsible for you can claim on your behalf. You’ll usually get more if you claim yourself.","links":[{"text":"someone responsible for you can claim on your behalf","href":"/claim-child-benefit-behalf-someone-else"}]},"after":{"kind":"paragraph","text":"You can either claim for your own child or someone responsible for you can claim for them on your behalf. You’ll usually get more if you claim yourself.","links":[{"text":"someone responsible for you can claim for them on your behalf","href":"/claim-child-benefit-behalf-someone-else"}]},"diff":[{"op":"same","text":"You can either claim "},{"op":"removed","text":"yourself "},{"op":"added","text":"for your own child "},{"op":"same","text":"or someone responsible for you can claim"},{"op":"added","text":" for them"},{"op":"same","text":" on your behalf. You’ll usually get more if you claim yourself."}],"labels":["wording"]}
+    ],
+    "fromHash": "1eeee90b9884c5dc209b3a4aaccc02e2f9780777afb05f4aa2f13d290423c608",
+    "toHash": "80a416396284f6269b3e2a512138f606ee027ec73af714c939945433ddc94a8e"
+  }
+]

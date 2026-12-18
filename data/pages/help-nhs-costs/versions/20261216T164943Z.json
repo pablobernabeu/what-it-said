@@ -1,0 +1,25 @@
+{
+  "path": "/help-nhs-costs",
+  "title": "Get help with NHS prescriptions and health costs",
+  "documentType": "transaction",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:43Z",
+  "lastConfirmed": "2026-12-16T16:49:43Z",
+  "publicUpdatedAt": "2017-12-20T16:22:02Z",
+  "latestChangeNote": null,
+  "hash": "54b3ed3aa7d19a0df7e7c02aee64fbdb96bb63e5ef040042f076e51d4541c1ce",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Get help with NHS prescriptions and health costs"},
+    {"kind":"paragraph","text":"You might be able to get free NHS prescriptions, dental treatment, eye tests and help with other NHS costs."},
+    {"kind":"paragraph","text":"Whether you get help depends on things like:"},
+    {"kind":"list-item","text":"your age"},
+    {"kind":"list-item","text":"your income"},
+    {"kind":"list-item","text":"where you live"},
+    {"kind":"list-item","text":"if you get certain benefits"},
+    {"kind":"list-item","text":"if you’re pregnant"},
+    {"kind":"list-item","text":"if you have a medical condition"},
+    {"kind":"paragraph","text":"Use this service to check what help you could get and how to apply."},
+    {"kind":"paragraph","text":"It usually takes 5 minutes to check."},
+    {"kind":"paragraph","text":"Start now on the NHS website","links":[{"text":"Start now","href":"https://check-for-help-paying-nhs-costs.nhsbsa.nhs.uk/start"}]}
+  ]
+}

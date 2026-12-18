@@ -1,0 +1,389 @@
+{
+  "reviewed": "2026-12-16",
+  "about": "Judgements on random samples of the changes derived from Common Crawl copies.",
+  "judge": "The judgements were made by a language model, Claude Opus 5.5 (claude-opus-5-5), which had also written the extraction and the comparison. No person has checked them yet.",
+  "effort": "xhigh",
+  "verdicts": {
+    "real": "GOV.UK published a different wording or link, and the record shows it.",
+    "artefact": "The record shows a difference that GOV.UK did not publish.",
+    "doubtful": "The two source pages do not settle the matter."
+  },
+  "method": [
+    "The changes were put in random order by a seeded generator and the first 40 were taken. The second sample leaves out the changes of the first.",
+    "A program that shares no code with the extraction, apart from the decoding of entities, looked for each recorded passage in the text of its source page. The old wording was sought in the old copy and the new wording in the new one.",
+    "All recorded passages were then read in full, with both wordings side by side. Passages that stand on both pages were marked, because errors of comparison hide there.",
+    "The marks in the first sample led to the first and third remedies below. That sample was read in full with those two in place, and the reading led to the second.",
+    "For all 353 changes whose two source pages were at hand, and not only for the samples, a second program compared the words gained and lost between the pages with the words gained and lost in the record. It also looked for each of their 1,889 link addresses in the source. In 349 changes the two agreed to the word. The other 4 differ by page titles, which stand outside the compared text, and by the links 'Skip past table', which belong to the layout of GOV.UK."
+  ],
+  "limits": "The source pages were compared as a whole by program and not by eye. After the first sample more copies were read, so some changes of that sample now have a narrower interval and another name.",
+  "rounds": [
+    {
+      "round": 1,
+      "seed": 101,
+      "changesInRecord": 237,
+      "sampled": 40,
+      "passages": 936,
+      "real": 36,
+      "artefact": 4,
+      "doubtful": 0,
+      "causes": [
+        "All four were errors of comparison. The extraction from the copies showed none."
+      ],
+      "remedies": [
+        "Table rows that name different years are no longer taken for one another, unless their other cells agree.",
+        "A sentence that moves into or out of a paragraph of its own is compared as a sentence.",
+        "Headings, table rows and running text are never paired with one another, and a pair needs a likeness of 0.5 in place of 0.4."
+      ],
+      "judgements": [
+        {
+          "change": "/power-of-attorney@2026-10-05T18:39:01Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/private-renting@2026-10-12T16:54:34Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/national-insurance@2026-10-10T18:18:21Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/pension-credit@2025-11-14T23:34:41Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/graduate-visa@2026-12-16T16:48:29Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/child-benefit-16-19@2026-12-16T16:48:24Z",
+          "verdict": "artefact",
+          "note": "A sentence that only got a paragraph of its own was shown as new wording."
+        },
+        {
+          "change": "/uk-visa-sponsorship-employers@2026-12-16T16:48:41Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/self-assessment-tax-returns@2026-02-06T20:21:51Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/student-visa@2026-10-15T18:30:43Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/universal-credit@2026-04-10T17:43:49Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/attendance-allowance@2026-10-08T10:02:30Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/tax-free-childcare@2026-04-11T02:16:20Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/register-for-vat@2026-11-16T20:42:16Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/capital-gains-tax@2026-04-17T02:38:35Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/eta@2026-01-19T08:04:35Z",
+          "verdict": "artefact",
+          "note": "A sentence that only got a paragraph of its own was shown as new wording."
+        },
+        {
+          "change": "/employment-status@2026-10-17T05:38:46Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/universal-credit@2026-04-14T04:02:43Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/skilled-worker-visa@2026-10-09T05:40:05Z",
+          "verdict": "real",
+          "note": "Only link addresses changed."
+        },
+        {
+          "change": "/eta@2026-07-17T05:55:39Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/get-help-energy-bills@2026-11-12T13:50:44Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/universal-credit@2026-11-10T04:44:38Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/after-a-death@2026-11-18T21:39:05Z",
+          "verdict": "real",
+          "note": "The page was largely rewritten. Both wordings are right, but a few pairs of passages are loose."
+        },
+        {
+          "change": "/statutory-sick-pay@2026-10-11T18:05:34Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/winter-fuel-payment@2025-11-07T16:10:36Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/self-assessment-tax-returns@2026-01-23T10:36:14Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/disabled-facilities-grants@2026-09-15T15:45:51Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/self-assessment-tax-returns@2026-12-16T16:49:09Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/child-benefit-16-19@2026-10-10T09:37:35Z",
+          "verdict": "real",
+          "note": "Some passages with nothing in common were shown as one edited passage."
+        },
+        {
+          "change": "/winter-fuel-payment@2026-05-11T02:15:39Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/workplace-pensions@2026-10-16T07:04:42Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/health-care-worker-visa@2026-11-11T05:15:16Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/national-minimum-wage-rates@2026-04-18T10:15:42Z",
+          "verdict": "artefact",
+          "note": "The table rows for different years were set against each other, so the rate for April 2024 seemed to go from £11.44 to £12.21."
+        },
+        {
+          "change": "/renting-out-a-property@2026-11-11T00:16:27Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/advanced-learner-loan@2026-11-16T08:10:11Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/eta@2026-07-16T13:46:39Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/legal-aid@2026-11-18T22:06:34Z",
+          "verdict": "real",
+          "note": "Some passages with nothing in common were shown as one edited passage."
+        },
+        {
+          "change": "/student-finance@2026-04-13T18:25:01Z",
+          "verdict": "artefact",
+          "note": "A sentence that only got a paragraph of its own was shown as new wording."
+        },
+        {
+          "change": "/redundancy-your-rights@2026-11-11T07:42:08Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/leasehold-property@2026-11-09T19:18:44Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-family-visa@2025-11-19T01:45:15Z",
+          "verdict": "real"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "seed": 202,
+      "changesInRecord": 386,
+      "sampled": 40,
+      "passages": 454,
+      "real": 40,
+      "artefact": 0,
+      "doubtful": 0,
+      "causes": [],
+      "remedies": [],
+      "judgements": [
+        {
+          "change": "/state-pension@2026-01-23T19:19:14Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/faster-decision-visa-settlement@2026-11-09T15:18:27Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/overseas-domestic-worker-visa@2026-04-13T19:46:06Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/evisa@2026-11-16T07:21:41Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-visa-sponsorship-employers@2026-06-17T18:43:40Z",
+          "verdict": "real",
+          "note": "Only link addresses changed."
+        },
+        {
+          "change": "/benefit-cap@2026-09-09T22:56:17Z",
+          "verdict": "real",
+          "note": "Only a link address changed."
+        },
+        {
+          "change": "/settled-status-eu-citizens-families@2026-03-15T20:12:22Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/eta@2026-02-11T19:10:54Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/eta@2026-04-11T02:22:30Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/redundancy-your-rights@2026-02-11T00:55:02Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/student-visa@2025-11-08T00:32:17Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/evisa@2025-11-13T12:05:06Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/settled-status-eu-citizens-families@2026-04-13T15:01:56Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-family-visa@2026-04-11T08:59:37Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/life-in-the-uk-test@2025-12-06T06:06:05Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/child-maintenance-service@2025-12-16T18:19:49Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/winter-fuel-payment@2026-11-07T23:40:57Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/skilled-worker-visa@2026-06-07T06:26:50Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/state-pension@2026-02-06T23:18:17Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/biometric-residence-permits@2026-01-13T17:49:12Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-visa-sponsorship-employers@2026-03-14T16:51:42Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-family-visa@2025-11-13T17:07:42Z",
+          "verdict": "real",
+          "note": "One link on GOV.UK led to the address of an internal draft server. It stands in the source."
+        },
+        {
+          "change": "/employment-tribunals@2026-11-07T01:27:27Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/prove-right-to-work@2026-12-16T16:48:59Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/indefinite-leave-to-remain@2026-03-10T19:59:10Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/standard-visitor@2025-12-08T19:41:42Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/biometric-residence-permits@2026-12-16T16:48:31Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/national-minimum-wage-rates@2025-12-04T19:37:52Z",
+          "verdict": "real",
+          "note": "A list became a table, and the rates for April 2026 were added. The rates for April 2025 stayed the same and appear as removed and added."
+        },
+        {
+          "change": "/claim-benefits-abroad@2026-12-16T16:48:21Z",
+          "verdict": "real",
+          "note": "Only a link address changed."
+        },
+        {
+          "change": "/evisa@2026-08-07T11:36:24Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/uk-visa-sponsorship-employers@2026-04-11T08:38:31Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/whistleblowing@2026-12-16T16:48:58Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/health-care-worker-visa@2026-12-16T16:48:28Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/help-with-childcare-costs@2025-12-05T11:12:56Z",
+          "verdict": "real",
+          "note": "The title of the page changed. It is listed twice because the only part of the guide has the same title."
+        },
+        {
+          "change": "/tax-free-childcare@2026-10-17T03:10:57Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/employment-status@2026-04-18T04:38:41Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/self-assessment-tax-returns@2025-12-08T08:10:43Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/pension-credit@2026-04-14T03:38:41Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/schools-admissions@2026-11-16T10:04:28Z",
+          "verdict": "real"
+        },
+        {
+          "change": "/overseas-domestic-worker-visa@2025-12-05T08:02:21Z",
+          "verdict": "real"
+        }
+      ]
+    }
+  ]
+}

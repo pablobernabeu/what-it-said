@@ -1,0 +1,27 @@
+{
+  "path": "/check-childcare-funding",
+  "title": "Check if you are eligible for childcare funding",
+  "documentType": "answer",
+  "source": "govuk-content-api",
+  "seen": "2026-12-16T16:49:38Z",
+  "lastConfirmed": "2026-12-16T16:49:38Z",
+  "publicUpdatedAt": "2016-08-26T08:04:27Z",
+  "latestChangeNote": null,
+  "hash": "7bcaad82d252c174002b27cf45c9f60f13786bee1a136ffa84c84e6bd43efb49",
+  "blocks": [
+    {"kind":"heading","level":1,"text":"Check if you are eligible for childcare funding"},
+    {"kind":"paragraph","text":"Use this service to check what support with childcare costs you could get if you live in England."},
+    {"kind":"callout","text":"There’s a different service to check what help with childcare costs you can get if you’re in Scotland, Wales or Northern Ireland.","links":[{"text":"check what help with childcare costs you can get if you’re in Scotland, Wales or Northern Ireland","href":"https://www.tax.service.gov.uk/childcare-calc/"}]},
+    {"kind":"paragraph","text":"This includes:"},
+    {"kind":"list-item","text":"free childcare for children between 9 months and 4 years old"},
+    {"kind":"list-item","text":"help with childcare costs for children up to 16 years old"},
+    {"kind":"paragraph","text":"Start now","links":[{"text":"Start now","href":"https://check-if-you-are-eligible-for-childcare-funding.service.gov.uk/"}]},
+    {"kind":"heading","level":2,"text":"Before you start"},
+    {"kind":"paragraph","text":"Do not use this service if the child:"},
+    {"kind":"list-item","text":"lives with you less than half of the time"},
+    {"kind":"list-item","text":"is in local authority or foster care - contact the social worker or fostering service for information about help with childcare costs"},
+    {"kind":"paragraph","text":"This is not an application for childcare support."},
+    {"kind":"heading","level":2,"text":"If you need more help"},
+    {"kind":"paragraph","text":"You can also find out what childcare support is available to you by contacting your local council.","links":[{"text":"your local council","href":"/find-local-council"}]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "base_path": "/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+ "title": "Home Office immigration and nationality fees, 8 October 2026",
+ "description": null,
+ "document_type": "html_publication",
+ "schema_name": "html_publication",
+ "public_updated_at": "2026-09-10T16:15:37+01:00",
+ "details": {
+  "body": "<div class=\"govspeak\"><h2 id=\"visas-and-applications-made-outside-the-uk\">1. Visas and applications made outside the UK</h2>\n\n<table>\n  <thead>\n    <tr>\n      <th scope=\"col\">Fees category</th>\n      <th scope=\"col\">Current fee</th>\n      <th scope=\"col\">Fee from 8 October 2026</th>\n      <th scope=\"col\">Fee change</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\">Visit visa – short up to 6 months</th>\n      <td>£135</td>\n      <td>£135</td>\n      <td>£0</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Visit visa – long up to 2 years  <sup id=\"fnref:1\"><a href=\"#fn:1\" class=\"footnote\" rel=\"footnote\" role=\"doc-noteref\">[footnote 1]</a></sup>\n</th>\n      <td>£506</td>\n      <td>£506</td>\n      <td>£0</td>\n    </tr></tbody></table>\n<div class=\"footnotes\" role=\"doc-endnotes\">\n  <ol>\n    <li id=\"fn:1\">\n      <p>Application fee of £135 where the applicant is a Chinese national applying in mainland China under the Chinese visa scheme. <a href=\"#fnref:1\" class=\"reversefootnote\" role=\"doc-backlink\" aria-label=\"go to where this is referenced\">↩</a></p>\n    </li></ol></div></div>"
+ }
+}
