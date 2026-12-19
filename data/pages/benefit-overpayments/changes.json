@@ -1,0 +1,31 @@
+[
+  {
+    "id": "/benefit-overpayments@2026-12-19T10:54:03Z",
+    "path": "/benefit-overpayments",
+    "title": "Benefit overpayments",
+    "topic": "benefits",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-18T11:29:01Z",
+    "before": "2026-12-19T10:54:03Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-23T16:16:40Z",
+    "publicDateAfter": "2015-01-23T16:16:40Z",
+    "labels": ["obligation","condition","negation","date","link"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"before":{"kind":"paragraph","text":"If you do not contact the team or if you do not follow your repayment plan, the team will submit a claim against you to HM Courts and Tribunals Service (HMCTS). The team will add extra costs to the money you owe."},"diff":[{"op":"removed","text":"If you do not contact the team or if you do not follow your repayment plan, the team will submit a claim against you to HM Courts and Tribunals Service (HMCTS). The team will add extra costs to the money you owe."}],"labels":["obligation","condition","negation"]},
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"before":{"kind":"paragraph","text":"You’ll then need to repay all the money you owe within 6 months or the team will apply for a county court judgment.","links":[{"text":"county court judgment","href":"/county-court-judgments-ccj-for-debt"}]},"diff":[{"op":"removed","text":"You’ll then need to repay all the money you owe within 6 months or the team will apply for a county court judgment."}],"labels":["date","obligation","link"]},
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"before":{"kind":"paragraph","text":"If you get a county court judgment:"},"diff":[{"op":"removed","text":"If you get a county court judgment:"}],"labels":["condition"]},
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"lead":"If you get a county court judgment:","before":{"kind":"list-item","text":"the court will add more costs to the money you owe"},"diff":[{"op":"removed","text":"the court will add more costs to the money you owe"}],"labels":["obligation"]},
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"lead":"If you get a county court judgment:","before":{"kind":"list-item","text":"your credit score will be affected for up to 6 years"},"diff":[{"op":"removed","text":"your credit score will be affected for up to 6 years"}],"labels":["date","obligation"]},
+      {"op":"removed","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"before":{"kind":"paragraph","text":"The DWP Debt Enforcement Team may also take further action, like taking money directly from your wages."},"diff":[{"op":"removed","text":"The DWP Debt Enforcement Team may also take further action, like taking money directly from your wages."}],"labels":["obligation"]},
+      {"op":"added","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"after":{"kind":"paragraph","text":"If you do not contact the team or if you do not follow your repayment plan, the Debt Management team may take further action. This could include:"},"diff":[{"op":"added","text":"If you do not contact the team or if you do not follow your repayment plan, the Debt Management team may take further action. This could include:"}],"labels":["obligation","condition","negation"]},
+      {"op":"added","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"lead":"This could include:","after":{"kind":"list-item","text":"recovering the money you owe directly from your bank or building society account - this can be done without your permission"},"diff":[{"op":"added","text":"recovering the money you owe directly from your bank or building society account - this can be done without your permission"}],"labels":["obligation","negation"]},
+      {"op":"added","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"lead":"This could include:","after":{"kind":"list-item","text":"applying to the court to disqualify you from driving"},"diff":[{"op":"added","text":"applying to the court to disqualify you from driving"}],"labels":["condition"]},
+      {"op":"added","context":["How to make a repayment","If your case is passed to the DWP Debt Enforcement Team"],"lead":"This could include:","after":{"kind":"list-item","text":"recovering the money from future benefits or State Pension you get"},"diff":[{"op":"added","text":"recovering the money from future benefits or State Pension you get"}],"labels":["condition"]}
+    ],
+    "fromHash": "63e3a207dea15fdbbc9a6703609696713279a6888a71c027fddd91750acf77d8",
+    "toHash": "457874b2e52ba7164c40fcf365e6c61919602162c74436337a3319a4210d1994"
+  }
+]
