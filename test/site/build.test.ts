@@ -152,12 +152,30 @@ test('the main feed holds daily changes, and those from Common Crawl have a feed
 
 test('the site says what readers can see of a date, and marks only a date that they saw stand still', () => {
   const [unseen, seen] = [read('page/example-benefit/'), read('page/guidance/example-fees/')];
-  assert.match(unseen, /<p class="standing-date">In GOV\.UK’s data, the last major update was still 6 November 2024\. The page shows no date\.<\/p>/);
+  assert.match(unseen, /<p class="standing-date">In GOV\.UK’s data, the date of the last major update was 6 November 2024 before and after\. The page shows no date\.<\/p>/);
   assert.match(unseen, /6 November 2024 <span class="quiet-note">\(not shown on the page\)/);
   assert.doesNotMatch(unseen, /unmoved/);
   assert.match(seen, /<p class="standing-date unmoved">The date shown on the page stayed at 6 November 2024\.<\/p>/);
   assert.match(text('page/guidance/paying-the-wage/overview/'), /6 November 2024 \(the page shows another date\)/);
   for (const name of pages()) assert.doesNotMatch(read(name), /public date/i, name);
+});
+
+test('no page says that GOV.UK did not record an edit as major, since its date cannot show that', () => {
+  for (const name of pages()) assert.doesNotMatch(read(name), /last major update was still|did not record it as a major|recorded none of them as a major|published as minor, and nothing more/, name);
+  assert.match(text('week/2026-12-07/'), /Neither GOV\.UK’s date of the last major update nor its change history moved with any of them\./);
+});
+
+test('a note of GOV.UK’s dated between two readings stands beside the change, in the feed and in the downloads', () => {
+  const note = /<p class="standing-date govuk-note">GOV\.UK’s note of 6 April 2026: <q>Rates for 2026 to 2027 added\.<\/q><\/p>/;
+  assert.match(read('page/example-benefit/'), note);
+  assert.match(read('topic/benefits/'), note);
+  assert.match(read('archived/feed.xml'), /GOV\.UK’s note of 6 April 2026: &lt;q&gt;Rates for 2026 to 2027 added\./);
+  // Only the change from the copy to the daily record spans the date of the note.
+  assert.equal(read('page/example-benefit/').match(/govuk-note/g)?.length, 1);
+  const { changes } = JSON.parse(read('data/changes.json')) as { changes: { id: string; notesBetween: unknown[] }[] };
+  assert.deepEqual(changes.find(({ id }) => id === '/example-benefit@2026-12-08T05:17:00Z')?.notesBetween, [{ date: '2026-04-06T09:30:00Z', note: 'Rates for 2026 to 2027 added.' }]);
+  assert.match(read('data/changes.csv'), /,2026-04-06T09:30:00Z \| Rates for 2026 to 2027 added\.,/);
+  assert.match(text('methods/'), /and since 12 December 2026 every note of the history that it reads\./);
 });
 
 test('a change is placed more closely where GOV.UK says when it last sent the page out', () => {

@@ -65,7 +65,8 @@ function writePage(store: Store, path: string, topic: TopicId, name: string, wor
 }
 
 /**
- * Six pages: one with an archived copy and a daily change, one with markup in
+ * Six pages: one with an archived copy, a note of GOV.UK's between it and the
+ * daily record, and a daily change, one with markup in
  * its words, one withdrawn that two sources hold with the same text, one that
  * swings between two wordings, one that shows its date, and one section of a
  * manual with a change that is held back.
@@ -105,6 +106,8 @@ export function exampleStore(): Store {
       { seen: '2026-12-12T05:17:00Z', held: true, documentType: 'manual_section', blocks: [title('Pay for sleep-in shifts'), paragraph('You must pay workers. Template fault £99.')] },
     ]),
   ];
+  // The whole history of Example Benefit, read on 12 December: one note inside the interval between the copy and the first daily reading.
+  store.writeNotes('/example-benefit', [{ date: '2026-04-06T09:30:00Z', note: 'Rates for 2026 to 2027 added.', firstSeen: '2026-12-12T05:17:00Z' }]);
   for (const date of ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-12']) {
     store.writeRun({ date, started: `${date}T05:17:00Z`, finished: `${date}T05:20:00Z`, checked: states.length, changed: [], failed: [] });
   }

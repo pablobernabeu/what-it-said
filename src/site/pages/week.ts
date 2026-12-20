@@ -6,7 +6,7 @@ import type { Html } from '../html.ts';
 import { linker, renderPage } from '../layout.ts';
 import type { Frame, PageMeta } from '../layout.ts';
 import { minorSwitch, renderLedger } from '../ledger.ts';
-import { dateExplanation } from '../major-update.ts';
+import { dateExplanation, isNoted } from '../major-update.ts';
 import { weekAddress } from '../paths.ts';
 import type { SiteRecord, Week } from '../record.ts';
 import { capital, countInWords, list } from '../words.ts';
@@ -18,15 +18,16 @@ const spanOf = (week: Week): string => datePair(week.monday, week.sunday).replac
 function account({ changes, days }: Week): Html {
   const pages = new Set(changes.map((entry) => entry.page.address)).size;
   const important = changes.filter((entry) => entry.shown);
-  const recorded = important.filter((entry) => entry.change.publicDateMoved === 'yes').length;
+  // Only what GOV.UK's data show. An unmoved date does not show that an edit was published as minor.
+  const noted = important.filter(isNoted).length;
   const missed = days.filter((one) => one.run === undefined).map((one) => longDate(one.day));
   const weighty = important.length === 1 ? 'One change was more than a minor edit' : `${capital(countInWords(important.length, 'change'))} were more than minor edits`;
   const major =
-    recorded === 0
-      ? important.length === 1 ? 'GOV.UK did not record it as a major update.' : 'GOV.UK recorded none of them as a major update.'
-      : recorded === important.length
-        ? `GOV.UK recorded ${important.length === 1 ? 'it' : 'all of them'} as ${important.length === 1 ? 'a major update' : 'major updates'}.`
-        : `GOV.UK recorded ${countInWords(recorded, 'of them', 'of them')} as ${recorded === 1 ? 'a major update' : 'major updates'}.`;
+    noted === 0
+      ? `Neither GOV.UK’s date of the last major update nor its change history moved with ${important.length === 1 ? 'it' : 'any of them'}.`
+      : `GOV.UK’s date of the last major update or its change history moved with ${
+          noted === important.length ? (important.length === 1 ? 'it' : 'all of them') : countInWords(noted, 'of them', 'of them')
+        }.`;
   const found =
     changes.length === 0
       ? 'No change of wording was found.'

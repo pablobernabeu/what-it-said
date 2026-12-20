@@ -56,6 +56,25 @@ export interface WarcPlace {
   length: number;
 }
 
+/** One entry of the change history that GOV.UK keeps for a page. */
+export interface ChangeNote {
+  /** The date that GOV.UK gives the note, ISO 8601 in UTC. */
+  date: string;
+  note: string;
+}
+
+/**
+ * An entry of GOV.UK's change history as the record keeps it, in
+ * `data/pages/<page>/notes.json`. A note stays in the record after GOV.UK has
+ * removed or reworded it.
+ */
+export interface KeptNote extends ChangeNote {
+  /** The first reading whose change history held the note. */
+  firstSeen: string;
+  /** The first reading whose change history no longer held it. */
+  goneBy?: string;
+}
+
 export interface PageVersion {
   path: string;
   title: string;
@@ -67,11 +86,12 @@ export interface PageVersion {
   lastConfirmed: string;
   /**
    * The last major update in GOV.UK's data. Most kinds of page do not show it
-   * to readers: see `dateShown` in `src/document-types.ts`.
+   * to readers: see `dateShown` in `src/document-types.ts`. On guides it does
+   * not always move when a note is added to the change history.
    */
   publicUpdatedAt: string | null;
-  /** The newest entry of the page's own change history, where it has one. */
-  latestChangeNote: { date: string; note: string } | null;
+  /** The newest entry of the page's change history, where it has one. */
+  latestChangeNote: ChangeNote | null;
   /**
    * When GOV.UK had last sent the page out, for any reason, at the moment this
    * wording was first seen. The wording is therefore no younger than this.
@@ -160,6 +180,12 @@ export interface Change {
   publicDateMoved: PublicDateMoved;
   publicDateBefore: string | null;
   publicDateAfter: string | null;
+  /**
+   * For a wording change, the newest note of the change history when that
+   * moved and the note is younger than the earlier wording. For a withdrawn
+   * page, GOV.UK's explanation. Other notes dated in the interval are not
+   * stored with the change: the site finds them in the notes of the page.
+   */
   changeNote?: string;
   labels: ChangeLabel[];
   /**

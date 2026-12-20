@@ -72,7 +72,7 @@ test('a page shows what was removed and added, with its source and dates', async
   const change = page.locator('article.change').filter({ has: page.locator('del', { hasText: '£73.90' }) }).filter({ has: page.locator('ins', { hasText: '£76.70' }) }).first();
   await expect(change).toContainText(/Between \d+ \w+( \d{4})? and \d+ \w+ 2026/);
   await expect(change).toContainText(/Copies from Common Crawl/);
-  await expect(change).toContainText(/In GOV\.UK’s data, the last major update was still .*The page shows no date\./);
+  await expect(change).toContainText(/In GOV\.UK’s data, the date of the last major update was .* before and after\. The page shows no date\./);
   const row = change.getByRole('row', { name: /Daily living part/ });
   await expect(row.locator('del').first()).toHaveText('£73.90');
   await expect(row.locator('ins').first()).toHaveText('£76.70');

@@ -4,6 +4,16 @@ All notable changes to What It Said are recorded in this file. The format follow
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
+### Added
+
+- A blind check of the label sample: `node scripts/blind-check.ts` writes a page on which a person answers the reader's question for each of the 100 passages, by keyboard and without seeing what the rules or the model reader said, and `node scripts/blind-score.ts` compares the answers with both, in the measures of `docs/LABELS.md`.
+
+### Changed
+
+- The site no longer implies that an edit was published as minor when GOV.UK's date of the last major update stood still, since on guides that date does not always move when a note is added. Each change now quotes the notes of GOV.UK's change history that are dated between its two readings, and the daily capture keeps each page's whole change history in `data/pages/<page>/notes.json`.
+
 ## [0.1.0] - 2026-12-18
 
 The first public release.
@@ -20,5 +30,6 @@ The first public release.
 - Downloads of the changes as CSV and JSON and of a list of the recorded wordings as CSV, with the label sample.
 - GitHub issues that open when the capture or the build fails, or when many pages cannot be read, and close after the next good run.
 
-[Unreleased]: https://github.com/pablobernabeu/what-it-said/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/pablobernabeu/what-it-said/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/pablobernabeu/what-it-said/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/pablobernabeu/what-it-said/releases/tag/v0.1.0

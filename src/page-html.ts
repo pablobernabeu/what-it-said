@@ -116,6 +116,8 @@ export function extractWebPage(html: string): ExtractedPage {
     documentType,
     publicUpdatedAt: utc(meta(html, 'govuk:public-updated-at')),
     latestChangeNote: latestNote(main),
+    // The whole history is kept from the daily readings only. The back-fill stores versions and no notes.
+    changeHistory: null,
     sentOutAt: utc(meta(html, 'govuk:updated-at')),
     blocks: [{ kind: 'heading', text: collapse(title), level: 1 }, ...text],
   };

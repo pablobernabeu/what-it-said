@@ -8,6 +8,7 @@ The dates, labels and summaries that the record adds are by Pablo Bernabeu, unde
 |---|---|
 | `index.json` | One line for each page: title, topic, status, dates and counts |
 | `pages/<page>/versions/<time>.json` | One recorded wording: text blocks, dates and source |
+| `pages/<page>/notes.json` | GOV.UK's change history of the page as the capture has read it, one note to a line, with the reading that first held each note. Kept from the first daily check of version 0.2.0 |
 | `pages/<page>/changes.json` | The changes of that page, newest first |
 | `runs/<date>.json` | The log of each daily check: pages read, changed, held back and failed |
 

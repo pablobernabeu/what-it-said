@@ -12,7 +12,7 @@
 
 import { htmlToBlocks, normaliseHref, collapse } from './html.ts';
 import type { ContentItem } from './fetch.ts';
-import type { PageVersion, TextBlock } from './types.ts';
+import type { ChangeNote, PageVersion, TextBlock } from './types.ts';
 
 /**
  * Raise this number whenever a change to the rules here or in `html.ts` alters
@@ -28,6 +28,11 @@ export interface ExtractedPage {
   documentType: string;
   publicUpdatedAt: string | null;
   latestChangeNote: PageVersion['latestChangeNote'];
+  /**
+   * Every entry of the page's change history, newest first. Null where the
+   * entry has no history at all, as distinct from an empty one.
+   */
+  changeHistory: ChangeNote[] | null;
   /** When GOV.UK last sent the page out, for whatever reason. */
   sentOutAt: string | null;
   blocks: TextBlock[];
@@ -207,23 +212,37 @@ export function utc(date: string | null | undefined): string | null {
   return Number.isNaN(time) ? null : new Date(time).toISOString().replace('.000Z', 'Z');
 }
 
-function latestNote(details: Record<string, unknown>): PageVersion['latestChangeNote'] {
-  const notes = asList(details.change_history)
+/**
+ * The change history in `details.change_history`, newest first. Notes that
+ * share a date keep the order of the source, so that the newest note stays the
+ * one that earlier readings stored.
+ */
+function changeHistory(details: Record<string, unknown>): ChangeNote[] | null {
+  if (!Array.isArray(details.change_history)) return null;
+  const seen = new Set<string>();
+  return asList(details.change_history)
     .map((entry) => ({ date: utc(asText(entry.public_timestamp)) ?? '', note: collapse(asText(entry.note)) }))
     .filter((entry) => entry.date !== '')
-    .sort((a, b) => b.date.localeCompare(a.date));
-  return notes[0] ?? null;
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .filter((entry) => {
+      const key = JSON.stringify([entry.date, entry.note]);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
 }
 
 export function extractPage(item: ContentItem): ExtractedPage {
   const text = body(item);
   if (text.length === 0) throw new ExtractError('no text found');
   const title = collapse(item.title);
+  const history = changeHistory(item.details);
   return {
     title,
     documentType: item.document_type,
     publicUpdatedAt: utc(item.public_updated_at),
-    latestChangeNote: latestNote(item.details),
+    latestChangeNote: history?.[0] ?? null,
+    changeHistory: history,
     sentOutAt: utc(item.updated_at),
     // The title opens the text, so that a new title is a recorded change.
     blocks: [{ kind: 'heading', text: title, level: 1 }, ...text],

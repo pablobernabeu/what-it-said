@@ -49,7 +49,7 @@ export function homePage(frame: Frame, record: SiteRecord): string {
   const meta: PageMeta = {
     address: '',
     title: 'a dated record of the wording of GOV.UK guidance',
-    description: 'An unofficial, independent record of wording changes on the main guidance pages of GOV.UK, with the text before and after, the dates, and what GOV.UK recorded as a major update.',
+    description: 'An unofficial, independent record of wording changes on the main guidance pages of GOV.UK, with the text before and after, the dates, and GOV.UK’s own date of the last major update and change notes.',
     section: 'latest',
     feed: { address: 'feed.xml', title: 'What It Said: changes found by the daily checks' },
     quotes: true,
@@ -60,7 +60,7 @@ export function homePage(frame: Frame, record: SiteRecord): string {
   const main = html`<section class="opening">
 <h1>What did the guidance say on the day?</h1>
 <div class="opening-text">
-<p class="lede">What It Said is an unofficial and independent record of the wording of ${pages.length} guidance pages on GOV.UK. It notes what was removed, what was added and when, and whether GOV.UK recorded the edit as a major update.</p>
+<p class="lede">What It Said is an unofficial and independent record of the wording of ${pages.length} guidance pages on GOV.UK. It notes what was removed, what was added and when, beside GOV.UK’s own date of the last major update and the notes of its change history.</p>
 <p class="last-check">Last check: ${longDate(lastCheck.finished)} at ${clock(lastCheck.finished)}, with ${lastCheck.checked} of ${count(lastCheck.checked + lastCheck.failed.length, 'page')} read.</p>
 ${heldNotice(held)}</div>
 <div class="opening-search">

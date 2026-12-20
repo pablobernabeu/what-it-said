@@ -8,13 +8,13 @@ The record is for advisers on benefits, housing, immigration and employment, and
 
 ## Purpose
 
-GOV.UK keeps a date of the last major update for every page, but shows it on few kinds of page. An editor can publish an edit as minor, which leaves that date and the page's own list of changes as they were. The record joins two facts for each change: how the wording read before and after, and whether GOV.UK's date or the page's list of changes moved with it.
+GOV.UK keeps a date of the last major update for every page, but shows it on few kinds of page. An editor can publish an edit as minor, which leaves that date and the page's change history as they were. The record joins two facts for each change: how the wording read before and after, and what GOV.UK's date and change history showed beside it.
 
 ## Rules of wording
 
 Five rules govern what the site says and what it covers.
 
-1. Say 'the wording changed and the date of the last major update did not'. Never say silent, secret, hidden, stealth or unannounced, since a minor edit is a choice that GOV.UK's editors are allowed to make.
+1. Say what GOV.UK's data show, such as 'the date of the last major update was 17 March 2015 before and after', and never that an edit was published as minor, since on guides that date does not always move when a note is added. Never say silent, secret, hidden, stealth or unannounced, since a minor edit is a choice that GOV.UK's editors are allowed to make.
 2. The site is unofficial, says so on every page, uses no crest and does not imitate GOV.UK's design.
 3. It is a record and not certified evidence. Each page links to the live page and to the UK Government Web Archive, the official archive that The National Archives keeps.
 4. Pages that mainly name individuals are out of scope.
@@ -30,7 +30,7 @@ A scheduled GitHub Action, `.github/workflows/capture.yml`, starts at 05:23 UTC 
 
 The capture reads each page from the GOV.UK Content API, `https://www.gov.uk/api/content/<path>`, under the Open Government Licence v3.0. It needs no key. Requests start at least 350 milliseconds apart, so there are fewer than three a second, and the user agent names the project and no person. A page that fails is asked again after 2 and 8 seconds. After five failures the source is taken to be unwell, and the remaining pages get one attempt each. Pages that failed or seemed to be gone are read again at the end of the run. Any that still fail are tried twice more, after pauses of 2 and 5 minutes. Reading stops after 20 minutes, so that everything read can still be stored and pushed before GitHub stops the job at 40 minutes.
 
-The text is taken from the structured content of each page and not from the layout of the web page. That content is made of the parts of a guide, the body of an answer, the sections of a manual or the fields of a transaction. It becomes a list of blocks (parts, headings, paragraphs, list items, table rows and call-outs), with the text and address of every link. A new version is stored only when the text or a link changes. A run log is written every day, also when nothing changed, so that a missed day can be seen. A page that is withdrawn, redirected, removed or restored is an event in its own right.
+Beside the text, the capture keeps GOV.UK's date of the last major update and the page's change history, which the section on major and minor updates describes. The text is taken from the structured content of each page and not from the layout of the web page. That content is made of the parts of a guide, the body of an answer, the sections of a manual or the fields of a transaction. It becomes a list of blocks (parts, headings, paragraphs, list items, table rows and call-outs), with the text and address of every link. A new version is stored only when the text or a link changes. A run log is written every day, also when nothing changed, so that a missed day can be seen. A page that is withdrawn, redirected, removed or restored is an event in its own right.
 
 When the run has stored its record, the workflow commits `data/` under the author's name, pushes it and asks the site to be built again. If the push fails three times, the day is kept on a branch of its own, since a day cannot be read again.
 
@@ -58,9 +58,21 @@ Two random samples of 40 back-filled changes were judged against their source pa
 
 ## GOV.UK's major and minor updates
 
-In GOV.UK's publishing system, an editor marks each edit as major or minor. A major update sets `public_updated_at` to the time of publishing and can carry a change note, which enters the page's own list of changes and goes to people who subscribe to alerts. A minor update, meant for corrections such as a typing error, leaves the date and the list as they were. The [Inside GOV.UK blog](https://insidegovuk.blog.gov.uk/2013/09/09/when-should-you-add-change-notes/) explains the rule to editors, and the [documentation of the Publishing API](https://docs.publishing.service.gov.uk/repos/publishing-api/api.html) describes the fields.
+In GOV.UK's publishing system, an editor marks each edit as major or minor. A major update is meant to set `public_updated_at` to the time of publishing and can carry a change note, which enters the page's change history (`details.change_history` in the Content API) and goes to people who subscribe to alerts. A minor update, meant for corrections such as a typing error, leaves the date and the history as they were. The [Inside GOV.UK blog](https://insidegovuk.blog.gov.uk/2013/09/09/when-should-you-add-change-notes/) explains the rule to editors, and the [documentation of the Publishing API](https://docs.publishing.service.gov.uk/repos/publishing-api/api.html) describes the fields.
 
-Detailed guides, guidance, policy papers and HTML publications show that date to readers. Guides, answers, transactions and most other kinds do not. Of the 330 pages in the record, 292 show no date, 34 show the date of the last major update and 4 show a date of another kind (`src/document-types.ts`). The site therefore writes 'last major update, in GOV.UK's data' and never 'the date on the page' for these. Only on pages that show the date does it say that the date shown stayed the same. An unchanged date means that the edit was published as minor, and nothing more.
+Detailed guides, guidance, policy papers and HTML publications show that date to readers. Guides, answers, transactions and most other kinds do not. Of the 330 pages in the record, 292 show no date, 34 show the date of the last major update and 4 show a date of another kind (`src/document-types.ts`). The site therefore writes 'last major update, in GOV.UK's data' and never 'the date on the page' for these. Only on pages that show the date does it say that the date shown stayed the same.
+
+On guides, the date is not a reliable mark of a major update. GOV.UK's Content API, as read on 19 December 2026, gave 17 March 2015 as the last major update of `/state-pension`, while the change history of the same page held a note timed 23:01 UTC on 5 April 2026, which is 6 April in London. It describes the very edit that the record holds between two copies of March and April 2026: 'The full basic State Pension rate has changed from £176.45 per week to £184.90 per week.' `/deferring-state-pension` gave 8 November 2024, with two notes of the same moment in April 2026. The web pages of guides do not show their change history either. An unchanged date therefore does not show that an edit was published as minor, and the site never says so. Each change carries only what GOV.UK's data show: the date before and after, and the notes of the change history that are dated between the two readings. The weekly summaries count the changes with which the date or the history moved. The square mark stands only where readers saw a date that stayed the same and the record holds no note from between the readings.
+
+### Notes of the change history
+
+The record holds GOV.UK's notes in three places. Each version keeps the newest note as it stood when the wording was first seen and, under `closing`, as it stood when the wording was replaced. The index keeps the newest note of the latest reading. From the first daily capture of version 0.2.0, the capture also keeps each page's whole change history in `data/pages/<page>/notes.json`, one note to a line, with the reading that first held it (`firstSeen`). A note that GOV.UK removes or rewords stays in the file, and `goneBy` names the first reading without it. A note that comes back loses that mark, so that one faulty response of the API does not mark the history for good. An entry of the Content API with no history at all leaves the file as it was, and a page whose history never held a note has no file.
+
+The file is written only when the history changes, so a quiet day leaves it alone. It touches no version and no change, and so it moves no address of a wording. Readings made before the file existed have none, and the site works without it. The back-fill writes no such file. It keeps the newest note that a copy shows in its version, as before, and the web pages of guides show none.
+
+The site gathers the notes from all three places and puts beside each change those dated after the earlier wording was last seen and no later than the new one was first seen (`notesBetween` in `src/site/record.ts`). Notes are not stored with the changes, so a rebuild derives the same changes as before, and a note read today can stand beside a change between two copies of months ago. Over such an interval a note may belong to an edit other than the one shown, and the site quotes it with its own date. The downloads carry the same notes, in `notes_between` and `notesBetween`. With the whole history as it stood on 19 December 2026, the change of the employers' rates between March and November 2026 would have four notes beside it, where the newest notes alone give one.
+
+The record does not yet read the publication to which an HTML publication belongs, which holds the change history of such pages. Their notes are therefore missing, as for the change to Family court fees (EX50) found on 18 December 2026. Reading them would need a second request for each such page, and a rule to tell notes about the page from notes about the other documents of the same publication.
 
 ## Data
 
@@ -72,6 +84,7 @@ The record is kept in plain JSON files, which Git versions and anybody can read.
 | `data/index.json` | One entry for each page: title, topic, status, dates and counts, and the ids of discarded changes |
 | `data/pages/<page>/versions/<time>.json` | One recorded wording: its blocks, GOV.UK's dates, the source, the checksum and, for a copy, where it lies in Common Crawl |
 | `data/pages/<page>/changes.json` | The changes of the page, newest first, each with its passages and labels |
+| `data/pages/<page>/notes.json` | GOV.UK's change history of the page as the capture has read it since the first capture of version 0.2.0, newest first, one note to a line |
 | `data/runs/<date>.json` | The log of each day's check: its times, the number of pages read, and the pages that changed, were held back, were discarded or failed |
 | `dist/data/` | The downloads that the build writes: the changes as CSV and JSON, a list of the recorded wordings as CSV, and the label sample |
 

@@ -20,7 +20,7 @@ import type { ContentItem, PageResult } from './fetch.ts';
 import { acrossRuleChange, countChanges, wordingChange } from './history.ts';
 import { plainText } from './html.ts';
 import { rebuildPage } from './rebuild.ts';
-import { Store, closeVersion, readPages, timestamp } from './store.ts';
+import { Store, closeVersion, keepNotes, readPages, timestamp } from './store.ts';
 import type { PageState, PageStatus, RecordIndex, StoredChange, StoredVersion } from './store.ts';
 import type { PageConfig, RunLog } from './types.ts';
 
@@ -271,6 +271,8 @@ function record(store: Store, reading: Reading, known: PageState | undefined, ru
   } catch (error) {
     return { reason: error instanceof Error ? error.message : String(error) };
   }
+  // The whole history, because a later reading can hold the note of an edit that an earlier interval covered.
+  if (extracted.changeHistory) store.writeNotes(page.path, keepNotes(store.readNotes(page.path), extracted.changeHistory, at));
   const version = toVersion(page.path, extracted, at);
   if (!state) {
     store.writeVersion(version);

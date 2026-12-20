@@ -389,6 +389,7 @@ footer p + p { margin-top: 0.5rem; }
   .label { padding: 0; margin-bottom: 0.15rem; color: var(--ink); font-weight: 600; }
   .rest > summary { margin-left: 0; }
   .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem 1.2rem; }
+  .facts .wide { grid-column: 1 / -1; }
   .register td, .wordings td { white-space: normal; }
   .register tbody th { min-width: 11rem; }
   .copy-grid { padding-left: 0; }

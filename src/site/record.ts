@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { FAILURE_LIMIT } from '../capture.ts';
 import { readPages, Store } from '../store.ts';
 import type { PageState, StoredChange, StoredVersion } from '../store.ts';
-import type { RunLog, Topic, TopicId } from '../types.ts';
+import type { ChangeNote, KeptNote, RunLog, Topic, TopicId } from '../types.ts';
 import { addDays, day, daysBetween, weekStart } from './dates.ts';
 import { pageAddress, versionAddresses } from './paths.ts';
 import { accountOf } from './summary.ts';
@@ -42,6 +42,8 @@ export interface PageEntry {
   changes: ChangeEntry[];
   /** Days within the daily checks on which this page was not read. */
   missed: string[];
+  /** GOV.UK's change history as far as the record kept it whole. Empty before it did. */
+  kept: KeptNote[];
 }
 
 export interface ChangeEntry {
@@ -61,7 +63,16 @@ export interface ChangeEntry {
   swings: number;
   /** A later change between the same two wordings stands for this one in every list. */
   superseded: boolean;
+  /**
+   * Notes of GOV.UK's change history that the record holds and that are dated
+   * between the two readings, oldest first. Over a long interval a note may
+   * belong to an edit other than this one.
+   */
+  notes: NoteOnRecord[];
 }
+
+/** A note of GOV.UK's change history, and when the history was first read without it, if it was. */
+export type NoteOnRecord = ChangeNote & Pick<KeptNote, 'goneBy'>;
 
 export interface Week {
   monday: string;
@@ -180,6 +191,41 @@ function linkReturns(changes: ChangeEntry[], versions: VersionEntry[]): void {
   });
 }
 
+/**
+ * Every note of GOV.UK's change history that the record holds for a page: the
+ * whole history since the record kept it, and before that the newest note that
+ * each reading stored. A daily reading of a guide can thus hold the note of an
+ * edit that falls between two archived copies, whose web pages show no notes.
+ */
+export function notesOf(kept: KeptNote[], versions: StoredVersion[], state: Pick<PageState, 'latestChangeNote'>): NoteOnRecord[] {
+  const newest = [...versions.flatMap((version) => [version.latestChangeNote, version.closing?.latestChangeNote]), state.latestChangeNote];
+  const notes = new Map<string, NoteOnRecord>();
+  for (const { date, note, goneBy } of kept) notes.set(JSON.stringify([date, note]), goneBy ? { date, note, goneBy } : { date, note });
+  for (const entry of newest) {
+    if (!entry) continue;
+    const key = JSON.stringify([entry.date, entry.note]);
+    if (!notes.has(key)) notes.set(key, { date: entry.date, note: entry.note });
+  }
+  return [...notes.values()];
+}
+
+/** How far ahead of a reading GOV.UK may date the note that the reading already holds. */
+const NOTE_AHEAD_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * The notes dated after the earlier wording was last seen and no later than the
+ * new one was first seen, oldest first. The note that the change itself names
+ * counts as well if GOV.UK dated it up to a day ahead of the reading. The limit
+ * matters because publishers reuse the words of a note: without it, a later note
+ * with the same words would stand beside an earlier change.
+ */
+export function notesBetween(notes: NoteOnRecord[], { after, before, changeNote }: Pick<StoredChange, 'after' | 'before' | 'changeNote'>): NoteOnRecord[] {
+  const aheadLimit = Date.parse(before) + NOTE_AHEAD_MS;
+  return notes
+    .filter(({ date, note }) => date > after && (date <= before || (note === changeNote && Date.parse(date) <= aheadLimit)))
+    .sort((a, b) => a.date.localeCompare(b.date) || a.note.localeCompare(b.note));
+}
+
 /** Days between the first and the last daily reading of a page that brought no text. */
 function missedDays(versions: VersionEntry[], runs: Map<string, RunLog>, path: string): string[] {
   const daily = versions.map(({ version }) => version).filter((version) => !isArchived(version));
@@ -199,6 +245,8 @@ function toPage(store: Store, state: PageState, topic: Topic, runs: Map<string, 
   const addresses = versionAddresses(state.path, versions.map((version) => version.seen));
   const changes = store.readChanges(state.path);
   const held = changes.filter((change) => change.held);
+  const kept = store.readNotes(state.path);
+  const notes = notesOf(kept, stored, state);
   const page: PageEntry = {
     state,
     title: fullTitle(state),
@@ -212,6 +260,7 @@ function toPage(store: Store, state: PageState, topic: Topic, runs: Map<string, 
     })),
     changes: [],
     missed: [],
+    kept,
   };
   page.missed = missedDays(page.versions, runs, state.path);
   page.changes = changes.filter((change) => !change.held).map((change): ChangeEntry => {
@@ -228,6 +277,8 @@ function toPage(store: Store, state: PageState, topic: Topic, runs: Map<string, 
       account: { leads: [], others: 0 },
       swings: 1,
       superseded: false,
+      // An event carries GOV.UK's explanation in its own note.
+      notes: change.kind === 'wording' ? notesBetween(notes, change) : [],
     };
   });
   page.changes.sort(byDate);

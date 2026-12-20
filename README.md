@@ -56,7 +56,7 @@ The record stays in this repository and on the site as it stands. The daily capt
 
 To cite the record as a whole:
 
-> Bernabeu, P. (2026). *What It Said* (Version 0.1.0) [Computer software]. https://pablobernabeu.github.io/what-it-said/
+> Bernabeu, P. (2026). *What It Said* (Version 0.2.0) [Computer software]. https://pablobernabeu.github.io/what-it-said/
 
 `CITATION.cff` holds the same details for reference managers. To cite one wording, use the sentence that its page gives, with its address and the day on which you opened it.
 

@@ -31,11 +31,12 @@ export const CHANGE_COLUMNS = {
   source: 'Where the earlier text comes from: ‘govuk-content-api’ for daily checks, ‘common-crawl’ for copies from Common Crawl.',
   last_seen_before: 'The last moment at which the earlier wording was seen (UTC).',
   first_seen_after: 'The first moment at which the new wording was seen (UTC). The change fell between the two.',
-  public_date_moved: '‘yes’ if GOV.UK’s date of the last major update or the page’s own list of changes moved with the words, ‘no’ if neither did, ‘unknown’ if there was nothing to compare.',
+  public_date_moved: '‘yes’ if GOV.UK’s date of the last major update or the newest note of its change history for the page moved with the words, ‘no’ if neither did, ‘unknown’ if there was nothing to compare. On guides the date does not always move when a note is added, so ‘no’ does not show that the edit was published as minor.',
   public_date_before: 'The last major update in GOV.UK’s data beside the earlier wording (UTC).',
   public_date_after: 'The last major update in GOV.UK’s data beside the new wording (UTC).',
   date_shown_to_readers: 'Whether pages of this type show that date to readers: ‘yes’, ‘no’, or ‘another’ for pages that show a date of another kind.',
-  change_note: 'GOV.UK’s own note on the change, where it wrote one.',
+  change_note: 'For a change of wording, the newest note of GOV.UK’s change history, where that note moved with the words and is dated after the earlier wording. For a withdrawn page, GOV.UK’s explanation.',
+  notes_between: 'Every note of GOV.UK’s change history that the record holds and that is dated between the two readings, one to a line, each as its date (UTC), ‘ | ’ and its words. Over a long interval a note may belong to an edit other than this one.',
   important: '‘true’ if the change is more than a minor edit, as the methods page explains.',
   returned: 'Where the change brought back an earlier wording, the moment at which that wording was first seen (UTC).',
   passage: 'Number of the passage within the change, from 1.',
@@ -74,10 +75,11 @@ export const VERSION_COLUMNS = {
 const SHOWN = { shown: 'yes', 'not-shown': 'no', 'another-date': 'another' } as const;
 
 function changeRows(entry: ChangeEntry): Cell[][] {
-  const { change, page, account, returned } = entry;
+  const { change, page, account, returned, notes } = entry;
   const common = [
     change.id, change.path, change.title, change.topic, change.kind, change.source, change.after, change.before,
-    change.publicDateMoved, change.publicDateBefore, change.publicDateAfter, SHOWN[shownOn(entry)], change.changeNote, change.important || change.kind !== 'wording', returned?.version.seen,
+    change.publicDateMoved, change.publicDateBefore, change.publicDateAfter, SHOWN[shownOn(entry)], change.changeNote,
+    notes.map(({ date, note }) => `${date} | ${note}`).join('\n'), change.important || change.kind !== 'wording', returned?.version.seen,
   ];
   const closing = [plainSummary(change, account), absolute(`${page.address}#${changeAnchor(change.id)}`)];
   if (change.blocks.length === 0) return [[...common, ...Array<Cell>(10).fill(''), ...closing]];
@@ -93,11 +95,12 @@ export function changesCsv({ changes }: SiteRecord): string {
 /** The same changes as JSON, with the links of each passage, which the table leaves out. */
 export function changesJson({ changes, lastCheck }: SiteRecord): string {
   const entries = changes.map((entry) => {
-    const { change, page, account, returned } = entry;
+    const { change, page, account, returned, notes } = entry;
     const { blocks, id, ...rest } = change;
     return JSON.stringify({
       id,
       ...rest,
+      notesBetween: notes,
       dateShownToReaders: SHOWN[shownOn(entry)],
       returned: returned?.version.seen,
       summary: plainSummary(change, account),

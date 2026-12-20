@@ -4,14 +4,16 @@
  * Files are laid out for people who read their history: one block of text per
  * line, keys in a fixed order. A quiet day touches only the index and that
  * day's run log. The file of a version is written when the wording is first
- * seen and once more when the wording is replaced, to close its dates.
+ * seen and once more when the wording is replaced, to close its dates. The
+ * notes of a page are written when GOV.UK's change history gains, loses or
+ * rewords an entry.
  */
 
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Change, PagesFile, PageVersion, RunLog, TextBlock, TopicId } from './types.ts';
+import type { Change, ChangeNote, KeptNote, PagesFile, PageVersion, RunLog, TextBlock, TopicId } from './types.ts';
 
 export const PROJECT_DIR = fileURLToPath(new URL('..', import.meta.url));
 const DATA_DIR = join(PROJECT_DIR, 'data');
@@ -41,6 +43,31 @@ export function closeVersion(version: StoredVersion, lastConfirmed: string, date
 }
 
 export type StoredChange = Change;
+
+const noteKey = ({ date, note }: ChangeNote): string => JSON.stringify([date, note]);
+
+/** Newest first. Notes of the same date stand by the reading that first held them, and then by their words. */
+const byNoteDate = (a: KeptNote, b: KeptNote): number =>
+  b.date.localeCompare(a.date) || a.firstSeen.localeCompare(b.firstSeen) || a.note.localeCompare(b.note);
+
+/**
+ * Adds one reading of GOV.UK's change history to the notes kept for a page.
+ * A note that the reading lacks stays, with the moment at which it was first
+ * missed, since GOV.UK's editors can remove or reword notes. A note that comes
+ * back loses that mark, so that a reading with a gap does not mark the history
+ * for good. The list stays the same when nothing changed, so that its file is
+ * not written again.
+ */
+export function keepNotes(kept: KeptNote[], read: ChangeNote[], at: string): KeptNote[] {
+  const present = new Set(read.map(noteKey));
+  const known = new Set(kept.map(noteKey));
+  const carried = kept.map(({ date, note, firstSeen, goneBy }): KeptNote => {
+    const gone = present.has(noteKey({ date, note })) ? undefined : (goneBy ?? at);
+    return gone ? { date, note, firstSeen, goneBy: gone } : { date, note, firstSeen };
+  });
+  const added = read.filter((entry) => !known.has(noteKey(entry))).map(({ date, note }): KeptNote => ({ date, note, firstSeen: at }));
+  return [...carried, ...added].sort(byNoteDate);
+}
 
 export type PageStatus = 'live' | 'withdrawn' | 'redirected' | 'removed';
 
@@ -210,6 +237,23 @@ export class Store {
     const file = join(this.pageDir(path), 'changes.json');
     if (newestFirst.length === 0) rmSync(file, { force: true });
     else writeFile(file, readableJson(newestFirst, 3));
+  }
+
+  /**
+   * GOV.UK's change history of a page, as far as the record has read it in
+   * full, newest first. Empty for a page whose history has never held a note,
+   * and for readings made before the record kept whole histories.
+   */
+  readNotes(path: string): KeptNote[] {
+    const file = join(this.pageDir(path), 'notes.json');
+    return existsSync(file) ? readJson<KeptNote[]>(file) : [];
+  }
+
+  /** One note per line, so that a new note is a new line in the history of the file. */
+  writeNotes(path: string, notes: KeptNote[]): void {
+    const file = join(this.pageDir(path), 'notes.json');
+    if (notes.length === 0) rmSync(file, { force: true });
+    else writeFile(file, readableJson([...notes].sort(byNoteDate), 1));
   }
 
   readIndex(): RecordIndex | null {

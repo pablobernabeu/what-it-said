@@ -57,7 +57,7 @@ export function methodsPage(frame: Frame, record: SiteRecord, sample: LabelSampl
   const meta: PageMeta = {
     address: 'methods/',
     title: 'Methods',
-    description: 'How the record is made: sources, daily checks, what is compared, how changes are labelled and how often the labels are right, and what GOV.UK’s date of the last major update means.',
+    description: 'How the record is made: sources, daily checks, what is compared, how changes are labelled and how often the labels are right, and what GOV.UK’s date of the last major update and its change notes mean.',
     section: 'methods',
     quotes: false,
   };
@@ -67,6 +67,8 @@ export function methodsPage(frame: Frame, record: SiteRecord, sample: LabelSampl
   const archived = record.changes.some(({ change }) => isArchived(change));
   const shows = (kind: ReturnType<typeof dateShown>): number => record.pages.filter(({ state }) => dateShown(state.documentType) === kind).length;
   const [unseen, other] = [shows('not-shown'), shows('another-date')];
+  // Whole change histories are kept from the first reading that stored one.
+  const noteSince = record.pages.flatMap((page) => page.kept.map((note) => note.firstSeen)).sort()[0];
   const main = html`<header class="page-head">
 <h1>Methods</h1>
 <p class="lede">How the record is made, what it can show and what it cannot.</p>
@@ -91,12 +93,15 @@ ${labelTable()}
 <p>The rules read words and do not understand them. They can miss a change of meaning that uses none of these words, such as a form that now goes to another office. They can also label a change that makes no difference.</p>
 <h2 id="check">How far the labels agree with a reading</h2>
 ${labelCheck(sample, to)}
-<h2 id="last-major-update">What ‘last major update’ means</h2>
-<p>GOV.UK’s editing system lets editors <a href="https://insidegovuk.blog.gov.uk/2013/09/09/when-should-you-add-change-notes/">publish an edit as minor</a>. A major edit sets a new date in GOV.UK’s data and can carry a note to subscribers. A minor one does neither. GOV.UK shows the date on detailed guides and publications, but ${unseen} of the ${record.pages.length} pages in this record show no date to readers, and ${countInWords(other, 'page')} ${other === 1 ? 'shows' : 'show'} a date of another kind.</p>
-<p>An unchanged date therefore means that the edit was not recorded as major, and nothing more. It does not mean that anybody meant to hide it. A rate that rises each April may have been announced in many other places.</p>
-<p>The record notes the date and the newest entry of the page’s own list of changes, where it has one, before and after each change. A square mark stands beside an entry only where readers saw a date and it stayed the same.</p>
+<h2 id="last-major-update">What ‘last major update’ and the notes mean</h2>
+<p>GOV.UK’s editing system lets editors <a href="https://insidegovuk.blog.gov.uk/2013/09/09/when-should-you-add-change-notes/">publish an edit as minor</a>. A major edit is meant to set a new date in GOV.UK’s data, the date of the last major update, and can carry a note, which enters the page’s change history and goes to subscribers. A minor one does neither. GOV.UK shows the date on detailed guides and publications, but ${unseen} of the ${record.pages.length} pages in this record show no date to readers, and ${countInWords(other, 'page')} ${other === 1 ? 'shows' : 'show'} a date of another kind.</p>
+<p>On guides, the date does not always move when a note is added, and GOV.UK’s data for some guides hold a note dated more than a year after their date of the last major update. The web pages of guides do not show their change history either. A date that stayed the same therefore does not show that an edit was published as minor, and the record never says so. Beside each change it gives only what GOV.UK’s data show. Where neither the date nor the history moved, that does not mean that anybody meant to hide the edit. A rate that rises each April may have been announced in many other places.</p>
+<p>The record notes the date and the newest note of the change history before and after each change${noteSince ? html`, and since ${longDate(noteSince)} every note of the history that it reads` : nothing}. Beside a change it quotes the notes that are dated between the two readings. A square mark stands beside an entry only where readers saw a date that stayed the same and the record holds no note dated between the readings.</p>
 ${archived
-    ? html`<p>For changes found in copies from Common Crawl, the two dates can be months apart. If the date moved in that time, it may have moved for one edit and not for another, and the record cannot tell them apart.</p>`
+    ? html`<p>For changes found in copies from Common Crawl, the two dates can be months apart. If the date moved in that time, it may have moved for one edit and not for another, and the record cannot tell them apart. A note dated in that time may also describe an edit other than the one shown. The copies of guides hold no notes, so the notes beside their changes come from the daily readings.</p>`
+    : nothing}
+${record.pages.some(({ state }) => state.documentType === 'html_publication')
+    ? html`<p>The notes of an HTML publication stand on the publication to which it belongs, which the record does not read yet, so such notes are missing beside its changes.</p>`
     : nothing}
 <h2 id="gaps">Gaps</h2>
 ${gaps(record)}

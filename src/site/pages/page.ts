@@ -7,7 +7,7 @@ import { linker, renderPage } from '../layout.ts';
 import type { Frame, Link, PageMeta } from '../layout.ts';
 import { renderLeads } from '../lead.ts';
 import { evidence, returnLine, when } from '../ledger.ts';
-import { dateExplanation, dateLine, majorUpdateNow } from '../major-update.ts';
+import { dateExplanation, dateLine, majorUpdateNow, newestNote } from '../major-update.ts';
 import { belongTogether, renderPassage } from '../passage.ts';
 import { archiveAddress, changeAnchor, liveAddress, topicAddress } from '../paths.ts';
 import { isMinor } from '../rank.ts';
@@ -91,7 +91,7 @@ function renderChange(entry: ChangeEntry, to: Link): Html {
 ${returnLine(entry, to)}<p class="summary">${change.kind === 'wording' ? `${tally(entry)}${isLong ? '. Those with the most at stake:' : '.'}` : eventLine(change)}</p>
 ${isLong ? renderLeads(entry, { ...entry.account, others: 0 }) : nothing}${dateLine(entry)}
 ${sentOut(entry)}
-${change.changeNote ? html`<p class="note">GOV.UK’s own note: <q>${change.changeNote}</q></p>` : nothing}
+${change.kind !== 'wording' && change.changeNote ? html`<p class="note">GOV.UK’s own note: <q>${change.changeNote}</q></p>` : nothing}
 ${from && entry.to ? wordingLinks(from, entry.to, change, to) : nothing}
 </div>
 ${passages(weighty.length > 0 ? weighty : minor, entry)}
@@ -160,7 +160,7 @@ export function pagePage(frame: Frame, page: PageEntry): string {
 <dl class="facts">
 <div><dt>On GOV.UK</dt><dd><a href="${liveAddress(state.path)}">gov.uk${state.path}</a></dd></div>
 <div><dt>Last major update, in GOV.UK’s data</dt><dd>${majorUpdateNow(page)}</dd></div>
-<div><dt>On record since</dt><dd>${longDate(state.firstSeen)}</dd></div>
+${newestNote(page)}<div><dt>On record since</dt><dd>${longDate(state.firstSeen)}</dd></div>
 <div><dt>Official archive</dt><dd><a href="${archiveAddress(state.path)}">UK Government Web Archive</a></dd></div>
 </dl>
 ${status(page, frame)}
