@@ -4,6 +4,10 @@ All notable changes to What It Said are recorded in this file. The format follow
 
 ## [Unreleased]
 
+### Changed
+
+- The About page links to StillSays, the sister project whose engine the rules for labels use, now that its site is public.
+
 ## [0.2.0] - 2026-12-20
 
 ### Added

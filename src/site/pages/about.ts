@@ -43,7 +43,7 @@ export function aboutPage(frame: Frame, record: SiteRecord): string {
 <p>Personal data are taken out of the record and off the site on request, also by hand. The reply to the request says what was removed and where copies may remain, such as in the history of the repository.</p>
 <p>Every old wording carries a warning not to rely on it for what applies now. Where an old wording could still cause harm, it can be taken off the site on request in the same way.</p>
 <h2 id="maker">Who makes it</h2>
-<p>Developed by <a href="https://pablobernabeu.github.io">Pablo Bernabeu</a>. The rules for labels use the engine of a sister project, StillSays, which compares a document with its translation or rewrite and shows where the meaning may have changed.</p>
+<p>Developed by <a href="https://pablobernabeu.github.io">Pablo Bernabeu</a>. The rules for labels use the engine of a sister project, <a href="https://pablobernabeu.github.io/stillsays/">StillSays</a>, which compares a document with its translation or rewrite and shows where the meaning may have changed.</p>
 <h2 id="cite">To cite the record</h2>
 <p>Every recorded wording has an address that stays the same, and a sentence to cite it by. To cite the record as a whole, use: Bernabeu, P. (${year}). <i>What It Said</i> (Version ${version}) [Computer software]. ${SITE_URL}</p>
 <h2 id="typefaces">Typefaces</h2>
