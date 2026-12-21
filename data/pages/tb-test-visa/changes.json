@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/tb-test-visa@2026-12-21T13:18:59Z",
+    "path": "/tb-test-visa",
+    "title": "Tuberculosis tests for visa applicants",
+    "topic": "visas",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-20T10:57:51Z",
+    "before": "2026-12-21T13:18:59Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-01-07T15:58:35Z",
+    "publicDateAfter": "2015-01-07T15:58:35Z",
+    "labels": ["link","wording"],
+    "important": false,
+    "blocks": [
+      {"op":"removed","context":["Countries where you need a TB test for your UK visa application","T"],"before":{"kind":"paragraph","text":"Turkmenistan","links":[{"text":"Turkmenistan","href":"/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-turkmenistan"}]},"diff":[{"op":"removed","text":"Turkmenistan"}],"labels":["link","wording"]},
+      {"op":"added","context":["Countries where you need a TB test for your UK visa application","T"],"after":{"kind":"paragraph","text":"Turkmenistan (get tested in another country)"},"diff":[{"op":"added","text":"Turkmenistan (get tested in another country)"}],"labels":["wording"]}
+    ],
+    "fromHash": "4c5cdc1c16dda97cc890eb49f23d6092cbcaf5db75f3bc349034776a7a521557",
+    "toHash": "539011b2778a0e5d0453fe00083e750bbfe601338378a975df2baf96035b4214"
+  }
+]
