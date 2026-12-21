@@ -1,4 +1,4 @@
-/** Accessibility in both themes, the security policy, and feeds as a browser reads them. */
+/** Accessibility in both themes, the security policy, what the site stores in the browser, and feeds as a browser reads them. */
 
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
@@ -55,7 +55,7 @@ test('the keyboard reaches the content first by the skip link, with a visible fo
   await expect(page.locator('#main')).toBeFocused();
 });
 
-test('no page breaks the security policy, sets a cookie or asks another site for anything', async ({ page, context, baseURL }) => {
+test('no page breaks the security policy, stores anything in the browser or asks another site for anything', async ({ page, context, baseURL }) => {
   const elsewhere: string[] = [];
   const messages: string[] = [];
   page.on('request', (request) => {
@@ -73,12 +73,39 @@ test('no page breaks the security policy, sets a cookie or asks another site for
   expect(elsewhere).toEqual([]);
   expect(messages).toEqual([]);
   expect(await context.cookies()).toEqual([]);
+  expect(
+    await page.evaluate(async () => ({
+      databases: (await indexedDB.databases()).map(({ name }) => name),
+      caches: await caches.keys(),
+      workers: (await navigator.serviceWorker.getRegistrations()).length,
+    })),
+  ).toEqual({ databases: [], caches: [], workers: 0 });
 });
 
-test('only a chosen theme is kept on the device', async ({ page }) => {
+test('a chosen theme lasts through a reload of its tab and is kept in that tab alone', async ({ page, context }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('./');
-  await page.getByRole('button', { name: /theme$/ }).click();
-  expect(await page.evaluate(() => Object.keys(localStorage))).toEqual(['what-it-said-theme']);
+  await page.getByRole('button', { name: 'Dark theme' }).click();
+  const kept = (): Promise<{ local: string[]; session: string[] }> => page.evaluate(() => ({ local: Object.keys(localStorage), session: Object.keys(sessionStorage) }));
+  expect(await kept()).toEqual({ local: [], session: ['what-it-said-theme'] });
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  expect(await kept()).toEqual({ local: [], session: ['what-it-said-theme'] });
+  // Each tab has its own session storage, so a new tab follows the system again.
+  const other = await context.newPage();
+  await other.emulateMedia({ colorScheme: 'light' });
+  await other.goto('./');
+  await expect(other.locator('html')).toHaveAttribute('data-theme', 'light');
+  expect(await other.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
+});
+
+test('a theme that version 0.2.0 kept on the device is removed at the next visit and no longer applies', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto('./');
+  await page.evaluate(() => localStorage.setItem('what-it-said-theme', 'dark'));
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
 });
 
 test('browsers read the feeds as XML', async ({ page }) => {

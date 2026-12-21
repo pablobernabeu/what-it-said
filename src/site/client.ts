@@ -29,7 +29,11 @@ function paragraph(...parts: (string | Node)[]): HTMLParagraphElement {
   return element;
 }
 
-/** site/theme.js has set the theme before the page was painted, and follows the system until somebody chooses. */
+/**
+ * site/theme.js has set the theme before the page was painted, and follows the
+ * system until somebody chooses. The choice goes to the session storage that
+ * site/theme.js reads, so it holds in this tab alone.
+ */
 function startThemeSwitch(): void {
   const button = document.querySelector<HTMLButtonElement>('.theme-switch');
   const root = document.documentElement;
@@ -41,7 +45,7 @@ function startThemeSwitch(): void {
   button.addEventListener('click', () => {
     root.dataset['theme'] = isDark() ? 'light' : 'dark';
     try {
-      localStorage.setItem('what-it-said-theme', root.dataset['theme']);
+      sessionStorage.setItem('what-it-said-theme', root.dataset['theme']);
     } catch {
       // Where storage is blocked, the choice holds for this page.
     }

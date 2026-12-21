@@ -57,6 +57,14 @@ test('every page carries the security policy, the disclaimer and the licence, an
   }
 });
 
+test('the scripts of the site keep nothing beyond the tab', () => {
+  const scripts = ['assets/theme.js', 'assets/site.js'].map(read).join('\n');
+  assert.match(scripts, /sessionStorage\.setItem\("what-it-said-theme"/);
+  // Clearing the key that version 0.2.0 kept is the only use of local storage left.
+  assert.deepEqual(scripts.match(/localStorage\.\w+/g), ['localStorage.removeItem']);
+  assert.doesNotMatch(scripts, /indexedDB|\bcaches\b|serviceWorker|document\.cookie|cookieStore/);
+});
+
 test('headings never skip a level', () => {
   for (const name of pages()) {
     const levels = [...read(name).matchAll(/<h([1-6])[ >]/g)].map((match) => Number(match[1]));
@@ -229,6 +237,15 @@ test('the about page cites the record as CITATION.cff and the README do', () => 
   const sentence = `Bernabeu, P. (${/^date-released: "(\d{4})/m.exec(cff)![1]}). <i>What It Said</i> (Version ${version}) [Computer software]. ${SITE_URL}`;
   assert.ok(read('about/').includes(sentence), sentence);
   assert.ok(readFileSync(join(PROJECT_DIR, 'README.md'), 'utf8').includes(`(Version ${version}) [Computer software]`));
+});
+
+test('package.json, its lock file and the changelog give the version and date of CITATION.cff', () => {
+  const cff = readFileSync(join(PROJECT_DIR, 'CITATION.cff'), 'utf8');
+  const [version, released] = [/^version: "([^"]+)"/m.exec(cff)![1]!, /^date-released: "([^"]+)"/m.exec(cff)![1]!];
+  const manifest = JSON.parse(readFileSync(join(PROJECT_DIR, 'package.json'), 'utf8')) as { version: string };
+  const lock = JSON.parse(readFileSync(join(PROJECT_DIR, 'package-lock.json'), 'utf8')) as { version: string; packages: Record<string, { version?: string }> };
+  assert.deepEqual([manifest.version, lock.version, lock.packages['']?.version], [version, version, version]);
+  assert.ok(readFileSync(join(PROJECT_DIR, 'CHANGELOG.md'), 'utf8').includes(`\n## [${version}] - ${released}\n`), `${version} of ${released}`);
 });
 
 test('a shared link has a title with the name of the project and a picture', () => {

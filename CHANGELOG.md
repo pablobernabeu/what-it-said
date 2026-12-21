@@ -4,8 +4,11 @@ All notable changes to What It Said are recorded in this file. The format follow
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-21
+
 ### Changed
 
+- The site no longer keeps a chosen theme after the visit. The choice now holds only in the tab where it was made, until that tab is closed. Before a visitor chooses, the site stores nothing in the browser. A choice kept by an earlier version is removed at the next visit, and the theme then follows the system until the visitor chooses again.
 - The About page links to StillSays, the sister project whose engine the rules for labels use, now that its site is public.
 
 ## [0.2.0] - 2026-12-20
@@ -34,6 +37,7 @@ The first public release.
 - Downloads of the changes as CSV and JSON and of a list of the recorded wordings as CSV, with the label sample.
 - GitHub issues that open when the capture or the build fails, or when many pages cannot be read, and close after the next good run.
 
-[Unreleased]: https://github.com/pablobernabeu/what-it-said/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/pablobernabeu/what-it-said/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/pablobernabeu/what-it-said/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/pablobernabeu/what-it-said/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/pablobernabeu/what-it-said/releases/tag/v0.1.0

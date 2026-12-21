@@ -1,6 +1,6 @@
 {
   "name": "what-it-said",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "A dated public record of wording changes in GOV.UK guidance",
   "type": "module",
