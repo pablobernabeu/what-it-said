@@ -1,0 +1,22 @@
+[
+  {
+    "id": "/tax-foreign-income@2026-12-22T12:52:03Z",
+    "path": "/tax-foreign-income",
+    "title": "Tax on foreign income",
+    "topic": "tax",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-21T13:19:32Z",
+    "before": "2026-12-22T12:52:03Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2014-12-08T16:14:39Z",
+    "publicDateAfter": "2014-12-08T16:14:39Z",
+    "labels": ["link"],
+    "important": false,
+    "blocks": [
+      {"op":"changed","context":["'Non-domiciled' residents","If your income is £2,000 or more – for tax years up to 5 April 2025"],"lead":"Claiming the remittance basis means you only pay UK tax on the income or gains you brought to the UK, but you:","before":{"kind":"list-item","text":"lose tax-free allowances for Income Tax and Capital Gains Tax (some ‘dual residents’ may keep them)","links":[{"text":"Income Tax","href":"/income-tax-rates"},{"text":"Capital Gains Tax","href":"/capital-gains-tax/allowances"},{"text":"dual residents","href":"http://www.hmrc.gov.uk/manuals/rdrmmanual/rdrm32050.htm"}]},"after":{"kind":"list-item","text":"lose tax-free allowances for Income Tax and Capital Gains Tax (some ‘dual residents’ may keep them)","links":[{"text":"Income Tax","href":"/income-tax-rates"},{"text":"Capital Gains Tax","href":"/capital-gains-tax/allowances"},{"text":"dual residents","href":"/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm32050"}]},"diff":[{"op":"same","text":"lose tax-free allowances for Income Tax and Capital Gains Tax (some ‘dual residents’ may keep them)"}],"labels":["link"]}
+    ],
+    "fromHash": "cad04dc19d1cdff76257edcec36cfb4f4e010efb8f618a313fa67164cb1cd883",
+    "toHash": "16613e1195dc97f777c07f4faefd27debf00f1b1a628ad46cf45eea2ffc35cfb"
+  }
+]
