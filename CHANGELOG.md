@@ -4,6 +4,10 @@ All notable changes to What It Said are recorded in this file. The format follow
 
 ## [Unreleased]
 
+### Added
+
+- A job in the workflow runs the type check and the unit tests on Node 22.18.0, the minimum that `package.json`, the README and the contributing guide state, which no job tested before. Node 22.18.0 lets a suite that fails while it is being built pass without counting it, so the job also fails on any test or suite that its report marks as failed.
+
 ## [0.2.1] - 2026-12-21
 
 ### Changed

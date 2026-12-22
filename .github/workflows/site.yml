@@ -49,6 +49,34 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+  # The minimum version of Node that package.json, the README and the
+  # contributing guide state. 22.18.0 is the first release of Node 22 that
+  # strips types by default and knows import.meta.main. The site is built on
+  # Node 26 alone, so this job does not hold back a deployment.
+  test-oldest-node:
+    if: github.event_name != 'repository_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22.18.0
+          cache: npm
+
+      - run: npm ci
+      - run: npm run check
+
+      # The tests of npm test, with a copy of their report. Node 22.18.0 lets a
+      # suite that fails while it is being built pass without counting it, so
+      # the next step also fails on any test or suite that the report marks as
+      # failed.
+      - run: node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=tap --test-reporter-destination=test-report.tap "test/**/*.test.ts"
+      - name: Fail on any test or suite that failed
+        run: |
+          if grep -n '^ *not ok' test-report.tap | grep -v '# TODO'; then exit 1; fi
+
   build:
     needs: test
     if: ${{ !cancelled() && contains(fromJSON('["success", "skipped"]'), needs.test.result) && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
