@@ -1,5 +1,25 @@
 [
   {
+    "id": "/leasehold-property@2026-12-23T12:32:31Z",
+    "path": "/leasehold-property",
+    "title": "Leasehold property",
+    "topic": "housing",
+    "kind": "wording",
+    "source": "govuk-content-api",
+    "after": "2026-12-22T12:52:15Z",
+    "before": "2026-12-23T12:32:31Z",
+    "publicDateMoved": "no",
+    "publicDateBefore": "2015-02-25T12:36:41Z",
+    "publicDateAfter": "2015-02-25T12:36:41Z",
+    "labels": ["condition"],
+    "important": true,
+    "blocks": [
+      {"op":"removed","context":["Leasehold disputes","Apply to a tribunal"],"lead":"You can apply to a tribunal if you’re in a dispute with your landlord about, for example:","before":{"kind":"list-item","text":"the breach of a lease"},"diff":[{"op":"removed","text":"the breach of a lease"}],"labels":["condition"]}
+    ],
+    "fromHash": "a89e711c77326a714664873a79e0ec259900a64dba9661cddbf302476fbdee07",
+    "toHash": "2a3d216adfcb502a251592f166644b4306ba855b823bbc5db0f7645f7f3ac101"
+  },
+  {
     "id": "/leasehold-property@2026-02-11T04:16:55Z",
     "path": "/leasehold-property",
     "title": "Leasehold property",
